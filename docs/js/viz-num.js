@@ -107,7 +107,7 @@
     hint: 'Turn the dial. Red marks are negative terms among the first 380.',
     init: () => ({ t: -.2 }), ctl: () => [R('t', 'Dial', -.6, -.1, .005, x => x.toFixed(3))],
     draw: s => { const g = signs(s.t), i0 = g.indexOf(1); return g.map((v, i) => re(10 + (i % 38) * 9, 12 + Math.floor(i / 38) * 15, 7.5, 12, v ? H : C, v ? '' : 'opacity=".45"')).join('') + tx(12, 188, i0 < 0 ? 'No negative term in view' : 'First negative term: number ' + (i0 + 1) + ', counting from zero', 'start', i0 < 0 ? C : H, 14); },
-    say: s => s.t < -.1506443 ? `Dial at ${s.t.toFixed(3)}, below the threshold −0.150644…: both signs keep appearing for ever${signs(s.t).includes(1) ? '' : ', though none has shown up yet in the first 380'}.` : `Dial at ${s.t.toFixed(3)}, above the threshold −0.150644…: no sign change is claimed here.`
+    say: (s, p) => (s.t < -.1506443 ? `Dial at ${s.t.toFixed(3)}, below the threshold −0.150644…: both signs keep appearing for ever${signs(s.t).includes(1) ? '' : ', though none has shown up yet in the first 380'}.` : `Dial at ${s.t.toFixed(3)}, above the threshold −0.150644…: no sign change is claimed here.`) + (p.note ? ' ' + p.note : '')
   };
 
   // ---------- points ----------

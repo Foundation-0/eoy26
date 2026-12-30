@@ -1,10 +1,11 @@
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const TOPIC = { ai: 'AI memory and reasoning', fast: 'AI speed and size', quant: 'Quantum computing', matter: 'Matter and energy', nets: 'Networks and patterns', num: 'Numbers', arith: 'Fast arithmetic', shape: 'Shapes and packing', code: 'Codes and signals', chips: 'Chips and hardware', eng: 'Engineering', space: 'Space, time and chaos', trust: 'Tools for proof and trust' };
 const CHECK = { independent: 'Independently checked', authors: 'Checked by its authors', measured: 'Measured or simulated', hold: 'Rests on unreviewed work' };
-const T0 = Date.parse('2026-12-25T06:00:00Z'), T1 = Date.parse('2026-12-30T19:23:44Z'), HOUR = 36e5;
+const T0 = Date.parse('2026-12-25T06:00:00Z'), PAGE = document.documentElement.dataset, T1 = Date.parse(PAGE.through), HOUR = 36e5;
 const ct = (at, o) => new Date(at).toLocaleString('en-GB', { timeZone: 'America/Chicago', ...o });
 const when = at => ct(at, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
-const FIRST = ['kernels-102', 'kernels-100', 'kernels-95', 'math0-349', 'math0-478', 'math0-390', 'math0-450', 'math0-486', 'math0-440', 'physics0-34', 'weft-loom-95', 'kernels-101', 'math0-381', 'math0-352', 'math0-449', 'math0-472', 'quotient-lp-bounds-51', 'physics0-36', 'math0-461', 'silic0n-19', 'silic0n-21', 'works-49', 'continuum-102', 'math0-505', 'math0-506', 'm1-4', 'kernels-97', 'math0-498', 'physics0-39', 'math0-386', 'math0-376'];
+// Highlights first: the index at the top of the page, in its own order, then these.
+const FIRST = [...$$('.board li > a').map(a => a.hash.slice(1)), 'kernels-102', 'kernels-100', 'kernels-95', 'math0-349', 'math0-478', 'math0-390', 'math0-450', 'math0-486', 'math0-440', 'physics0-34', 'weft-loom-95', 'kernels-101', 'math0-381', 'math0-352', 'math0-449', 'math0-472', 'quotient-lp-bounds-51', 'physics0-36', 'math0-461', 'silic0n-19', 'silic0n-21', 'works-49', 'continuum-102', 'math0-505', 'math0-506', 'm1-4', 'kernels-97', 'math0-498', 'physics0-39', 'math0-386', 'math0-376'];
 let E = [], ABOUT = {}, byId = {};
 
 // explorable pictures already on the page
@@ -13,11 +14,11 @@ $$('[data-viz]').forEach(e => { e.style.minHeight = '320px'; live.observe(e); })
 
 // the warp field runs only while a window onto it is open
 let simSpeed = .5, heroSpeed = .06; const open = new Map();
-const steer = () => { if (Warp.still) return; let best = null, area = 0; open.forEach((r, e) => { if (r > area) { area = r; best = e; } }); Warp.live = !!best; if (best) Warp.target = best.classList.contains('hero') ? heroSpeed : best.dataset.speed === 'live' ? simSpeed : +best.dataset.speed; };
+const steer = () => { if (Warp.still) return; let best = null, area = 0; open.forEach((r, e) => { if (r > area) { area = r; best = e; } }); Warp.live = !!best; if (best) Warp.target = best.classList.contains('flight') ? heroSpeed : best.dataset.speed === 'live' ? simSpeed : +best.dataset.speed; };
 const watch = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? open.set(e.target, e.intersectionRect.height) : open.delete(e.target)); steer(); }, { threshold: [0, .15, .3, .5, .7, .9] });
 $$('[data-warp]').forEach(e => watch.observe(e));
 
-Promise.all(['data/entries.json', 'data/primers.json'].map(u => fetch(u).then(r => r.json()))).then(([e, a]) => { E = e; ABOUT = a; E.forEach(x => { byId[x.id] = x; x.time = Date.parse(x.at); }); hero(); chains(); volume(); funnel(); map(); filters(); route(); })
+Promise.all(['data/entries.json', 'data/primers.json'].map(u => fetch(u).then(r => r.json()))).then(([e, a]) => { E = e; ABOUT = a; E.forEach(x => { byId[x.id] = x; x.time = Date.parse(x.at); }); hero(); chains(); volume(); funnel(); map(); filters(); route(); simulate(); })
   .catch(() => { $('#found').textContent = 'The list of results could not be loaded. Please reload the page.'; });
 
 // ---------- hero: the week as a throttle ----------
@@ -31,7 +32,7 @@ function hero() {
     const t = T0 + f * (T1 - T0); let n = 0, near = 0;
     wk.forEach((x, i) => { const past = x.time <= t; if (past) n++; if (Math.abs(x.time - t) < 3 * HOUR) near++; bars[i].setAttribute('fill', past ? x.new ? '#ffffff' : 'var(--cool)' : '#33405c'); });
     head.setAttribute('x1', f * W); head.setAttribute('x2', f * W);
-    $('#count').textContent = f >= .999 ? 173 : n; $('#when').textContent = ct(t, { weekday: 'long', day: 'numeric', month: 'long' });
+    $('#count').textContent = f >= .999 ? E.length : n; $('#when').textContent = ct(t, { weekday: 'long', day: 'numeric', month: 'long' });
     slider.setAttribute('aria-valuetext', `${n} results by ${when(t)}`);
     heroSpeed = f >= .999 ? .62 : Math.min(1, .05 + near / 26); steer();
   };
@@ -41,17 +42,17 @@ function hero() {
   const go = () => { play = 1; t0 = performance.now(); $('#play').textContent = 'Stop'; requestAnimationFrame(run); };
   $('#play').onclick = () => play ? stop() : go();
   slider.oninput = () => { stop(); show(slider.value / 1000); };
-  if (Warp.still) { slider.value = 1000; show(1); } else { show(0); setTimeout(go, 900); }
+  if (Warp.still) { slider.value = 1000; show(1); } else { show(0); const seen = new IntersectionObserver(es => { if (es[0].isIntersecting) { seen.disconnect(); setTimeout(go, 400); } }, { threshold: .35 }); seen.observe($('.flight')); }
   if (!Warp.still) fly();
 }
 function fly() {
-  const box = $('#fly'), small = innerWidth < 860, N = small ? 6 : 13, pool = range(N).map(i => { const a = document.createElement('a'); a.tabIndex = -1; box.append(a); return { a, z: 1 - i / N }; });
+  const box = $('#fly'), sky = $('.flight'), small = innerWidth < 860, N = small ? 6 : 13, pool = range(N).map(i => { const a = document.createElement('a'); a.tabIndex = -1; box.append(a); return { a, z: 1 - i / N }; });
   // angles stay in the open sky, away from the headline at the lower left
   const next = o => { const x = E[Math.floor(Math.random() * E.length)]; o.a.textContent = x.t; o.a.href = '#' + x.id; o.t = -Math.PI * (small ? .15 + .7 * Math.random() : .02 + .84 * Math.random()); o.r = .1 + Math.random() * .12; o.w = o.a.offsetWidth; };
   pool.forEach(next); let last = 0;
   const step = t => {
-    requestAnimationFrame(step); const dt = Math.min(.05, (t - last) / 1000 || 0); last = t; if (scrollY > innerHeight || document.hidden) return;
-    const w = innerWidth, h = innerHeight, T = t / 1000, cx = (1 + (Warp.x * .35 + Math.sin(T * .21) * .16) / (w / h)) / 2 * w, cy = (1 - (Warp.y - .12) * .35 - Math.cos(T * .17) * .11) / 2 * h;
+    requestAnimationFrame(step); const dt = Math.min(.05, (t - last) / 1000 || 0); last = t; const at = sky.getBoundingClientRect(); if (at.bottom < 0 || at.top > innerHeight || document.hidden) return;
+    const w = innerWidth, h = at.height, T = t / 1000, cx = (1 + (Warp.x * .35 + Math.sin(T * .21) * .16) / (w / h)) / 2 * w, cy = (1 - (Warp.y - .12) * .35 - Math.cos(T * .17) * .11) / 2 * h;
     pool.forEach(o => { o.z -= dt * (.035 + Warp.speed * .3); if (o.z < .07) { o.z = 1; next(o); } const k = o.r / o.z, x = cx + Math.cos(o.t) * k * w * .62, y = cy + Math.sin(o.t) * k * h * .8, s = Math.min(1.5, .3 / o.z * .8 + .14); o.a.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%) scale(${s.toFixed(3)})`; o.a.style.opacity = Math.max(0, Math.min(1, (.82 - o.z) * 2.2) * Math.min(1, (o.z - .07) * 9) * Math.min(1, (y - (small ? 96 : 84)) / 50)).toFixed(2); });
   };
   requestAnimationFrame(step);
@@ -59,7 +60,7 @@ function fly() {
 
 // ---------- pace ----------
 function chains() {
-  const L = [['Graph memory for AI', 'nine studies', ['kernels-94', 'kernels-95', 'kernels-96', 'kernels-97', 'kernels-98', 'kernels-99', 'kernels-100', 'kernels-101', 'kernels-102']], ['Superconductor model', 'floor raised twice', ['physics0-31', 'physics0-33', 'physics0-36']], ['Chessboard magnet', 'floor raised once', ['physics0-30', 'physics0-35']], ['Kagome magnet', 'floor raised once', ['physics0-32', 'physics0-34']], ['One-way network', '360 to 432 computers', ['math0-471', 'math0-478']]], S = 7;
+  const L = [['Graph memory for AI', 'eleven studies', ['kernels-94', 'kernels-95', 'kernels-96', 'kernels-97', 'kernels-98', 'kernels-99', 'kernels-100', 'kernels-101', 'kernels-102', 'kernels-104', 'kernels-105']], ['Superconductor model', 'floor raised twice', ['physics0-31', 'physics0-33', 'physics0-36']], ['Chessboard magnet', 'floor raised once', ['physics0-30', 'physics0-35']], ['Kagome magnet', 'floor raised once', ['physics0-32', 'physics0-34']], ['One-way network', '360 to 432 computers', ['math0-471', 'math0-478']]], S = Math.ceil(Math.max(...L.map(l => byId[l[2].at(-1)].time - byId[l[2][0]].time)) / HOUR);
   $('#chains').innerHTML = L.map(([n, s, ids]) => { const t = ids.map(i => (byId[i].time - byId[ids[0]].time) / HOUR); return `<div class="chain"><span>${n}<small>${s}</small></span><div class="line"><i style="left:0;width:${t.at(-1) / S * 100}%"></i>${ids.map((i, j) => `<button type="button" data-id="${i}" data-h="${t[j]}" style="left:${t[j] / S * 100}%" aria-pressed="false" aria-label="${esc(byId[i].t)}"></button>`).join('')}</div></div>`; }).join('') + `<div class="chain"><span></span><div class="hours">${range(S + 1).map(h => `<span style="left:${h / S * 100}%">${h ? h + ' h' : 'start'}</span>`).join('')}</div></div>`;
   const pick = b => { $$('#chains button').forEach(x => x.setAttribute('aria-pressed', x === b)); const x = byId[b.dataset.id], h = +b.dataset.h, m = Math.round(h * 60); $('#chain-say').innerHTML = `<b>${esc(x.t)}.</b> Posted ${when(x.at)}${m ? `, ${m >= 60 ? Math.floor(m / 60) + ' h ' : ''}${m % 60} min after the first study in this chain` : ''}. ${esc(x.s)} <a href="#${x.id}">Open the entry</a>`; };
   $('#chains').onclick = e => { const b = e.target.closest('button'); if (b) pick(b); }; pick($('#chains [data-id="kernels-102"]'));
@@ -76,7 +77,11 @@ function volume() {
   };
   $('#vol-pick').onclick = e => { const b = e.target.closest('button'); if (!b) return; $$('#vol-pick button').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(b.dataset.v); }; draw('week');
 }
-function funnel() { $('#funnel').innerHTML = `<div class="dots">${'<i class="m"></i>'.repeat(34)}${'<i class="o"></i>'.repeat(139)}${'<i></i>'.repeat(528)}</div><div class="legend"><span><i class="m"></i>34 results, merged</span><span><i class="o"></i>139 results, still open</span><span><i></i>528 other pull requests that week</span></div>`; }
+function funnel() {
+  const m = E.filter(e => e.merged).length, o = E.length - m, rest = PAGE.prs - E.length, box = $('#funnel');
+  box.setAttribute('aria-label', `${PAGE.prs} pull requests, of which ${E.length} were selected, of which ${m} are merged and ${o} are open`);
+  box.innerHTML = `<div class="dots">${'<i class="m"></i>'.repeat(m)}${'<i class="o"></i>'.repeat(o)}${'<i></i>'.repeat(rest)}</div><div class="legend"><span><i class="m"></i>${m} results, merged</span><span><i class="o"></i>${o} results, still open</span><span><i></i>${rest} other pull requests that week</span></div>`;
+}
 
 // ---------- all results ----------
 const F = { q: '', topic: '', kind: '', chk: '', sort: 'first', fresh: false, n: 24 };
@@ -104,7 +109,7 @@ const pics = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecti
 function list() {
   const words = F.q.split(/\s+/).filter(Boolean);
   shown = E.filter(e => (!F.topic || e.topic === F.topic) && (!F.kind || e.kind === F.kind) && (!F.chk || e.chk === F.chk) && (!F.fresh || e.new) && words.every(w => (e.hay ||= [e.t, e.s, e.d, e.m, e.name, e.ref, TOPIC[e.topic], ABOUT[e.viz]].join(' ').toLowerCase()).includes(w))).sort(SORT[F.sort]);
-  $('#found').textContent = shown.length === 173 ? 'Showing all 173 results.' : shown.length ? `${shown.length} of 173 results match.` : 'Nothing matches. Try a shorter word, or clear the filters.';
+  $('#found').textContent = shown.length === E.length ? `Showing all ${E.length} results.` : shown.length ? `${shown.length} of ${E.length} results match.` : 'Nothing matches. Try a shorter word, or clear the filters.';
   $('#cards').innerHTML = shown.slice(0, F.n).map(e => `<a class="card" href="#${e.id}"><span class="pic" data-pic="${e.id}" aria-hidden="true"></span><div><h3>${esc(e.t)}</h3><p>${esc(e.s)}</p><small>${TOPIC[e.topic]}, ${ct(e.at, { day: 'numeric', month: 'long' })}<br><i class="mark ${e.chk}"></i>${CHECK[e.chk]}</small></div></a>`).join('');
   $$('[data-pic]').forEach(e => pics.observe(e)); $('#more').hidden = shown.length <= F.n; $('#more').textContent = `Show more (${shown.length - F.n} left)`;
   $$('.row').forEach(r => { const on = F.topic === r.dataset.t; r.classList.toggle('dim', !!F.topic && !on); r.querySelector('button').setAttribute('aria-pressed', on); });
@@ -119,7 +124,7 @@ function route() {
     <div class="body"><h2 id="e-title" tabindex="-1">${esc(x.t)}</h2><p>${esc(x.s)}</p>
     <div class="two"><div><h3>From the ground up</h3><p>${esc(ABOUT[x.viz])}</p><div class="viz"></div></div>
     <div><h3>What we found</h3><p>${esc(x.d)}</p><h3>Why it matters</h3><p>${esc(x.m)}</p><h3>What it does not show</h3><p>${esc(x.l)}</p>
-    <h3>Evidence</h3><p><i class="mark ${x.chk}"></i>${CHECK[x.chk]}. ${x.kind}, ${x.merged ? 'merged' : 'still open'}. Posted ${when(x.at)} Central Time.</p>
+    <h3>Evidence</h3><p><i class="mark ${x.chk}"></i>${CHECK[x.chk]}. ${x.kind}, ${x.merged ? 'merged into our project' : 'open, not yet accepted'}. Posted ${when(x.at)} Central Time.</p>
     <p class="links"><a href="${esc(x.pr)}">Discussion on GitHub</a>${x.src && x.src !== x.pr ? `<a href="${esc(x.src)}">Source files</a>` : ''}</p>
     <details><summary>Technical record</summary><p><b>${esc(x.name)}</b></p><p>Result: ${esc(x.rec.R)}</p><p>Evidence: ${esc(x.rec.E)}</p><p>Limits: ${esc(x.rec.L)}</p></details></div></div></div>`;
   mount($('#e-body .viz'), x.viz, x.p); if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; $('#e-title').focus({ preventScroll: true });
@@ -129,9 +134,10 @@ dlg.onclick = e => { const g = e.target.closest('[data-go]'); if (g) location.ha
 dlg.onclose = () => { $('#e-body').innerHTML = ''; if (byId[location.hash.slice(1)]) try { history.replaceState(null, '', location.pathname + location.search); } catch { /* the address keeps the entry name */ } };
 
 // ---------- 2027 ----------
-{
-  const s = { r: 29, g: 0, c: 6 }, host = $('#sim'), ctl = [['r', 'Results posted per day in January', 1, 100, x => x], ['g', 'Growth per month', 0, 30, x => x + '%'], ['c', 'Results merged per day', 1, 100, x => x]];
-  host.innerHTML = ctl.map(([k, l, a, b]) => `<label for="s-${k}"><span>${l} <output id="s-${k}-o"></output></span><input type="range" id="s-${k}" min="${a}" max="${b}" value="${s[k]}"></label>`).join('') + '<div class="sets"><button type="button" data-set="29,0,6">This week’s rate</button><button type="button" data-set="94,0,6">The final day’s rate</button></div>';
+function simulate() {
+  const wk = E.filter(e => !e.old).length, days0 = (T1 - T0) / HOUR / 24, now = Math.round(wk / days0), last = E.filter(e => e.new).length, ok = Math.round(E.filter(e => e.merged).length / days0);
+  const s = { r: now, g: 0, c: ok }, host = $('#sim'), ctl = [['r', 'Results posted per day in January', 1, 100, x => x], ['g', 'Growth per month', 0, 30, x => x + '%'], ['c', 'Results merged per day', 1, 100, x => x]];
+  host.innerHTML = ctl.map(([k, l, a, b]) => `<label for="s-${k}"><span>${l} <output id="s-${k}-o"></output></span><input type="range" id="s-${k}" min="${a}" max="${b}" value="${s[k]}"></label>`).join('') + `<div class="sets"><button type="button" data-set="${now},0,${ok}">This week’s rate</button><button type="button" data-set="${last},0,${ok}">The final day’s rate</button></div>`;
   const draw = () => {
     const days = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]; let made = 0, done = 0; const A = [0], Q = [0];
     days.forEach((d, i) => { const m = s.r * d * (1 + s.g / 100) ** i; made += m; done = Math.min(made, done + s.c * d); A.push(made); Q.push(done); });
