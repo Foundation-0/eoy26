@@ -258,7 +258,7 @@ def board(d, by):
             need(('andidate' in st['status']) == (st['tier'] == 'candidate'), f'{where}: tier and status disagree')
             t, line, status = (html.escape(st[k], quote=False) for k in ('title', 'line', 'status'))
             rows[st['tier'] == 'candidate'] += (f'          <li><a href="#{slug(lead["id"])}">{t}</a><span>{line}</span>'
-                                                f'<small><i class="tier {st["tier"]}"></i>{status}. <a href="{html.escape(lead["source_url"])}" aria-label="Source: {html.escape(st["title"])}">Source</a></small></li>\n')
+                                                f'<small><i class="tier {st["tier"]}"></i>{status}. <a href="{html.escape(st.get('source_url') or lead['source_url'])}" aria-label="Source: {html.escape(st["title"])}">Source</a></small></li>\n')
         first, rest = rows
         lists = f'        <ul>\n{first}        </ul>\n' + (f'        <h3>{sec["pending"]}</h3>\n        <ul>\n{rest}        </ul>\n' if rest else '')
         out += (f'      <section id="{sec["key"]}" aria-labelledby="h-{sec["key"]}">\n        <h2 id="h-{sec["key"]}">{sec["section"]}</h2>\n        <p>{sec["about"]}</p>\n'

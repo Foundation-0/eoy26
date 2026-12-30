@@ -1,7 +1,7 @@
 {
   "scope": {
     "from": "2026-12-25T06:00:00Z",
-    "through": "2026-12-30T22:47:03Z",
+    "through": "2026-12-30T23:19:31Z",
     "timezone": "America/Chicago",
     "organizations": [
       "Foundation-0",
@@ -12,19 +12,19 @@
       "siliconcordat"
     ],
     "search": "GitHub PR created OR updated during window; union deduplicated by PR ID; includes earlier PRs newly merged in window. Snapshot may omit non-PR work, private/inaccessible repositories, uncommitted work and search indexing delays.",
-    "pr_count": 709,
-    "merged_pr_count": 231,
-    "curated_count": 195,
+    "pr_count": 715,
+    "merged_pr_count": 238,
+    "curated_count": 197,
     "headliner_count": 23,
-    "notes": "Six-org created/updated/merged search; exact-head source links. PR dates are not discovery dates. Distinguish provisional comparison, independently replayed evidence, known-result certificates, and negative results; no worldwide-priority guarantee. Private/security findings excluded. This edition adds seven studies posted after the previous cutoff and fifteen in-window studies merged on 29 December that earlier editions had omitted; related_pr_ids lists superseded or companion PRs that are not counted separately.",
-    "pr_count_note": "Fresh count: 709 distinct public PRs created or updated in the window across the six organizations, 231 of them merged, this repository included. The previous figure of 701 was accumulated from incremental scans.",
+    "notes": "Six-org created/updated/merged search; exact-head source links. PR dates are not discovery dates. Distinguish provisional comparison, independently replayed evidence, known-result certificates, and negative results; no worldwide-priority guarantee. Private/security findings excluded. This edition adds nine studies posted after the previous cutoff and fifteen in-window studies merged on 29 December that earlier editions had omitted; related_pr_ids lists superseded or companion PRs that are not counted separately.",
+    "pr_count_note": "Fresh count: 715 distinct public PRs created or updated in the window across the six organizations, 238 of them merged, this repository included. The previous figure of 701 was accumulated from incremental scans.",
     "headliner_count_note": "Original lead entries retained for traceability; this is not a count of independently confirmed breakthroughs. The editorial shortlist groups related entries and separates settled questions, theorems, records and experiments.",
-    "last_24h_from": "2026-12-29T22:47:03Z",
+    "last_24h_from": "2026-12-29T23:19:31Z",
     "last_24h_new_count": 80,
     "last_24h_older_merged_count": 0,
-    "last_24h_older_updated_count": 4,
+    "last_24h_older_updated_count": 5,
     "merged_curated_count": 49,
-    "open_curated_count": 146,
+    "open_curated_count": 148,
     "previous_through": "2026-12-30T19:23:44Z"
   },
   "entries": [
@@ -32,9 +32,9 @@
       "id": "Foundation-0/math0#349",
       "category": "headline",
       "title": "Zeta: simple-or-double zeros",
-      "result": "97.678944493980% under the challenge RH foundation; broke the public record Dec 26. Now rank 3 (Dec 30 recheck); Sofia de la Cerda leads at 97.7864336152%.",
-      "evidence": "Independent Lean and nanoda challenge attestation; internal merge.",
-      "limits": "Not a proof of RH; conditioned on challenge foundation.",
+      "result": "At least 97.678944493980% of the zeros are simple or double, assuming RH. First in the public challenge on 26 Dec 2026 (14:42 UTC), ahead of 97.6787112601%; since surpassed. Third at the 30 Dec recheck (23:14 UTC): 97.7864336152% by Sofia de la Cerda, 97.7815876833% by Kristian Muri Knausgård.",
+      "evidence": "Independent Lean and nanoda challenge attestation; internal merge. Ranking read from the public leaderboard by the project team, 30 Dec 2026, 23:14 UTC.",
+      "limits": "Lower bound for zeros in (T,2T] and (0,T], for large T and up to any fixed positive error. Assumes RH and does not prove it. A historical first place only.",
       "pr_url": "https://github.com/Foundation-0/math0/pull/349",
       "repository": "Foundation-0/math0",
       "pr_number": 349,
@@ -2327,9 +2327,9 @@
       "id": "Foundation-0/math0#478",
       "category": "record",
       "title": "Girth-seven cage and directed interconnects",
-      "result": "14,204 vertices for a connected 20-regular girth-7 graph, 28 fewer than Millions’ dated 14,232 witness; directed degree-3 diameter-6 Cayley graph on 432 vertices, up from 360 in #471 (the best published order located there was 336).",
-      "evidence": "Independent raw adjacency replay, all-root girth exclusion and explicit 7-cycle; independent generator reconstruction and exhaustive directed BFS. Rechecked for this page: the three generators close to a group of order 432, all 432 left translations are automorphisms, and every eccentricity is 6.",
-      "limits": "Not optimality or table adoption. The directed graph is vertex-transitive; the girth-7 witness is not (unequal distance profiles). The vertex-symmetric table fetched for the study lists 333 at (3,6). Other 25 comparison rows / 21 distinct witnesses remain author-reported.",
+      "result": "14,204 vertices for a connected 20-regular girth-7 graph, 28 fewer than Millions’ dated 14,232 witness; directed degree-3 diameter-6 Cayley graph on 432 vertices, up from 360 in #471 (published vertex-symmetric orders: 336 by Quantavane, 333 in the Combinatorics Wiki).",
+      "evidence": "Independent raw adjacency replay, all-root girth exclusion and explicit 7-cycle; independent generator reconstruction and exhaustive directed BFS. Rechecked for this catalogue on the pinned raw rows of results/interconnects/d_3_6.json: they are exactly the Cayley digraph of the shipped generators; the shipped permutations preserve all 1,296 arcs and move vertex 0 to every vertex; all 432 roots share the out-distance profile 1, 3, 9, 26, 75, 173, 145.",
+      "limits": "Not optimality or table adoption. The directed graph is vertex-transitive, so it belongs to the same class as the vertex-symmetric table; the girth-7 witness is not (unequal distance profiles). Other 25 comparison rows / 21 distinct witnesses remain author-reported.",
       "pr_url": "https://github.com/Foundation-0/math0/pull/478",
       "repository": "Foundation-0/math0",
       "pr_number": 478,
@@ -2937,10 +2937,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/47",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -3180,10 +3180,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/continuum/blob/9a87dc4e1a1536a53c427d0c232de1bb2b09fc16/studies/equilibrium-resolution-obstructions/kerr_newman_fourth_bounce_replication/REPORT.md",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
       "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "time_bucket": "older_updated_last_24h",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -4703,9 +4703,9 @@
       "id": "Foundation-0/math0#515",
       "category": "candidate",
       "title": "Hagihara Conjecture 3.3: candidate complete solution",
-      "result": "Necessity of condition (II) in Conjecture 3.3 of arXiv:2611.10920v2 for all real rational coefficients under the stated hypotheses, in cases II-1, II-2 and II-3 and at every failure order. If (II) fails, the ultimately positive solutions lie on one line of the three-dimensional solution space. With the paper’s Theorem 3.1 (sufficiency) this gives the full if-and-only-if.",
+      "result": "Necessity of condition (II) in Conjecture 3.3 of arXiv:2611.10920v2 for all real rational coefficients under the paper’s hypotheses (−1/3 − 1/(9x²) ≼₃ P(x) ≺₂ 1 − 2/x and Q nonzero on the natural numbers), in cases II-1, II-2 and II-3 and at every failure order. If (II) fails, the ultimately positive solutions lie on one line of the three-dimensional solution space. With the paper’s Theorem 3.1 (sufficiency) this gives the full if-and-only-if.",
       "evidence": "Read the pinned report. Replayed both supplied programs at the pinned head: 14 of 14 checks, and separately 11 identities and 16 rational witnesses. The report states an independent review of the written proof.",
-      "limits": "Hand proof, not formalised in Lean; the replays cover the algebra and the witnesses, not the analytic estimates. Sufficiency is quoted from the paper and not re-audited. N1 provisional: discrete Levinson or Benzaid–Lutz theory may already imply part of it. Stated for v2 of the paper only. Not refereed. Supersedes #512 (case II-2, dimension at most two).",
+      "limits": "Hand proof, not formalised in Lean; the replays cover the algebra and the witnesses, not the analytic estimates. Sufficiency is quoted from the paper and not re-audited. N1 provisional: discrete Levinson or Benzaid–Lutz theory may already imply part of it. Stated for v2 of the paper only, where the HTML edition numbers it Conjecture 7 and itself proves only part of the necessity, leaving cases (2-b) and (2-c) open. Not refereed. Supersedes #512 (case II-2, dimension at most two).",
       "pr_url": "https://github.com/Foundation-0/math0/pull/515",
       "repository": "Foundation-0/math0",
       "pr_number": 515,
@@ -4884,6 +4884,60 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Moissanite-Labs/kernels/blob/bdb51146490bfa71ea15aa2396ba9fcc31962a50/studies/kernels103-stage1-graph-reader/STAGE1_GPU_BENCHMARK_REPORT.md",
       "publication_note": "Stopped diagnostic; do not present as a promoted capability.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
+    },
+    {
+      "id": "Moissanite-Labs/kernels#106",
+      "category": "negative",
+      "title": "Scope and polarity gate: small transformer loses to a linear probe",
+      "result": "On the same three seeds, a 124,618-parameter transformer made 230 false writes of 1,728 and answered 61 of 216 queries; the existing 13,831-parameter linear probe made none and answered 157. The transformer stored all 72 possessive denials as facts and the probe rejected all 72.",
+      "evidence": "Read the pinned report. Replayed the supplied verifier (six score tapes, twelve tables, 2,592 paired denials) and its 41 of 41 mutation controls. The GPU run itself was not repeated.",
+      "limits": "Verdict SHORT_GATE_INFEASIBLE at 16K tokens: no learned gate passed validation on all three seeds, so no long run took place. The probe also missed one unseen phrasing and failed the test gate. Synthetic single sentences, shared templates, one laptop GPU.",
+      "pr_url": "https://github.com/Moissanite-Labs/kernels/pull/106",
+      "repository": "Moissanite-Labs/kernels",
+      "pr_number": 106,
+      "created_at": "2026-12-30T23:02:02Z",
+      "updated_at": "2026-12-30T23:02:02Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "066b18ebd245563d6caa9b17378c19fbb46c7d51",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Moissanite-Labs/kernels/blob/066b18ebd245563d6caa9b17378c19fbb46c7d51/studies/kernels103-scope-polarity-short-gate/README.md",
+      "publication_note": "Stopped diagnostic; do not present as a promoted capability.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
+    },
+    {
+      "id": "Moissanite-Labs/kernels#107",
+      "category": "theorem",
+      "title": "Twelve bits resolve late references in a controlled language",
+      "result": "For one fixed grammar with a 32-slot ledger, the state needed beyond the ledger has 2,346 distinguishable values, so 12 bits are necessary and sufficient. A reader with that register follows 144 of 144 delayed corrections and 0 of 144 without it. A separate exact linear program decides which gate policies can meet several error limits at once.",
+      "evidence": "Read the pinned proofs. Replayed the supplied exact verifier and its 45 of 45 mutation controls.",
+      "limits": "Hand-written controlled syntax, not a trained model and not general language. In the frozen trained system the same idea recovered 6 of 144 cases. Both programs come from the authors; no priority claimed. The learned extension is a hypothesis.",
+      "pr_url": "https://github.com/Moissanite-Labs/kernels/pull/107",
+      "repository": "Moissanite-Labs/kernels",
+      "pr_number": 107,
+      "created_at": "2026-12-30T23:14:49Z",
+      "updated_at": "2026-12-30T23:14:49Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "578435b99f9aec451ba27d8b062a6bf9e3e2077b",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Moissanite-Labs/kernels/blob/578435b99f9aec451ba27d8b062a6bf9e3e2077b/studies/kernels103-discourse-register-theory/README.md",
+      "publication_note": "Scoped theorem; the 144 of 144 is not a model result.",
       "first_posted_last_24h": true,
       "merged_last_24h": false,
       "updated_last_24h": true,
@@ -5658,13 +5712,14 @@
         },
         {
           "title": "One-way network, 3 links, 6 hops",
-          "line": "360 → 432 computers, against our own study hours earlier, 29 Dec",
+          "line": "336 → 432 computers, against Quantavane’s vertex-symmetric list, 29 Dec; our own 360 came hours earlier",
           "tier": "witness",
-          "status": "Internal record, witness checked",
+          "status": "Witness checked, not proven largest",
           "entry_ids": [
             "Foundation-0/math0#478",
             "Foundation-0/math0#471"
-          ]
+          ],
+          "source_url": "https://github.com/Foundation-0/math0/blob/2cdcd754510a5c5878a9212fe434c87440e8dbdf/studies/cayley-degree-diameter-and-cages-wave2/results/interconnects/d_3_6.json"
         }
       ]
     },
@@ -5686,7 +5741,9 @@
             "Moissanite-Labs/kernels#101",
             "Moissanite-Labs/kernels#102",
             "Moissanite-Labs/kernels#104",
-            "Moissanite-Labs/kernels#105"
+            "Moissanite-Labs/kernels#105",
+            "Moissanite-Labs/kernels#106",
+            "Moissanite-Labs/kernels#107"
           ]
         },
         {
@@ -5801,10 +5858,10 @@
     {
       "entry_id": "Foundation-0/math0#478",
       "metric": "Directed vertex-transitive (3,6)",
-      "prior": "360 (internal #471); 336 best published located; 333 in the vertex-symmetric table",
+      "prior": "336 published by Quantavane; 333 in the Combinatorics Wiki; 360 internal (#471)",
       "new": "432",
-      "record_scope": "Internal improvement of #471; dated table comparison; no adoption or optimality",
-      "verification": "Independent witness replay; group of order 432 and transitivity rechecked",
+      "record_scope": "Vertex-transitive, same class as the table fetched 29 Dec 2026; no adoption or optimality",
+      "verification": "Independent witness replay; transitivity rechecked on the pinned raw adjacency",
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Vertex_Symmetric_Digraphs",
       "record_status": "independently_checked_witness",
       "superseded_by": null,
@@ -7204,8 +7261,8 @@
     }
   ],
   "last_24h": {
-    "from": "2026-12-29T22:47:03Z",
-    "through": "2026-12-30T22:47:03Z",
+    "from": "2026-12-29T23:19:31Z",
+    "through": "2026-12-30T23:19:31Z",
     "new_entry_ids": [
       "Foundation-0/math0#493",
       "Foundation-0/math0#494",
@@ -7219,14 +7276,12 @@
       "Foundation-0/math0#492",
       "Foundation-0/math0#491",
       "Foundation-0/math0#488",
-      "Foundation-0/quotient-lp-bounds#47",
       "Foundation-0/quotient-lp-bounds#48",
       "Foundation-0/quotient-lp-bounds#49",
       "Foundation-0/quotient-lp-bounds#50",
       "Foundation-0/physics0#28",
       "Foundation-0/physics0#29",
       "Foundation-0/physics0#30",
-      "Foundation-0/continuum#106",
       "Foundation-0/physics0#35",
       "Foundation-0/physics0#34",
       "Foundation-0/math0#499",
@@ -7286,14 +7341,17 @@
       "Foundation-0/math0#513",
       "Foundation-0/quotient-lp-bounds#53",
       "Moissanite-Labs/kernels#104",
-      "Moissanite-Labs/kernels#105"
+      "Moissanite-Labs/kernels#105",
+      "Moissanite-Labs/kernels#106",
+      "Moissanite-Labs/kernels#107"
     ],
     "older_newly_merged_entry_ids": [],
     "older_updated_only_entry_ids": [
       "Foundation-0/continuum#104",
       "Moissanite-Labs/holosphere#35",
       "Foundation-0/continuum#102",
-      "Moissanite-Labs/weft-loom#63"
+      "Moissanite-Labs/weft-loom#63",
+      "Foundation-0/continuum#106"
     ],
     "record_register_entry_ids": [
       "Foundation-0/math0#486",
@@ -7319,7 +7377,7 @@
   },
   "since_previous": {
     "from": "2026-12-30T19:23:44Z",
-    "through": "2026-12-30T22:47:03Z",
+    "through": "2026-12-30T23:19:31Z",
     "new_entry_ids": [
       "Foundation-0/math0#515",
       "Foundation-0/math0#514",
@@ -7327,7 +7385,9 @@
       "Foundation-0/math0#513",
       "Foundation-0/quotient-lp-bounds#53",
       "Moissanite-Labs/kernels#104",
-      "Moissanite-Labs/kernels#105"
+      "Moissanite-Labs/kernels#105",
+      "Moissanite-Labs/kernels#106",
+      "Moissanite-Labs/kernels#107"
     ],
     "older_newly_curated_entry_ids": [
       "Foundation-0/math0#375",
@@ -7348,11 +7408,12 @@
     ],
     "updated_entry_ids": [
       "Foundation-0/continuum#102",
+      "Foundation-0/math0#349",
       "Foundation-0/math0#478",
       "Foundation-0/math0#390",
       "Foundation-0/verge#41"
     ],
-    "observed_new_pr_count": 15,
-    "observed_delta_pr_count": 17
+    "observed_new_pr_count": 21,
+    "observed_delta_pr_count": 23
   }
 }

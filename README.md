@@ -4,7 +4,7 @@ Last week of 2026 breakthrough tracker.
 
 ## Website
 
-https://foundation-0.github.io/eoy26/ explains all 195 entries for readers without a technical background, with an interactive picture for each one.
+https://foundation-0.github.io/eoy26/ explains all 197 entries for readers without a technical background, with an interactive picture for each one.
 
 The site is in [docs](docs). It is plain HTML, CSS and JavaScript with no build step, and it shows the snapshot below. To see it locally, run `python3 -m http.server` inside `docs`.
 
@@ -19,7 +19,7 @@ The site is in [docs](docs). It is plain HTML, CSS and JavaScript with no build 
 ## Research data snapshot
 
 <!-- snapshot:start (written by tools/sync.py) -->
-December 25, 00:00 CT through December 30, 16:47 CT (2026-12-30T22:47:03Z). 195 curated entries (49 merged, 146 open); 80 first posted in the latest 24 hours. Since the previous snapshot: 7 new research PRs, 15 older entries newly curated and 4 existing entries updated. 113 named record-comparison rows, not 113 independently confirmed world records.
+December 25, 00:00 CT through December 30, 17:19 CT (2026-12-30T23:19:31Z). 197 curated entries (49 merged, 148 open); 80 first posted in the latest 24 hours. Since the previous snapshot: 9 new research PRs, 15 older entries newly curated and 5 existing entries updated. 113 named record-comparison rows, not 113 independently confirmed world records.
 <!-- snapshot:end -->
 
 - [Changes since previous snapshot](data/breakthroughs-since-previous.md)
@@ -29,6 +29,6 @@ December 25, 00:00 CT through December 30, 16:47 CT (2026-12-30T22:47:03Z). 195 
 - [Catalogue CSV](data/breakthrough-catalogue-updated.csv)
 - [Record comparison CSV](data/breakthrough-record-register.csv)
 - [GF(4) portfolio detail](data/gf4-hermitian-comparison-cells.csv) (127 comparisons, including 2 excluded from the 125 provisional claim; overlaps with earlier packages)
-- [Previous snapshot](https://github.com/Foundation-0/eoy26/tree/071ddd6b5b/data)
+- [Previous snapshot](https://github.com/Foundation-0/eoy26/tree/071ddd6056173cd51797ec65f89269607f7473f2/data)
 
 Preserve qualifiers, exact source links, attribution, and distinction between historical records, record candidates, and known-result certificates.
