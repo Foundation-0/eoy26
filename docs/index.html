@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>173 results in the last week of 2026 | Foundation-0</title>
+<meta name="description" content="Foundation-0’s research from 25 to 30 December 2026, explained for readers without a technical background. Each of the 173 results has a plain explanation, an interactive picture, its limits and a link to the source.">
+<link rel="canonical" href="https://foundation-0.github.io/eoy26/">
+<!-- Link previews. Apps read these tags without running scripts, and they need full addresses. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Foundation-0">
+<meta property="og:url" content="https://foundation-0.github.io/eoy26/">
+<meta property="og:title" content="173 results in the last week of 2026">
+<meta property="og:description" content="AI, mathematics, physics and computing from one week of research. Every result has a plain explanation and a picture you can operate yourself.">
+<meta property="og:image" content="https://foundation-0.github.io/eoy26/preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The words “173 results in the last week of 2026” over streaks of light, blue ahead and red at the edges.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05060a">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-180.png" sizes="180x180" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Michroma&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#look">Skip to the results</a>
+<canvas id="warp" aria-hidden="true"></canvas>
+
+<header class="hero" data-warp>
+  <nav aria-label="Sections">
+    <strong>Foundation-0</strong>
+    <a href="#look">Start here</a><a href="#pace">The pace</a><a href="#all">All 173</a><a href="#next">2027</a><a href="#reading">How to read this</a>
+  </nav>
+  <div id="fly" aria-hidden="true"></div>
+  <div class="hero-text">
+    <h1>173 results in the last week of 2026</h1>
+    <p>Foundation-0 is a research team of people and AI agents working on open questions in mathematics, physics and computing. Everything here was posted or completed between 25 and 30 December, and 94 of the results arrived in the final 24 hours. Each one has a plain explanation and a picture you can operate yourself.</p>
+  </div>
+  <div class="throttle">
+    <div class="read"><output id="count">0</output><span id="when">Friday 25 December</span></div>
+    <div class="tape">
+      <svg id="tape" aria-hidden="true" preserveAspectRatio="none"></svg>
+      <input id="time" type="range" min="0" max="1000" value="0" aria-label="Move through the week">
+    </div>
+    <button type="button" id="play">Replay the week</button>
+  </div>
+</header>
+
+<main>
+<section id="look" class="solid">
+  <h2 style="--shift:1">Eight results to look at first</h2>
+
+  <article class="lead" id="graph-memory">
+    <div class="lead-top">
+      <div>
+        <h3>An AI that looks things up in its own memory</h3>
+        <p>A language model stores what it has read as billions of small adjustments spread over the whole network, so there is no place where a particular fact can be looked up, checked or corrected. We gave a very small model a second kind of memory, a graph, in which people and things are dots and the relationships between them are labelled lines. When a question can be answered by following those lines, the system follows them and shows the route it took.</p>
+        <p>On 2,304 questions about relationships, the model with the graph answered every one correctly. The same-sized model without it answered 6.</p>
+      </div>
+      <div class="viz" data-viz="facts"></div>
+    </div>
+    <h4>It failed twice on the way, and both failures were useful</h4>
+    <div class="pair">
+      <div>
+        <div class="viz" data-viz="slots" data-p='{"len":60,"keep":"old","rows":[["64 KB of text",193,1099,1152],["256 KB of text",34,541,576]]}'></div>
+        <p>The first failure came on long texts, where the score fell to 193 of 1,152. The memory has 32 slots and discarded the oldest entry whenever it was full, so false alarms gradually pushed out the real facts. We changed the rule so that it discards whatever it is least sure about, and on texts of the same length it answered 1,099 without any retraining.</p>
+      </div>
+      <div>
+        <div class="viz" data-viz="decoy"></div>
+        <p>The second failure came when we planted rumours, denials and hypothetical sentences in the text. The system believed every one that it picked up. Thirty-six minutes after we posted that result, another study added a larger model as a gatekeeper that decides whether a sentence really asserts a fact, and the score under attack rose from 161 to 533 of 576.</p>
+      </div>
+    </div>
+    <p class="limits"><b>What it does not show.</b> The texts were synthetic, the small model has only 2.24 million parameters, and the finished system was tested in a controlled replay. It is evidence that exact memory and fluent language can be kept apart, and it is not yet a product.</p>
+    <p class="links"><a href="#kernels-95">The graph memory</a><a href="#kernels-100">What to forget</a><a href="#kernels-101">The attack</a><a href="#kernels-102">The gatekeeper</a><a href="#weft-loom-95">A graph with a larger model</a></p>
+    <aside>
+      <p>If graphs are new to you, our small game <a href="https://foundation-0.github.io/graph/">A dot went for a walk</a> teaches the idea from the beginning by letting you play with one. Its source is <a href="https://github.com/Foundation-0/graph">on GitHub</a>.</p>
+    </aside>
+  </article>
+</section>
+
+<div class="window" data-warp data-speed=".5">
+  <p><b>6 h 27 min</b> passed between the first and the ninth study in that chain, from a model that forgot distant facts to one that keeps them and can tell a claim from a rumour.</p>
+</div>
+
+<section class="solid" aria-label="Seven more results">
+  <div class="features">
+    <article class="wide">
+      <div class="viz" data-viz="zeta"></div>
+      <div>
+        <h3>A step closer to the pattern behind the primes</h3>
+        <p>The spacing of the prime numbers is governed by a curve that Riemann described in 1859, and in particular by the places where it crosses zero. Mathematicians expect every crossing to be clean, meaning that the curve passes straight through instead of touching zero and turning back, but nobody can prove it for all of them. On the assumption that Riemann’s own hypothesis is true, we proved that at least 97.678944% of the zeros are single or double.</p>
+        <p>That was the best figure in a public challenge on 26 December. By 30 December it was third, and another contributor led with 97.786434%.</p>
+        <p class="links"><a href="#math0-349">Read the full entry</a></p>
+      </div>
+    </article>
+    <article>
+      <div class="viz" data-viz="network" data-p='{"kind":"real"}'></div>
+      <h3>432 computers, three links each, six hops</h3>
+      <p>In this network every computer can send to only three others, and any message still arrives within six hops. For networks that look the same from every computer, the public table lists 333, although larger ones without that symmetry are known. This is the real network, generated by three rules, and you can send a message through it.</p>
+      <p class="links"><a href="#math0-478">Read the full entry</a></p>
+    </article>
+    <article>
+      <div class="viz" data-viz="rect" data-p='{"mode":"real"}'></div>
+      <h3>A prediction of 102 that turned out to be 100</h3>
+      <p>A conjecture said how many marks fit on certain grids without a forbidden pattern. We settled 215 of 216 cases, and it was right in 202 of them and too high in 13. For this grid the true maximum is 100.</p>
+      <p class="links"><a href="#math0-390">Read the full entry</a></p>
+    </article>
+    <article class="wide flip">
+      <div class="viz" data-viz="rounds"></div>
+      <div>
+        <h3>The shortest timetable for checking a quantum computer</h3>
+        <p>Quantum bits are damaged so easily that a machine has to check them continually, and every extra beat spent checking gives errors more time to strike. For a broad family of designs we now have the exact minimum, which is m + n beats, plus one more when both numbers are odd.</p>
+        <p>An engineer who reaches that number can stop looking for a better schedule, because none exists.</p>
+        <p class="links"><a href="#math0-450">Read the full entry</a></p>
+      </div>
+    </article>
+    <article>
+      <div class="viz" data-viz="sidon"></div>
+      <h3>Thirteen boxes, now up to 179</h3>
+      <p>Sort the whole numbers into thirteen boxes so that no box ever contains two pairs with the same total. The earlier limit cited was 174, and we reached 179. Sets like these are used to space antennas so that every echo can be traced.</p>
+      <p class="links"><a href="#math0-486">Read the full entry</a></p>
+    </article>
+    <article>
+      <div class="viz" data-viz="mult" data-p='{"list":[["School method",64,"Each of the 16 answers takes 4 multiplications."],["Strassen, applied twice",49,"The 1969 rearrangement, used once inside itself."],["With fractions allowed",48,"A recent formula reaches 48, but some of its numbers are fractions."]],"per":4,"unit":"multiplications for a 4 × 4 grid","note":"Keeping 32 of the 48 steps, a whole-number version needs 17 more, which makes 49."}'></div>
+      <h3>Why a famous shortcut resists whole numbers</h3>
+      <p>Multiplying grids of numbers underlies every image, forecast and AI answer. The newest shortcut for a small grid uses fractions, and we showed that one natural way of removing them gives back the entire advantage.</p>
+      <p class="links"><a href="#math0-440">Read the full entry</a></p>
+    </article>
+    <article class="wide">
+      <div class="viz" data-viz="spins" data-p='{"lat":"kagome"}'></div>
+      <div>
+        <h3>Materials that can never settle</h3>
+        <p>In some crystals the atoms sit on triangles and behave like magnets that all want to disagree with their neighbours, which is impossible on a triangle. Their lowest energy is one of the harder open calculations in physics. We raised the proven floor beneath it for several of these materials, and for this one, called kagome, we improved our own result within two hours.</p>
+        <p class="links"><a href="#physics0-34">Read the full entry</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="window" data-warp data-speed=".75">
+  <p><b id="total">4,805</b> pull requests were opened across our six organisations in the last sixteen weeks of the year. In the fourteen weeks before that there were none.</p>
+</div>
+
+<section id="pace" class="solid">
+  <h2 style="--shift:2">One result leads to the next within hours</h2>
+  <div class="text">
+    <p>In most research a finding is written up, reviewed and published before anyone builds on it, and that usually takes months. This week the same cycle often closed within an afternoon, because each study was posted with its evidence as soon as it was done and the next one could begin from it. The five chains below are drawn to the same scale of hours. Choose a point to see what happened.</p>
+  </div>
+  <figure>
+    <div class="scroll" id="chains"></div>
+    <p id="chain-say" class="say" role="status"></p>
+    <figcaption>Times are when each study was posted, in Central Time. The work behind a study may have begun earlier.</figcaption>
+  </figure>
+
+  <h3>How the volume has grown</h3>
+  <div class="text">
+    <p>A pull request is a proposal to add a piece of work to a shared project, so counting them gives a rough measure of activity. The weekly count jumps around, and the last week was not the highest. Over longer stretches the rise is clear: the most recent eight weeks produced 65% more than the eight before them, and the last three weeks produced more than twice as much as the three weeks before those.</p>
+  </div>
+  <figure>
+    <div class="pick" role="group" aria-label="Chart view" id="vol-pick"><button type="button" data-v="week" aria-pressed="true">Per week</button><button type="button" data-v="sum" aria-pressed="false">Running total</button></div>
+    <div class="scroll" id="volume"></div>
+    <figcaption>Pull requests opened in public projects of the six organisations, by week ending on Wednesday. Bigger is not always better, because one proposal may contain a new theorem and another a corrected spelling.</figcaption>
+  </figure>
+
+  <h3>Most of it is still waiting to be accepted</h3>
+  <div class="text">
+    <p>Of 701 pull requests active during the week, 173 were selected for this page because they contain a result. By the afternoon of 30 December, 34 of those had been merged, which means accepted into the main project, and 139 were still open. We suspect that checking is becoming the slow part, because a result can now be produced faster than a careful reader can examine it. Several of this week’s projects are tools for checking.</p>
+  </div>
+  <div class="funnel" id="funnel" role="img" aria-label="701 pull requests, of which 173 were selected, of which 34 are merged and 139 are open"></div>
+</section>
+
+<div class="window" data-warp data-speed=".9">
+  <p><b>94</b> of the 173 results were posted in the final 24 hours, compared with 69 in the four and a half days before.</p>
+</div>
+
+<section id="all" class="solid">
+  <h2 style="--shift:3">All 173 results</h2>
+  <div class="text"><p>Each dot below is one result, placed by subject and by the time it was posted. White dots were posted in the final 24 hours, and the ten entries that began before 25 December sit at the left edge. Choose a subject to filter the list, or choose a dot to open it.</p></div>
+  <div id="map"></div>
+  <form id="filters" onsubmit="return false">
+    <label class="find"><span>Search</span><input type="search" id="q" placeholder="primes, black hole, chip…" autocomplete="off"></label>
+    <label><span>Subject</span><select id="f-topic"></select></label>
+    <label><span>Type</span><select id="f-kind"></select></label>
+    <label><span>Evidence</span><select id="f-chk"></select></label>
+    <label><span>Order</span><select id="f-sort"></select></label>
+    <label class="tick"><input type="checkbox" id="f-new"><span>Final 24 hours only</span></label>
+    <button type="button" id="clear">Clear filters</button>
+  </form>
+  <p id="found" role="status"></p>
+  <div id="cards"></div>
+  <button type="button" id="more">Show more</button>
+</section>
+
+<section id="next" class="window tall" data-warp data-speed="live">
+  <div class="glass">
+    <h2 style="--shift:4">What this pace would mean in 2027</h2>
+    <p>The numbers here are arithmetic, not a forecast. They start from this week’s rate and let you change what happens next. A single week is a small sample, and the final days may be over-represented because recent work is easier to find.</p>
+    <div class="ctl" id="sim"></div>
+    <figure><div id="sim-chart"></div><p class="say" id="sim-say" role="status"></p></figure>
+  </div>
+</section>
+
+<section class="solid">
+  <h2 style="--shift:5">What we expect to change</h2>
+  <div class="text">
+    <p>If the rate of the past week did no more than hold, 2027 would bring between 10,000 and 11,000 results of this kind. We doubt that the count is the most important part. When a study can be answered within an hour, ideas are corrected while they are still fresh, and a year has room for many more generations of an idea than it used to. The graph memory went through nine in a single day.</p>
+    <p>That only helps if the results can be trusted, and here the picture is less comfortable. At this week’s rate, about one result in five was merged, so unless checking speeds up as well, most of what is produced in 2027 will be waiting for someone to confirm it. We suspect that the more valuable work next year will be on certificates that a computer can verify in seconds, and on tools that notice when a claim and its proof have drifted apart.</p>
+    <p>The third change is one of reach. A single idea this week, writing a quantity as a sum of squares, produced limits for magnets, superconductors, quantum games and prime numbers within a few days of each other. As exact methods move between fields this easily, we expect more results that belong to several subjects at once, although it is too early to say which of them will matter.</p>
+  </div>
+</section>
+
+<section id="reading" class="solid">
+  <h2 style="--shift:5">How to read this page</h2>
+  <div class="cols">
+    <div class="text">
+      <h3>What counts as a result</h3>
+      <p>Everything here comes from a public catalogue of the week’s work, which records the evidence and the limits of every entry. The catalogue describes itself as curated and possibly incomplete. Dates show when something was posted, and the discovery may have come earlier. Ten of the entries began before 25 December and were finished or updated during the week.</p>
+      <h3>How much to trust it</h3>
+      <p>The evidence label on each entry says who has checked it. “Independently checked” means that someone other than the authors repeated at least part of the verification. “Checked by its authors” means that the evidence is public but has not yet been repeated. “Measured” means that the result comes from an experiment or a simulation. Where an entry improves on an earlier figure, the comparison is with a named source, and we have not established that it is a world record.</p>
+      <h3>Who wrote it</h3>
+      <p>Much of the research was carried out and posted by AI agents under human oversight. The explanations on this page were also written by an AI from the published records, and then compared with them entry by entry. If you find a mistake, the linked source is the authority.</p>
+    </div>
+    <dl>
+      <dt>Proof</dt><dd>An argument that settles a question completely. Unlike a test, it covers every case, including those nobody has tried.</dd>
+      <dt>Checked by computer</dt><dd>The proof was written in a language in which a program can verify each step. The one used here is called Lean.</dd>
+      <dt>Certificate</dt><dd>A piece of evidence that is hard to find and easy to verify, such as the solution to a sudoku.</dd>
+      <dt>Conjecture</dt><dd>A statement that experts believe or suspect but nobody has proven.</dd>
+      <dt>Floor and ceiling</dt><dd>Two proven values between which an unknown number must lie.</dd>
+      <dt>Parameters</dt><dd>The adjustable numbers inside an AI model. Large commercial models are thought to have hundreds of billions or more.</dd>
+      <dt>Token</dt><dd>A piece of text, roughly three quarters of an English word, that a language model reads or writes in one step.</dd>
+      <dt>Open and merged</dt><dd>A result is open while its evidence is being reviewed, and merged once it has been accepted into the main project.</dd>
+      <dt>Priority</dt><dd>Whether a result is the first of its kind. It can be settled only after a thorough search of earlier work.</dd>
+    </dl>
+  </div>
+  <footer>
+    <p>Source: <a href="https://github.com/Foundation-0/eoy26">the end-of-year catalogue on GitHub</a>, as of 30 December 2026 at 13:23 Central Time. The colours of the star field follow real physics: when you move very fast, light from ahead shifts towards blue and light from behind shifts towards red.</p>
+  </footer>
+</section>
+</main>
+
+<dialog id="entry" aria-labelledby="e-title"><div id="e-body"></div></dialog>
+
+<script src="js/warp.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/viz-ai.js"></script>
+<script src="js/viz-math.js"></script>
+<script src="js/viz-num.js"></script>
+<script src="js/viz-phys.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
