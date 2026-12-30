@@ -257,6 +257,7 @@ def board(d, by):
             need(not re.search(r'\bmerged\b', st['status']) or merged, f'{where}: called merged while its lead entry is open')
             need(('andidate' in st['status']) == (st['tier'] == 'candidate'), f'{where}: tier and status disagree')
             t, line, status = (html.escape(st[k], quote=False) for k in ('title', 'line', 'status'))
+            line = re.sub(r' ([≈≥≤=×+−]) ', '\u00a0\\1\u00a0', line)  # a formula never breaks at its sign
             figure = f'<b>{html.escape(st["figure"], quote=False).replace("→", "<i>→</i>")}</b>' if st.get('figure') else ''  # the measured change, set large
             rows[st['tier'] == 'candidate'] += (f'          <li><a href="#{slug(lead["id"])}">{t}</a>{figure}<span>{line}</span>'
                                                 f'<small><i class="tier {st["tier"]}"></i>{status}. <a href="{html.escape(st.get('source_url') or lead['source_url'])}" aria-label="Source: {html.escape(st["title"])}">Source</a></small></li>\n')
