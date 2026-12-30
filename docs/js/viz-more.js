@@ -65,6 +65,25 @@
     say: (s, p) => (s.b < 0 ? 'Now tap a second dot.' : linked(s.a, s.b) ? 'Those two are linked already.' : 'That extra link would close a loop of three.') + ' These ten dots hold 15 links, the most possible without a loop of three or four.' + (p.note ? ' ' + p.note : '')
   };
 
+  // ---------- prism: any two sets of separate links fit the seven-sided prism ----------
+  const FRAME = range(7).flatMap(i => [[i, (i + 1) % 7], [i + 7, (i + 1) % 7 + 7], [i, i + 7]]);
+  const pairUp = k => { const o = range(14); for (let i = 13; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [o[i], o[j]] = [o[j], o[i]]; } return range(k).map(i => [o[2 * i], o[2 * i + 1]]); };
+  const layOut = E => {
+    const nb = range(14).map(i => [...new Set(E.flatMap(([a, b]) => a === i ? [b] : b === i ? [a] : []))]), seen = new Set(), rings = [], paths = [];
+    range(14).sort((a, b) => (nb[a].length > 1) - (nb[b].length > 1)).forEach(i => { if (seen.has(i)) return; const o = [i]; seen.add(i); for (let x; (x = nb[o.at(-1)].find(j => !seen.has(j))) !== undefined;) { o.push(x); seen.add(x); } (nb[i].length > 1 ? rings : paths).push(o); });
+    const at = {}; let c = 0; const lap = (a, b) => [...range(b - a).map(i => a + i), ...range(b - a).map(i => b - 1 - i + 7)];
+    rings.forEach(o => { lap(c, c + o.length / 2).forEach((q, i) => { at[o[i]] = q; }); c += o.length / 2; });
+    const rest = lap(c, 7); paths.flat().forEach((x, i) => { at[x] = rest[i]; }); return { at, rings: rings.length, paths: paths.filter(o => o.length > 1).length };
+  };
+  V.prism = {
+    hint: 'Draw new links and see them move onto the prism.',
+    init: () => ({ k: 5, a: [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9]], b: [[1, 2], [3, 0], [5, 6], [7, 8], [10, 11]] }),
+    ctl: () => [R('k', 'Links of each colour', 1, 7), B('Draw new links', s => { s.a = pairUp(s.k); s.b = pairUp(s.k); })],
+    draw: s => { if (s.a.length !== s.k) { s.a = pairUp(s.k); s.b = pairUp(s.k); } const m = s.m = layOut([...s.a, ...s.b]), L = i => seat(i, 14, 74, 88, 100), Q = i => seat(i % 7, 7, i < 7 ? 84 : 46, 268, 104), both = (f, g) => s.a.map(e => li(...f(g(e[0])), ...f(g(e[1])), C, 5)).join('') + s.b.map(e => li(...f(g(e[0])), ...f(g(e[1])), H, 2.5)).join('');
+      return FRAME.map(e => li(...Q(e[0]), ...Q(e[1]), '#3a4663', 1.5)).join('') + both(L, i => i) + both(Q, i => m.at[i]) + range(14).map(i => ci(...L(i), 5, I) + ci(...Q(m.at[i]), 5, I)).join(''); },
+    say: s => `The links form ${s.m.rings || 'no'} ring${s.m.rings === 1 ? '' : 's'} and ${s.m.paths || 'no'} path${s.m.paths === 1 ? '' : 's'}, and every one of them lies on an edge of the prism. This works for any two sets, and there are 2,390,480 sets to choose from.`
+  };
+
   // ---------- evenlines: the 34-point set ----------
   const LAY = [['.#.....#.', '.........', '...#.#...', '.........', '.#.#.#.#.'], ['###...###', '#.#...#.#', '.........', '#.......#', '##.#.#.##']], P34 = [-1, 0, 1].flatMap(z => LAY[z ? 0 : 1].flatMap((r, j) => [...r].flatMap((c, i) => c === '#' ? [[i - 1, 4 - j, z]] : [])));
   const gcd = (a, b) => b ? gcd(b, a % b) : Math.abs(a), unit = v => { const g = v.reduce(gcd, 0), s = v.find(x => x) < 0 ? -1 : 1; return v.map(x => x / g * s + 0); };

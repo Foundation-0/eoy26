@@ -1,7 +1,7 @@
 {
   "scope": {
     "from": "2026-12-25T06:00:00Z",
-    "through": "2026-12-30T23:19:31Z",
+    "through": "2026-12-30T23:55:33Z",
     "timezone": "America/Chicago",
     "organizations": [
       "Foundation-0",
@@ -12,20 +12,20 @@
       "siliconcordat"
     ],
     "search": "GitHub PR created OR updated during window; union deduplicated by PR ID; includes earlier PRs newly merged in window. Snapshot may omit non-PR work, private/inaccessible repositories, uncommitted work and search indexing delays.",
-    "pr_count": 715,
-    "merged_pr_count": 238,
-    "curated_count": 197,
+    "pr_count": 719,
+    "merged_pr_count": 240,
+    "curated_count": 199,
     "headliner_count": 23,
-    "notes": "Six-org created/updated/merged search; exact-head source links. PR dates are not discovery dates. Distinguish provisional comparison, independently replayed evidence, known-result certificates, and negative results; no worldwide-priority guarantee. Private/security findings excluded. This edition adds nine studies posted after the previous cutoff and fifteen in-window studies merged on 29 December that earlier editions had omitted; related_pr_ids lists superseded or companion PRs that are not counted separately.",
-    "pr_count_note": "Fresh count: 715 distinct public PRs created or updated in the window across the six organizations, 238 of them merged, this repository included. The previous figure of 701 was accumulated from incremental scans.",
+    "notes": "Six-org created/updated/merged search; exact-head source links. PR dates are not discovery dates. Distinguish provisional comparison, independently replayed evidence, known-result certificates, and negative results; no worldwide-priority guarantee. Private/security findings excluded. This edition adds two studies posted after the previous cutoff and updates one; related_pr_ids lists superseded or companion PRs that are not counted separately.",
+    "pr_count_note": "Count: 719 distinct public PRs created or updated in the window across the six organizations, 240 of them merged, this repository included.",
     "headliner_count_note": "Original lead entries retained for traceability; this is not a count of independently confirmed breakthroughs. The editorial shortlist groups related entries and separates settled questions, theorems, records and experiments.",
-    "last_24h_from": "2026-12-29T23:19:31Z",
-    "last_24h_new_count": 80,
+    "last_24h_from": "2026-12-29T23:55:33Z",
+    "last_24h_new_count": 69,
     "last_24h_older_merged_count": 0,
-    "last_24h_older_updated_count": 5,
+    "last_24h_older_updated_count": 4,
     "merged_curated_count": 49,
-    "open_curated_count": 148,
-    "previous_through": "2026-12-30T19:23:44Z"
+    "open_curated_count": 150,
+    "previous_through": "2026-12-30T23:19:31Z"
   },
   "entries": [
     {
@@ -1454,8 +1454,8 @@
       "publication_note": "Include only as a falsified route/limitation.",
       "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "older_updated_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2451,10 +2451,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/blob/288e5e36645749639853b538d574861d224b5fd9/studies/sidon-ramsey-sr13-extremal-witnesses/lean/SidonRamseySR13.lean",
       "publication_note": "Record/finite construction shelf; not general solve or worldwide priority.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "independently_checked_witness",
       "record_comparison_count": 1
     },
@@ -2478,10 +2478,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/blob/37c89257642a9eb4345cf382a8399363767988a4/studies/bilayer-qldpc-circuit-codesign/README.md",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2505,10 +2505,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/blob/5c97cd1a9ee955efc07a80c41a55bf4f72342647/studies/quantum-holonomy-circuit-qldpc/README.md",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2532,10 +2532,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/blob/6b6f3071f7e8df618c9df8d0e3a31b7b333766ca/studies/fmm-wave2-circuit-reductions/README.md",
       "publication_note": "Record/finite construction shelf; not general solve or worldwide priority.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "named_comparator_candidate",
       "record_comparison_count": 2
     },
@@ -2559,10 +2559,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/pull/484",
       "publication_note": "Record/finite construction shelf; not general solve or worldwide priority.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
       "record_comparison_count": 1
     },
@@ -2667,10 +2667,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/pull/483",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2694,10 +2694,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/pull/485",
       "publication_note": "Supporting research; not a confirmed headliner.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2802,10 +2802,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/pull/488",
       "publication_note": "Supporting research; not a confirmed headliner.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2964,10 +2964,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/48",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2991,10 +2991,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/49",
       "publication_note": "Record/finite construction shelf; not general solve or worldwide priority.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
       "record_comparison_count": 1
     },
@@ -3072,10 +3072,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/physics0/pull/28",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -3099,10 +3099,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/physics0/blob/71ed7089782eb29353da601c54a6cb84f025c1c6/certs/fluids-plasma/fluid-swift-hohenberg-spectral-gap/README.md",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -3126,10 +3126,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/physics0/pull/30",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -3137,21 +3137,21 @@
       "id": "Foundation-0/continuum#102",
       "category": "negative",
       "title": "Rotating entropic-wall obstruction",
-      "result": "Ricci wall leaves Kerr unchanged; spherical repair not stable under general rotation. Clock-wall third bounce in the low-spin wall-30 case passes T1–T7 by the direct route and by the Orda bridge. The wall-100 case stays inside all seven limits but does not count under the registered rule. Three milder fourth-bounce controls agree with #106 to 0.2% or better.",
-      "evidence": "Read the pinned check. Independent implementations agree in the qualified case; energy-normalized constraint gate; own-term normalization fails.",
-      "limits": "Working draft, no novelty claimed. Wall-100 fails the agreement rule on the largest light, and its coarser run loses 20% of the charge. Two higher-spin wall-100 crossings unresolved; with a weak wall and high spin T4 and T7 fail. Endless no-radiation solution geodesically incomplete; no generic regularity proof.",
+      "result": "Ricci wall leaves Kerr unchanged; spherical repair not stable under general rotation. Clock-wall third bounce in the low-spin wall-30 case passes T1–T7 by the direct route and by the Orda bridge. The wall-100 case stays inside all seven limits but does not count under the registered rule. Three milder fourth-bounce controls agree with #106 to 0.2% or better. Before phase 3 the strongly charged interior changes in steps: in four preregistered cases 67 of 67 velocity pairs obey the rule v→2−v or v→1−v.",
+      "evidence": "Read the pinned check. Independent implementations agree in the qualified case; energy-normalized constraint gate; own-term normalization fails. Author test CASCADE.md read, not rerun.",
+      "limits": "Working draft, no novelty claimed. Wall-100 fails the agreement rule on the largest light, and its coarser run loses 20% of the charge. Two higher-spin wall-100 crossings unresolved; with a weak wall and high spin T4 and T7 fail. Endless no-radiation solution geodesically incomplete; no generic regularity proof. The step rule is known from the study of singularities and is confirmed for at most five steps at one place; the bridge does not cross phase 3 in the (0.9, 0.1, 30) case.",
       "pr_url": "https://github.com/Foundation-0/continuum/pull/102",
       "repository": "Foundation-0/continuum",
       "pr_number": 102,
       "created_at": "2026-12-29T08:23:26Z",
-      "updated_at": "2026-12-30T21:45:28Z",
+      "updated_at": "2026-12-30T23:46:11Z",
       "merged_at": null,
       "status": "open",
       "date_basis": "new_in_window",
-      "head_sha": "7a218674aa4dfc3697af48e1a13c52c20cf9a030",
+      "head_sha": "5b62fa40a181e448eae734d3f859a4b93d74e378",
       "merge_commit_sha": null,
       "author": "orda-aska",
-      "source_url": "https://github.com/Foundation-0/continuum/blob/7a218674aa4dfc3697af48e1a13c52c20cf9a030/studies/entropic-madelung-equilibrium/THIRD_BOUNCE_CHECK.md",
+      "source_url": "https://github.com/Foundation-0/continuum/blob/5b62fa40a181e448eae734d3f859a4b93d74e378/studies/entropic-madelung-equilibrium/THIRD_BOUNCE_CHECK.md",
       "publication_note": "Research boundary/negative result only.",
       "first_posted_last_24h": false,
       "merged_last_24h": false,
@@ -5384,6 +5384,60 @@
       "related_pr_ids": [
         "Foundation-0/math0#465"
       ]
+    },
+    {
+      "id": "Foundation-0/math0#517",
+      "category": "candidate",
+      "title": "Fang–Huang Question 7.1: negative answer and extensions",
+      "result": "Question 7.1 of arXiv:2611.27793 asks whether a connected graph H attains maximum H-intersecting density 2^(−e(H)) exactly when it is vertex-transitive. Vertex transitivity is not sufficient: the complement of the 7-prism (14 vertices, 70 edges, connected, vertex-transitive) is beaten for every n≥14, since the 2,390,480 complements of matchings on 14 points exceed 2^21. The report proves the same for every larger prism and adds a 38-regular family whose ratio (149405/131072)^a is unbounded.",
+      "evidence": "Read the pinned proof; the base case needs no computer. Recomputed the count and embedded all 243 types of union of two matchings with separate code for this catalogue. Replayed both supplied exact checkers.",
+      "limits": "The prism counterexample was already in the body of public issue solved-conjectures #3644, opened 27 Dec 2026, which describes it as awaiting independent review; no priority is claimed for it. The converse, whether equality forces vertex transitivity, stays open. Extensions are N1 provisional and were not separately refereed here.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/517",
+      "repository": "Foundation-0/math0",
+      "pr_number": 517,
+      "created_at": "2026-12-30T23:34:36Z",
+      "updated_at": "2026-12-30T23:34:36Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "0e58178b57b67c2af227f897bd38c241d199846c",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/0e58178b57b67c2af227f897bd38c241d199846c/studies/fang-huang-3644/REPORT.md",
+      "publication_note": "Pending solve with prior public credit. Do not present as first discovery.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
+    },
+    {
+      "id": "Moissanite-Labs/kernels#108",
+      "category": "negative",
+      "title": "Residual adapter gate: repairs denials, still short of the probe’s gate",
+      "result": "A residual adapter answers 146 and 115 of 216 questions on two test sets, against 59 and 54 for the earlier bottleneck transformer and 157 and 121 for the linear probe. It rejects all 72 possessive denials on both sets, where the bottleneck stored all 72. On the fresh set it still stored 32 false facts.",
+      "evidence": "Read the pinned report. Replayed the supplied verifier on the stored score tables (42,336 decisions). The GPU run itself was not repeated.",
+      "limits": "Verdict SHORT_GATE_INFEASIBLE at 16K tokens: no learned arm passed on any seed of either set. The adapter abstains on true statements in unseen phrasing. Synthetic text, one laptop GPU.",
+      "pr_url": "https://github.com/Moissanite-Labs/kernels/pull/108",
+      "repository": "Moissanite-Labs/kernels",
+      "pr_number": 108,
+      "created_at": "2026-12-30T23:26:08Z",
+      "updated_at": "2026-12-30T23:26:08Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "774848d5ec7adc5f51e040b37f2cc2b91d493213",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Moissanite-Labs/kernels/blob/774848d5ec7adc5f51e040b37f2cc2b91d493213/studies/kernels103-residual-adapter-dual-holdout/README.md",
+      "publication_note": "Stopped diagnostic; do not present as a promoted capability.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
     }
   ],
   "editorial_shortlist": [
@@ -5450,6 +5504,15 @@
           "status": "Candidate, not reviewed outside",
           "entry_ids": [
             "Foundation-0/math0#514"
+          ]
+        },
+        {
+          "title": "Fang–Huang Question 7.1",
+          "line": "No, by a symmetric graph on 14 points; first posted in a public issue on 27 Dec, proved again and extended here",
+          "tier": "candidate",
+          "status": "Candidate, not reviewed outside",
+          "entry_ids": [
+            "Foundation-0/math0#517"
           ]
         },
         {
@@ -5592,134 +5655,148 @@
       "stories": [
         {
           "title": "Zeta zeros, simple or double",
-          "line": "97.678711% → 97.678944%, assuming RH; first in the public challenge on 26 Dec, third by 30 Dec",
+          "line": "Zeros proven simple or double, assuming RH; first in the public challenge on 26 Dec, third by 30 Dec",
           "tier": "external",
           "status": "External record, since overtaken",
           "entry_ids": [
             "Foundation-0/math0#349"
-          ]
+          ],
+          "figure": "97.678711% → 97.678944%"
         },
         {
           "title": "Girth-seven graph of degree 20",
-          "line": "14,232 → 14,204 vertices, against the published cage table, 29 Dec",
+          "line": "Against the published cage table, 29 Dec",
           "tier": "witness",
           "status": "Witness checked, not proven smallest",
           "entry_ids": [
             "Foundation-0/math0#478"
-          ]
+          ],
+          "figure": "14,232 → 14,204 vertices"
         },
         {
           "title": "Sidon–Ramsey number SR(13)",
-          "line": "175 → 180 as lower bound, against arXiv:2611.41715, 29 Dec",
+          "line": "Lower bound, against arXiv:2611.41715, 29 Dec",
           "tier": "witness",
           "status": "Witness checked, exact value open",
           "entry_ids": [
             "Foundation-0/math0#486"
-          ]
+          ],
+          "figure": "175 → 180"
         },
         {
           "title": "Ramsey R(C₄, C₄, C₄, K₄)",
-          "line": "34 → 37 as lower bound, against survey DS1, 27 Dec; eleven more entries",
+          "line": "Lower bound, against survey DS1, 27 Dec; eleven more entries",
           "tier": "witness",
           "status": "Witness checked, exact value open",
           "entry_ids": [
             "Foundation-0/math0#396",
             "Foundation-0/math0#407"
-          ]
+          ],
+          "figure": "34 → 37"
         },
         {
           "title": "Van der Waerden W(3,3,4,4,4)",
-          "line": "297 → 428 as lower bound, against arXiv:2612.09340, 27 Dec",
+          "line": "Lower bound, against arXiv:2612.09340, 27 Dec",
           "tier": "witness",
           "status": "Witness checked, exact value open",
           "entry_ids": [
             "Foundation-0/math0#414"
-          ]
+          ],
+          "figure": "297 → 428"
         },
         {
           "title": "Covering design C(20, 8, 6)",
-          "line": "1,979 → 1,644 blocks, against the La Jolla archive, 27 Dec",
+          "line": "Against the La Jolla archive, 27 Dec",
           "tier": "witness",
           "status": "Witness checked, not proven smallest",
           "entry_ids": [
             "Foundation-0/math0#408"
-          ]
+          ],
+          "figure": "1,979 → 1,644 blocks"
         },
         {
           "title": "Ruler with 20 marks, distances ≤ 3 times",
-          "line": "Length 116 → 94, against tables from 2021, 27 Dec",
+          "line": "Against tables from 2021, 27 Dec",
           "tier": "witness",
           "status": "Witness checked, not proven shortest",
           "entry_ids": [
             "Foundation-0/math0#385"
-          ]
+          ],
+          "figure": "Length 116 → 94"
         },
         {
           "title": "Line-all-even set in space",
-          "line": "36 → 34 points, against arXiv:2612.11566, 27 Dec",
+          "line": "Against arXiv:2612.11566, 27 Dec",
           "tier": "witness",
           "status": "Witness checked, not proven smallest",
           "entry_ids": [
             "Foundation-0/math0#375"
-          ]
+          ],
+          "figure": "36 → 34 points"
         },
         {
           "title": "10-bit quantum adder",
-          "line": "131 → 79 T gates at fixed width, against arXiv:2612.06602, 30 Dec",
+          "line": "At fixed width, against arXiv:2612.06602, 30 Dec",
           "tier": "table",
           "status": "Checked by its authors",
           "entry_ids": [
             "Foundation-0/math0#498",
             "Foundation-0/math0#499"
-          ]
+          ],
+          "figure": "131 → 79 T gates"
         },
         {
           "title": "Quantum storage, 792 bits, weight-6 checks",
-          "line": "40 → 88 protected bits, against the QEC Challenge, 27 Dec; not the top score",
+          "line": "Against the QEC Challenge, 27 Dec; not the top score",
           "tier": "table",
           "status": "Checked by its authors",
           "entry_ids": [
             "Foundation-0/math0#416"
-          ]
+          ],
+          "figure": "40 → 88 protected bits"
         },
         {
           "title": "Walks on the kagome lattice",
-          "line": "Growth constant ≤ 2.56745 → 2.56542, against the best earlier bound located, 30 Dec",
+          "line": "Growth constant, against the best earlier bound located, 30 Dec",
           "tier": "table",
           "status": "Checked by its authors",
           "entry_ids": [
             "Foundation-0/math0#505"
-          ]
+          ],
+          "figure": "≤ 2.56745 → ≤ 2.56542"
         },
         {
           "title": "Integer 16 × 18 × 23 multiplication",
-          "line": "3,878 → 3,780 products, against an audited catalogue, 29 Dec",
+          "line": "Against an audited catalogue, 29 Dec",
           "tier": "table",
           "status": "Checked by its authors, speed not measured",
           "entry_ids": [
             "Foundation-0/math0#461",
             "Foundation-0/math0#490"
-          ]
+          ],
+          "figure": "3,878 → 3,780 products"
         },
         {
           "title": "Four-symbol code table",
-          "line": "127 distance ceilings lowered, 15 beyond our earlier study, 30 Dec",
+          "line": "Upper limits on distance, 15 of them beyond our earlier study, 30 Dec",
           "tier": "table",
           "status": "Provisional, priority not settled",
           "entry_ids": [
             "Foundation-0/quotient-lp-bounds#51"
-          ]
+          ],
+          "figure": "127 ceilings lowered"
         },
         {
           "title": "One-way network, 3 links, 6 hops",
-          "line": "336 → 432 computers, against Quantavane’s vertex-symmetric list, 29 Dec; our own 360 came hours earlier",
+          "line": "Against Quantavane’s vertex-symmetric list, 29 Dec; our own 360 came hours earlier",
           "tier": "witness",
           "status": "Witness checked, not proven largest",
           "entry_ids": [
             "Foundation-0/math0#478",
             "Foundation-0/math0#471"
           ],
-          "source_url": "https://github.com/Foundation-0/math0/blob/2cdcd754510a5c5878a9212fe434c87440e8dbdf/studies/cayley-degree-diameter-and-cages-wave2/results/interconnects/d_3_6.json"
+          "source_url": "https://github.com/Foundation-0/math0/blob/2cdcd754510a5c5878a9212fe434c87440e8dbdf/studies/cayley-degree-diameter-and-cages-wave2/results/interconnects/d_3_6.json",
+          "figure": "336 → 432 computers"
         }
       ]
     },
@@ -5743,7 +5820,8 @@
             "Moissanite-Labs/kernels#104",
             "Moissanite-Labs/kernels#105",
             "Moissanite-Labs/kernels#106",
-            "Moissanite-Labs/kernels#107"
+            "Moissanite-Labs/kernels#107",
+            "Moissanite-Labs/kernels#108"
           ]
         },
         {
@@ -6177,7 +6255,7 @@
       "comparator_source": "https://arxiv.org/abs/2611.41715",
       "record_status": "independently_checked_witness",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/486"
     },
     {
@@ -6203,7 +6281,7 @@
       "comparator_source": "https://github.com/Foundation-0/math0/blob/6b6f3071f7e8df618c9df8d0e3a31b7b333766ca/studies/fmm-wave2-circuit-reductions/README.md",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/490"
     },
     {
@@ -6216,7 +6294,7 @@
       "comparator_source": "https://github.com/Foundation-0/math0/blob/6b6f3071f7e8df618c9df8d0e3a31b7b333766ca/studies/fmm-wave2-circuit-reductions/README.md",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/490"
     },
     {
@@ -6450,7 +6528,7 @@
       "comparator_source": "https://github.com/Foundation-0/quotient-lp-bounds/pull/49",
       "record_status": "portfolio_pending_priority_audit",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/49"
     },
     {
@@ -6502,7 +6580,7 @@
       "comparator_source": "https://github.com/Foundation-0/math0/pull/484",
       "record_status": "portfolio_pending_priority_audit",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/484"
     },
     {
@@ -7261,27 +7339,14 @@
     }
   ],
   "last_24h": {
-    "from": "2026-12-29T23:19:31Z",
-    "through": "2026-12-30T23:19:31Z",
+    "from": "2026-12-29T23:55:33Z",
+    "through": "2026-12-30T23:55:33Z",
     "new_entry_ids": [
       "Foundation-0/math0#493",
       "Foundation-0/math0#494",
-      "Foundation-0/math0#486",
-      "Foundation-0/math0#487",
-      "Foundation-0/math0#489",
-      "Foundation-0/math0#490",
-      "Foundation-0/math0#484",
-      "Foundation-0/math0#483",
-      "Foundation-0/math0#485",
       "Foundation-0/math0#492",
       "Foundation-0/math0#491",
-      "Foundation-0/math0#488",
-      "Foundation-0/quotient-lp-bounds#48",
-      "Foundation-0/quotient-lp-bounds#49",
       "Foundation-0/quotient-lp-bounds#50",
-      "Foundation-0/physics0#28",
-      "Foundation-0/physics0#29",
-      "Foundation-0/physics0#30",
       "Foundation-0/physics0#35",
       "Foundation-0/physics0#34",
       "Foundation-0/math0#499",
@@ -7343,26 +7408,23 @@
       "Moissanite-Labs/kernels#104",
       "Moissanite-Labs/kernels#105",
       "Moissanite-Labs/kernels#106",
-      "Moissanite-Labs/kernels#107"
+      "Moissanite-Labs/kernels#107",
+      "Foundation-0/math0#517",
+      "Moissanite-Labs/kernels#108"
     ],
     "older_newly_merged_entry_ids": [],
     "older_updated_only_entry_ids": [
-      "Foundation-0/continuum#104",
       "Moissanite-Labs/holosphere#35",
       "Foundation-0/continuum#102",
       "Moissanite-Labs/weft-loom#63",
       "Foundation-0/continuum#106"
     ],
     "record_register_entry_ids": [
-      "Foundation-0/math0#486",
-      "Foundation-0/math0#490",
       "Foundation-0/physics0#32",
       "Foundation-0/physics0#34",
       "Foundation-0/physics0#35",
       "Foundation-0/math0#498",
-      "Foundation-0/quotient-lp-bounds#49",
       "Foundation-0/quotient-lp-bounds#50",
-      "Foundation-0/math0#484",
       "Foundation-0/math0#502",
       "Foundation-0/math0#504",
       "Foundation-0/math0#506",
@@ -7376,44 +7438,17 @@
     ]
   },
   "since_previous": {
-    "from": "2026-12-30T19:23:44Z",
-    "through": "2026-12-30T23:19:31Z",
+    "from": "2026-12-30T23:19:31Z",
+    "through": "2026-12-30T23:55:33Z",
     "new_entry_ids": [
-      "Foundation-0/math0#515",
-      "Foundation-0/math0#514",
-      "Foundation-0/math0#516",
-      "Foundation-0/math0#513",
-      "Foundation-0/quotient-lp-bounds#53",
-      "Moissanite-Labs/kernels#104",
-      "Moissanite-Labs/kernels#105",
-      "Moissanite-Labs/kernels#106",
-      "Moissanite-Labs/kernels#107"
+      "Foundation-0/math0#517",
+      "Moissanite-Labs/kernels#108"
     ],
-    "older_newly_curated_entry_ids": [
-      "Foundation-0/math0#375",
-      "Foundation-0/math0#382",
-      "Foundation-0/math0#385",
-      "Foundation-0/math0#388",
-      "Foundation-0/math0#394",
-      "Foundation-0/math0#396",
-      "Foundation-0/math0#399",
-      "Foundation-0/math0#405",
-      "Foundation-0/math0#407",
-      "Foundation-0/math0#408",
-      "Foundation-0/math0#409",
-      "Foundation-0/math0#411",
-      "Foundation-0/math0#414",
-      "Foundation-0/math0#416",
-      "Foundation-0/math0#443"
-    ],
+    "older_newly_curated_entry_ids": [],
     "updated_entry_ids": [
-      "Foundation-0/continuum#102",
-      "Foundation-0/math0#349",
-      "Foundation-0/math0#478",
-      "Foundation-0/math0#390",
-      "Foundation-0/verge#41"
+      "Foundation-0/continuum#102"
     ],
-    "observed_new_pr_count": 21,
-    "observed_delta_pr_count": 23
+    "observed_new_pr_count": 4,
+    "observed_delta_pr_count": 6
   }
 }
