@@ -1,0 +1,99 @@
+// Explorable pictures: teams that must meet, discs, spacing, rulers, tickets, loops and level tables.
+{
+  const comb = (n, k) => { const out = [], go = (a, i) => { if (a.length === k) out.push(a); else for (let j = i; j < n; j++) go([...a, j], j + 1); }; go([], 0); return out; };
+  const seat = (i, n, r = 82, x = 100, y = 100) => [x + r * Math.sin(i / n * 6.2832), y - r * Math.cos(i / n * 6.2832)];
+
+  // ---------- meet: every two teams share somebody (teams of three) ----------
+  const FAM = { star: t => t[0] === 0, two: t => t.filter(i => i < 3).length > 1, five: t => t[2] < 5 };
+  V.meet = {
+    hint: 'Change the rule for picking teams, then make the crowd larger.',
+    init: () => ({ n: 7, f: 'five' }),
+    ctl: () => [P('f', 'Which teams of three', [['star', 'All with one captain'], ['two', 'Two of three leaders'], ['five', 'Only the first five people']]), R('n', 'People', 7, 14)],
+    draw: s => { const T = comb(s.n, 3).filter(FAM[s.f]), deg = range(s.n).map(i => T.filter(t => t.includes(i)).length).sort((a, b) => b - a), cap = s.n - 2, mx = Math.max(...deg, cap + 1), Y = v => 168 - Math.sqrt(v / mx) * 138, w = 336 / s.n; s.T = T.length; s.d = deg[4]; s.cap = cap;
+      return deg.map((d, i) => re(12 + i * w, Y(d), w - 5, 168 - Y(d), i === 4 ? d > cap ? H : '#fff' : C, i === 4 ? '' : 'opacity=".55"') + tx(12 + i * w + (w - 5) / 2, Y(d) - 5, d, 'middle', I, 12)).join('') + li(8, Y(cap), 352, Y(cap), H, 1.5, 'stroke-dasharray="4 4"') + tx(350, Y(cap) - 6, 'limit ' + cap, 'end', H, 12) + tx(12, 190, 'people, busiest first', 'start', M, 12) + tx(12 + 4.4 * w, 190, s.n > 9 ? '5th' : 'fifth', 'middle', '#fff', 12); },
+    say: s => `${s.T} teams, and every two of them share somebody. The fifth busiest person is in ${s.d}; the limit is ${s.cap}. ` + (s.d > s.cap ? 'With only seven people the limit can be broken. The theorem covers nine or more.' : s.n < 9 ? 'For teams of three the theorem covers nine people or more.' : 'From nine people on, no choice of teams breaks it.')
+  };
+
+  // ---------- discs: pushing discs apart ----------
+  const DISC = [[-34, -12, 26], [-6, 18, 30], [20, -16, 24], [44, 12, 28], [-62, 20, 20], [4, -44, 18]];
+  const spreadDiscs = q => DISC.map(([x, y, r]) => [180 + x * q, 100 + y * q * .8, r]);
+  V.discs = {
+    hint: 'Push the discs apart and watch the area they cover together.',
+    init: () => ({ q: 40 }), ctl: () => [R('q', 'Distance apart', 20, 200, 1, x => x + '%')],
+    draw: s => { const D0 = spreadDiscs(s.q / 100); let n = 0; for (let x = 0; x < 360; x += .5) { let top = -1e9; D0.map(([a, b, r]) => [b, r * r - (x - a) ** 2]).filter(q => q[1] > 0).map(([b, h]) => [b - Math.sqrt(h), b + Math.sqrt(h)]).sort((u, v) => u[0] - v[0]).forEach(([u, v]) => { n += Math.max(0, v - Math.max(u, top)) / 2; top = Math.max(top, v); }); } s.a = n; return D0.map(([x, y, r]) => ci(x, y, r, C, `opacity=".28"`) + ci(x, y, r, 'none', `stroke="${C}" stroke-width="1.5"`)).join('') + D0.map(d => ci(d[0], d[1], 2.5, '#fff')).join(''); },
+    say: (s, p) => `Together the discs cover about ${num(Math.round(s.a / 50) * 50)} square units. Moving every pair further apart never makes that smaller.` + (p.note ? ' ' + p.note : '')
+  };
+
+  // ---------- spacing: van der Waerden for three in a row ----------
+  const evenly = c => { const n = c.length; for (let d = 1; 2 * d < n; d++) for (let a = 0; a + 2 * d < n; a++) if (c[a] === c[a + d] && c[a] === c[a + 2 * d]) return [a, a + d, a + 2 * d]; };
+  V.spacing = {
+    hint: 'Tap numbers to change colour. Avoid three of one colour at equal spacing.',
+    init: () => ({ n: 9, c: [1, 1, 0, 1, 0, 0, 1, 0, 1] }),
+    ctl: () => [R('n', 'Numbers', 5, 9), B('Show a row of eight that works', s => { s.n = 8; s.c = [1, 1, 0, 0, 1, 1, 0, 0, 1]; })],
+    draw: s => { const c = s.c.slice(0, s.n), bad = evenly(c) || [], w = 336 / s.n; return c.map((v, i) => `<g ${key(i)} data-n="Number ${i + 1}">${bad.includes(i) ? ci(12 + (i + .5) * w, 104, 21, 'none', 'stroke="#fff" stroke-width="3"') : ''}${ci(12 + (i + .5) * w, 104, 16, v ? C : H)}${tx(12 + (i + .5) * w, 109, i + 1, 'middle', D, 14)}</g>`).join('') + (bad.length ? `<path d="M${bad.map(i => f1(12 + (i + .5) * w) + ' 78').join('L')}" stroke="#fff" fill="none" stroke-width="1.5"/>` : ''); },
+    tap: (s, k) => { s.c[k] ^= 1; },
+    say: (s, p) => { const b = evenly(s.c.slice(0, s.n)); return (b ? `${b.map(i => i + 1).join(', ')} share a colour and are equally spaced.` : `No equally spaced trio among ${s.n}.`) + (s.n === 9 ? ' With nine numbers a trio is unavoidable, so the critical length here is 9.' : '') + (p.note ? ' ' + p.note : ''); }
+  };
+
+  // ---------- ruler: how often may a distance occur ----------
+  V.ruler = {
+    hint: 'Pick a distance to see every pair of marks that has it.',
+    init: p => ({ d: Math.round(p.marks.at(-1) / 6) }), ctl: (s, p) => [R('d', 'Distance', 1, p.marks.at(-1))],
+    draw: (s, p) => { const L = p.marks.at(-1), X = v => 14 + v / L * 332, hit = p.marks.filter(a => p.marks.includes(a + s.d)); s.h = hit.length; return li(14, 150, 346, 150, M, 2) + p.marks.map(m => li(X(m), 128, X(m), 150, I, 2)).join('') + [0, L].map(m => tx(X(m), 172, m, 'middle', M, 13)).join('') + hit.map((a, i) => `<path d="M${f1(X(a))} 126Q${f1(X(a + s.d / 2))} ${f1(110 - i * 12 - s.d / L * 80)} ${f1(X(a + s.d))} 126" fill="none" stroke="${C}" stroke-width="2.5"/>` + glow(X(a), 126, 3, '#fff') + glow(X(a + s.d), 126, 3, '#fff')).join(''); },
+    say: (s, p) => `Distance ${s.d} occurs ${['nowhere', 'once', 'twice', 'three times'][s.h]}. No distance occurs more than ${p.max === 1 ? 'once' : 'three times'} on this ruler.` + (p.note ? ' ' + p.note : '')
+  };
+
+  // ---------- tickets: a small covering design ----------
+  const TIX = comb(7, 3), PAIRS = comb(7, 2), FANO = ['012', '034', '056', '135', '146', '236', '245'];
+  V.tickets = {
+    hint: 'Tap tickets until every pair of numbers is on one of them. Seven are enough.',
+    init: () => ({ t: [0, 9, 20] }),
+    ctl: () => [B('Clear', s => { s.t = []; }), B('Show seven that work', s => { s.t = FANO.map(f => TIX.findIndex(t => t.join('') === f)); })],
+    draw: s => TIX.map((t, i) => { const x = 10 + (i % 7) * 49, y = 8 + Math.floor(i / 7) * 37, on = s.t.includes(i); return `<g ${key(i)} data-n="Ticket ${t.map(v => v + 1).join(' ')}">${re(x, y, 44, 31, on ? C : Z, `rx="4" stroke="${on ? C : G}"`)}${tx(x + 22, y + 20.5, t.map(v => v + 1).join(' '), 'middle', on ? D : M, 13)}</g>`; }).join(''),
+    tap: (s, k) => { k = +k; s.t = s.t.includes(k) ? s.t.filter(x => x !== k) : [...s.t, k]; },
+    say: (s, p) => { const n = PAIRS.filter(q => s.t.some(i => q.every(v => TIX[i].includes(v)))).length; return `${s.t.length} ticket${s.t.length === 1 ? '' : 's'} cover ${n} of the 21 pairs.` + (n === 21 ? ' Every pair is covered.' : '') + (p.note ? ' ' + p.note : ''); }
+  };
+
+  // ---------- girth: one more link closes a short loop ----------
+  const PET = [...range(5).map(i => [i, (i + 1) % 5]), ...range(5).map(i => [i, i + 5]), ...range(5).map(i => [i + 5, (i + 2) % 5 + 5])], linked = (a, b) => PET.some(e => e.includes(a) && e.includes(b)), nbr = a => range(10).filter(b => b !== a && linked(a, b));
+  V.girth = {
+    hint: 'Tap two dots that are not linked, and see what an extra link would do.',
+    init: () => ({ a: 0, b: 2 }), ctl: () => [],
+    draw: s => { const pt = i => i < 5 ? seat(i, 5, 88, 180, 106) : seat(i - 5, 5, 44, 180, 106), mid = s.b < 0 ? [] : nbr(s.a).filter(x => nbr(s.b).includes(x)), hot = mid.flatMap(m => [[s.a, m], [m, s.b]]), is = e => hot.some(h => h.includes(e[0]) && h.includes(e[1])); s.mid = mid.length;
+      return PET.map(e => li(...pt(e[0]), ...pt(e[1]), is(e) ? '#fff' : C, is(e) ? 4 : 2)).join('') + (s.b >= 0 && !linked(s.a, s.b) ? li(...pt(s.a), ...pt(s.b), H, 3, 'stroke-dasharray="5 5"') : '') + range(10).map(i => `<g ${key(i)} data-n="Dot ${i + 1}">${ci(...pt(i), 15, 'transparent')}${i === s.a || i === s.b ? glow(...pt(i), 7, '#fff') : ci(...pt(i), 7, C)}</g>`).join(''); },
+    tap: (s, k) => { k = +k; if (s.b >= 0) { s.a = k; s.b = -1; } else if (k !== s.a) s.b = k; },
+    say: (s, p) => (s.b < 0 ? 'Now tap a second dot.' : linked(s.a, s.b) ? 'Those two are linked already.' : 'That extra link would close a loop of three.') + ' These ten dots hold 15 links, the most possible without a loop of three or four.' + (p.note ? ' ' + p.note : '')
+  };
+
+  // ---------- evenlines: the 34-point set ----------
+  const LAY = [['.#.....#.', '.........', '...#.#...', '.........', '.#.#.#.#.'], ['###...###', '#.#...#.#', '.........', '#.......#', '##.#.#.##']], P34 = [-1, 0, 1].flatMap(z => LAY[z ? 0 : 1].flatMap((r, j) => [...r].flatMap((c, i) => c === '#' ? [[i - 1, 4 - j, z]] : [])));
+  const gcd = (a, b) => b ? gcd(b, a % b) : Math.abs(a), unit = v => { const g = v.reduce(gcd, 0), s = v.find(x => x) < 0 ? -1 : 1; return v.map(x => x / g * s + 0); };
+  const linesFor = d => { const seen = new Map(); return P34.map(p => { const i = d.findIndex(x => x), t = p.map((x, k) => x * d[i] - d[k] * p[i]).join(); if (!seen.has(t)) seen.set(t, seen.size); return seen.get(t); }); };
+  const DIRS = (() => { const m = new Map(); P34.forEach((p, i) => P34.slice(0, i).forEach(q => { const u = unit(p.map((x, k) => x - q[k])); m.set(u.join(), u); })); return [...m.values()].map(u => [u, new Set(linesFor(u)).size]).sort((a, b) => a[1] - b[1]); })();
+  V.evenlines = {
+    hint: 'Choose a direction. Dots on the same line in that direction share a number.',
+    box: [560, 220], scroll: true,
+    init: () => ({ i: 0 }), ctl: () => [R('i', 'Direction', 0, DIRS.length - 1, 1, i => `${i + 1} of ${DIRS.length}`)],
+    draw: s => { const id = linesFor(DIRS[s.i][0]), n = id.map(v => id.filter(w => w === v).length); return ['lower layer', 'middle layer', 'upper layer'].map((l, z) => tx(96 + z * 184, 24, l, 'middle', M, 13)).join('') + P34.map(([x, y, z], i) => { const X = 28 + (z + 1) * 184 + (x + 1) * 17.5, Y = 188 - y * 34; return ci(X, Y, 8.4, n[i] > 1 ? C : '#33405c') + tx(X, Y + 4, id[i] + 1, 'middle', n[i] > 1 ? D : I, 10.5); }).join(''); },
+    say: s => { const [d, n] = DIRS[s.i]; return `Direction (${d.join(', ')}): the 34 dots fall on ${n} parallel lines, an even number. The same is true of all ${DIRS.length} directions that join two dots.`; }
+  };
+
+  // ---------- coins: with and without repeats ----------
+  const COIN = [1, 2, 5, 11, 24], fewest = once => { const N = 60, f = Array(N + 1).fill(99); f[0] = 0; COIN.forEach(c => { if (once) for (let v = N; v >= c; v--) f[v] = Math.min(f[v], f[v - c] + 1); else for (let v = c; v <= N; v++) f[v] = Math.min(f[v], f[v - c] + 1); }); return f; };
+  V.coins = {
+    hint: 'Switch the rule and pick an amount.',
+    init: () => ({ m: 'many', v: 33 }), ctl: () => [P('m', 'Each coin may be used', [['many', 'As often as you like'], ['once', 'Only once']]), R('v', 'Amount', 1, 60)],
+    draw: s => { const f = fewest(s.m === 'once'); return tx(12, 24, 'coins: ' + COIN.join('  '), 'start', M, 14) + range(60).map(i => { const v = i + 1, n = f[v], x = 12 + i * 5.6; return n > 90 ? re(x, 166, 4.4, 6, H) : re(x, 172 - n * 20, 4.4, n * 20, v === s.v ? '#fff' : C); }).join('') + tx(12, 192, 'amounts 1 to 60, height = coins needed', 'start', M, 12); },
+    say: (s, p) => { const n = fewest(s.m === 'once')[s.v]; return (n > 90 ? `${s.v} cannot be paid with each coin used at most once.` : `${s.v} needs ${n} coin${n === 1 ? '' : 's'}.`) + (p.note ? ' ' + p.note : ''); }
+  };
+
+  // ---------- league: everybody level ----------
+  const GAME = [[0, 1], [1, 0], [0, 2], [2, 0], [1, 2], [2, 1]];
+  V.league = {
+    hint: 'Tap a match to change its result: home win, draw or away win.',
+    init: () => ({ r: [0, 0, 1, 1, 0, 0] }), ctl: () => [B('Draw them all', s => { s.r = [1, 1, 1, 1, 1, 1]; }), B('Shuffle', s => { s.r = s.r.map(() => Math.floor(Math.random() * 3)); })],
+    draw: s => { const pts = [0, 0, 0]; GAME.forEach(([a, b], i) => { pts[a] += [3, 1, 0][s.r[i]]; pts[b] += [0, 1, 3][s.r[i]]; }); s.p = pts; return GAME.map(([a, b], i) => { const x = 10 + (i % 2) * 116, y = 12 + Math.floor(i / 2) * 60; return `<g ${key(i)} data-n="${'ABC'[a]} at home to ${'ABC'[b]}">${re(x, y, 108, 50, Z, `rx="5" stroke="${G}"`)}${tx(x + 54, y + 20, 'ABC'[a] + ' v ' + 'ABC'[b], 'middle', I, 14)}${tx(x + 54, y + 39, [`${'ABC'[a]} wins`, 'draw', `${'ABC'[b]} wins`][s.r[i]], 'middle', s.r[i] === 1 ? M : C, 13)}</g>`; }).join('') + pts.map((v, i) => tx(256, 47 + i * 60, 'ABC'[i], 'middle', M, 14) + re(272, 34 + i * 60, v * 5.4, 16, new Set(pts).size === 1 ? '#fff' : C) + tx(278 + v * 5.4, 47 + i * 60, v, 'start', I, 14)).join(''); },
+    tap: (s, k) => { s.r[k] = (s.r[k] + 1) % 3; },
+    say: s => (new Set(s.p).size === 1 ? 'All three teams finish level.' : 'Not level yet.') + ' Of the 729 possible seasons for three teams, 27 end level.'
+  };
+}

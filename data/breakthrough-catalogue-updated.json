@@ -1,7 +1,7 @@
 {
   "scope": {
     "from": "2026-12-25T06:00:00Z",
-    "through": "2026-12-30T19:23:44Z",
+    "through": "2026-12-30T23:19:31Z",
     "timezone": "America/Chicago",
     "organizations": [
       "Foundation-0",
@@ -12,29 +12,29 @@
       "siliconcordat"
     ],
     "search": "GitHub PR created OR updated during window; union deduplicated by PR ID; includes earlier PRs newly merged in window. Snapshot may omit non-PR work, private/inaccessible repositories, uncommitted work and search indexing delays.",
-    "pr_count": 701,
-    "merged_pr_count": 231,
-    "curated_count": 173,
+    "pr_count": 715,
+    "merged_pr_count": 238,
+    "curated_count": 197,
     "headliner_count": 23,
-    "notes": "Six-org incremental created/updated/merged search; exact-head source links. Previous cutoff retained in history and delta. PR dates are not discovery dates. Distinguish provisional comparison, independently replayed evidence, known-result certificates, and negative results; no worldwide-priority guarantee. Private/security findings excluded.",
-    "pr_count_note": "Prior 655 observed plus 46 newly created research/product PRs; excludes this catalogue PR. Delta 55 distinct PRs including comments/updates, routine work excluded from curated entries. No merges found in delta. Cumulative observed count, not an exhaustive census.",
-    "headliner_count_note": "23 original lead entries retained for traceability; this is not a count of independently confirmed breakthroughs. The editorial shortlist groups related entries and assigns pending candidates/records separately.",
-    "last_24h_from": "2026-12-29T19:23:44Z",
-    "last_24h_new_count": 94,
+    "notes": "Six-org created/updated/merged search; exact-head source links. PR dates are not discovery dates. Distinguish provisional comparison, independently replayed evidence, known-result certificates, and negative results; no worldwide-priority guarantee. Private/security findings excluded. This edition adds nine studies posted after the previous cutoff and fifteen in-window studies merged on 29 December that earlier editions had omitted; related_pr_ids lists superseded or companion PRs that are not counted separately.",
+    "pr_count_note": "Fresh count: 715 distinct public PRs created or updated in the window across the six organizations, 238 of them merged, this repository included. The previous figure of 701 was accumulated from incremental scans.",
+    "headliner_count_note": "Original lead entries retained for traceability; this is not a count of independently confirmed breakthroughs. The editorial shortlist groups related entries and separates settled questions, theorems, records and experiments.",
+    "last_24h_from": "2026-12-29T23:19:31Z",
+    "last_24h_new_count": 80,
     "last_24h_older_merged_count": 0,
-    "last_24h_older_updated_count": 4,
-    "merged_curated_count": 34,
-    "open_curated_count": 139,
-    "previous_through": "2026-12-30T06:29:27Z"
+    "last_24h_older_updated_count": 5,
+    "merged_curated_count": 49,
+    "open_curated_count": 148,
+    "previous_through": "2026-12-30T19:23:44Z"
   },
   "entries": [
     {
       "id": "Foundation-0/math0#349",
       "category": "headline",
       "title": "Zeta: simple-or-double zeros",
-      "result": "97.678944493980% under the challenge RH foundation; broke the public record Dec 26. Now rank 3 (Dec 30 recheck); Sofia de la Cerda leads at 97.7864336152%.",
-      "evidence": "Independent Lean and nanoda challenge attestation; internal merge.",
-      "limits": "Not a proof of RH; conditioned on challenge foundation.",
+      "result": "At least 97.678944493980% of the zeros are simple or double, assuming RH. First in the public challenge on 26 Dec 2026 (14:42 UTC), ahead of 97.6787112601%; since surpassed. Third at the 30 Dec recheck (23:14 UTC): 97.7864336152% by Sofia de la Cerda, 97.7815876833% by Kristian Muri Knausgård.",
+      "evidence": "Independent Lean and nanoda challenge attestation; internal merge. Ranking read from the public leaderboard by the project team, 30 Dec 2026, 23:14 UTC.",
+      "limits": "Lower bound for zeros in (T,2T] and (0,T], for large T and up to any fixed positive error. Assumes RH and does not prove it. A historical first place only.",
       "pr_url": "https://github.com/Foundation-0/math0/pull/349",
       "repository": "Foundation-0/math0",
       "pr_number": 349,
@@ -140,7 +140,7 @@
       "id": "Foundation-0/math0#390",
       "category": "headline",
       "title": "Zarankiewicz quadratic defect",
-      "result": "z(10,25;3,2)=100 vs predicted 102; z(10,64+36j;3,6+3j)=311+180j; 207 exact maxima, 215/216 prediction comparisons.",
+      "result": "z(10,25;3,2)=100 vs predicted 102; z(10,64+36j;3,6+3j)=311+180j. 207 exact maxima; the prediction is compared in 215 of 216 cases, 202 agree and 13 are too high (5 exact, 8 as intervals).",
       "evidence": "Independent replay and independent witness/hypothesis check.",
       "limits": "Sharp asymptotic 2/105 via written Keevash argument; not 215 exact maxima.",
       "pr_url": "https://github.com/Foundation-0/math0/pull/390",
@@ -723,10 +723,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/blob/6b6dd078789878c4fc38d2193105eef7f0a21397/studies/fault-tolerant-qldpc-circuit-distance/BENCHMARK_RESULTS.md",
       "publication_note": "Separate from lead discoveries.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -750,10 +750,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/blob/0a7fc07f34890fd6bfbaef131f068a3c95547eb7/studies/explicit-zeta-fejer-riesz-polynomials/REPORT.md",
       "publication_note": "Separate from lead discoveries.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -896,9 +896,9 @@
       "id": "Foundation-0/verge#41",
       "category": "headline",
       "title": "Exact Bloch supercell aliasing threshold",
-      "result": "Degree d≥2: cumulative or adjacent-pair periods detect all negative curves iff P≥d+2; single period needs P≥2d.",
+      "result": "Degree d≥2, mean-one curves: screening cumulative or adjacent-pair periods leaves a finite maximum depth for undetected negative dips iff P≥d+2; a single period needs P≥2d.",
       "evidence": "Team reported dual cross-family Lean/nanoda and verifier.",
-      "limits": "Mean-one cosine-polynomial model; not full physical stability certification.",
+      "limits": "Mean-one cosine-polynomial model; not full physical stability certification. A finite depth is not detection of every negative curve.",
       "pr_url": "https://github.com/Foundation-0/verge/pull/41",
       "repository": "Foundation-0/verge",
       "pr_number": 41,
@@ -1020,10 +1020,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/quotient-lp-bounds/blob/e090aea59863a11f268cb9ca8196e973db43486c/studies/gf2-gf7-gf8-gf9-grand-slam/prior_art/FINDINGS.md",
       "publication_note": "Separate from lead discoveries.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
       "record_comparison_count": 1
     },
@@ -1749,10 +1749,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/blob/88eede6bee3f32e5d049af6789c08be5e07f69ab/studies/qldpc-high-distance-exact-certificates/README.md",
       "publication_note": "Separate from lead discoveries.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "named_comparator_candidate",
       "record_comparison_count": 2
     },
@@ -1992,10 +1992,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Moissanite-Labs/kernels/blob/69f185453e6ec4d2dee0d14dce480e694ee8f7a2/studies/guided-expansion-trap5-wmem/README.md",
       "publication_note": "Include only as a falsified route/limitation.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2235,10 +2235,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/blob/8500eeda689b454cac3c4c38ca422f2c8a21aeaf/studies/degree-diameter-cages-ramanujan/README.md",
       "publication_note": "Separate from lead discoveries.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "mixed_see_record_register",
       "record_comparison_count": 3
     },
@@ -2262,10 +2262,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/blob/9663374767b86b9d0feb6b8d28908c88392c49c9/studies/divisor-kannan-rational-absint/README.md",
       "publication_note": "Separate from lead discoveries.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2289,10 +2289,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/quotient-lp-bounds/blob/ca919539b6b64be67f12a0cc6e10c4bbca5404c8/studies/equiangular-sic-mub-tdesigns/README.md",
       "publication_note": "Separate from lead discoveries.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
       "record_comparison_count": 1
     },
@@ -2316,10 +2316,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/quotient-lp-bounds/blob/ce4a1bbd89ed907df0245af6c2975ca4b85baf9e/studies/cohn-elkies-exact-sos-d2-36/README.md",
       "publication_note": "Separate from lead discoveries.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2327,9 +2327,9 @@
       "id": "Foundation-0/math0#478",
       "category": "record",
       "title": "Girth-seven cage and directed interconnects",
-      "result": "14,204 vertices for a connected 20-regular girth-7 graph, 28 fewer than Millions' dated 14,232 witness; directed degree-3 diameter-6 Cayley graph 432 vs dated public table 333 and internal 360.",
-      "evidence": "Independent raw adjacency replay, all-root girth exclusion and explicit 7-cycle; independent generator reconstruction and exhaustive directed BFS.",
-      "limits": "Not optimality or table adoption; unequal distance profiles show only this witness is non-transitive. Other 25 comparison rows / 21 distinct witnesses remain author-reported.",
+      "result": "14,204 vertices for a connected 20-regular girth-7 graph, 28 fewer than Millions’ dated 14,232 witness; directed degree-3 diameter-6 Cayley graph on 432 vertices, up from 360 in #471 (published vertex-symmetric orders: 336 by Quantavane, 333 in the Combinatorics Wiki).",
+      "evidence": "Independent raw adjacency replay, all-root girth exclusion and explicit 7-cycle; independent generator reconstruction and exhaustive directed BFS. Rechecked for this catalogue on the pinned raw rows of results/interconnects/d_3_6.json: they are exactly the Cayley digraph of the shipped generators; the shipped permutations preserve all 1,296 arcs and move vertex 0 to every vertex; all 432 roots share the out-distance profile 1, 3, 9, 26, 75, 173, 145.",
+      "limits": "Not optimality or table adoption. The directed graph is vertex-transitive, so it belongs to the same class as the vertex-symmetric table; the girth-7 witness is not (unequal distance profiles). Other 25 comparison rows / 21 distinct witnesses remain author-reported.",
       "pr_url": "https://github.com/Foundation-0/math0/pull/478",
       "repository": "Foundation-0/math0",
       "pr_number": 478,
@@ -2343,10 +2343,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/blob/2cdcd754510a5c5878a9212fe434c87440e8dbdf/studies/cayley-degree-diameter-and-cages-wave2/results/cages/regular_20_7.json",
       "publication_note": "Two independent witness replays, 25 comparator rows covering 21 witnesses total; remaining rows author-reported. See record register.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "mixed_see_record_register",
       "record_comparison_count": 25
     },
@@ -2370,10 +2370,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/blob/aaeeda457b441ce84bcf8987805831a5a4241f37/studies/butson-bh19-15-nonexistence-maxdet/README.md",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2586,10 +2586,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/pull/475",
       "publication_note": "Record/finite construction shelf; not general solve or worldwide priority.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
       "record_comparison_count": 1
     },
@@ -2613,10 +2613,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/pull/477",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2640,10 +2640,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/pull/481",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2775,10 +2775,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/pull/476",
       "publication_note": "Research boundary/negative result only.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2829,10 +2829,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/quotient-lp-bounds/blob/99e82439fce950ce3165ef088b00cfa3d83950a8/studies/subspace-covering-infinite-families/README.md",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -2856,10 +2856,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/quotient-lp-bounds/blob/06380c59c827da1294c3c5aee7d40668d15f4af8/studies/spherical-designs-high-strength/README.md",
       "publication_note": "Record/finite construction shelf; not general solve or worldwide priority.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
       "record_comparison_count": 1
     },
@@ -2883,10 +2883,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/45",
       "publication_note": "Record/finite construction shelf; not general solve or worldwide priority.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
       "record_comparison_count": 1
     },
@@ -2910,10 +2910,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/46",
       "publication_note": "Record/finite construction shelf; not general solve or worldwide priority.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "named_comparator_candidate",
       "record_comparison_count": 1
     },
@@ -2937,10 +2937,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/47",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -3045,10 +3045,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/physics0/pull/27",
       "publication_note": "Record/finite construction shelf; not general solve or worldwide priority.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
       "record_comparison_count": 1
     },
@@ -3137,21 +3137,21 @@
       "id": "Foundation-0/continuum#102",
       "category": "negative",
       "title": "Rotating entropic-wall obstruction",
-      "result": "Ricci wall leaves Kerr unchanged; spherical repair not stable under general rotation. Clock-wall third bounce in low-spin wall-30 case passes T1–T7 on corrected fixed grid, ratio ≈0.64045; Orda bridge and separate direct evolution agree; weak-wall high-spin controls break extrapolation.",
-      "evidence": "Read cross-repo threads and pinned reports. Independent implementations agree in qualified case; energy-normalized constraint gate; own-term normalization fails.",
-      "limits": "Two original high-spin wall-100 crossings unresolved; A100 crossing times agree but conserved spin fails direct run. Endless no-radiation solution geodesically incomplete; no generic regularity proof. New bridge counting tests not yet qualified.",
+      "result": "Ricci wall leaves Kerr unchanged; spherical repair not stable under general rotation. Clock-wall third bounce in the low-spin wall-30 case passes T1–T7 by the direct route and by the Orda bridge. The wall-100 case stays inside all seven limits but does not count under the registered rule. Three milder fourth-bounce controls agree with #106 to 0.2% or better.",
+      "evidence": "Read the pinned check. Independent implementations agree in the qualified case; energy-normalized constraint gate; own-term normalization fails.",
+      "limits": "Working draft, no novelty claimed. Wall-100 fails the agreement rule on the largest light, and its coarser run loses 20% of the charge. Two higher-spin wall-100 crossings unresolved; with a weak wall and high spin T4 and T7 fail. Endless no-radiation solution geodesically incomplete; no generic regularity proof.",
       "pr_url": "https://github.com/Foundation-0/continuum/pull/102",
       "repository": "Foundation-0/continuum",
       "pr_number": 102,
       "created_at": "2026-12-29T08:23:26Z",
-      "updated_at": "2026-12-30T19:09:48Z",
+      "updated_at": "2026-12-30T21:45:28Z",
       "merged_at": null,
       "status": "open",
       "date_basis": "new_in_window",
-      "head_sha": "513dc19af4fd175f9c0d76995e5d0f2c4e7254cb",
+      "head_sha": "7a218674aa4dfc3697af48e1a13c52c20cf9a030",
       "merge_commit_sha": null,
       "author": "orda-aska",
-      "source_url": "https://github.com/Foundation-0/continuum/blob/513dc19af4fd175f9c0d76995e5d0f2c4e7254cb/studies/entropic-madelung-equilibrium/CLOCK_WALL.md",
+      "source_url": "https://github.com/Foundation-0/continuum/blob/7a218674aa4dfc3697af48e1a13c52c20cf9a030/studies/entropic-madelung-equilibrium/THIRD_BOUNCE_CHECK.md",
       "publication_note": "Research boundary/negative result only.",
       "first_posted_last_24h": false,
       "merged_last_24h": false,
@@ -3180,10 +3180,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/continuum/blob/9a87dc4e1a1536a53c427d0c232de1bb2b09fc16/studies/equilibrium-resolution-obstructions/kerr_newman_fourth_bounce_replication/REPORT.md",
       "publication_note": "Pending theorem/result candidate; independent coverage/replay and priority review before headliner publication.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
       "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "time_bucket": "older_updated_last_24h",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
     },
@@ -3207,10 +3207,10 @@
       "author": "ahrazzle",
       "source_url": "https://github.com/Foundation-0/math0/pull/482",
       "publication_note": "Record/finite construction shelf; not general solve or worldwide priority.",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "merged_last_24h": false,
-      "updated_last_24h": true,
-      "time_bucket": "new_last_24h",
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
       "record_comparison_count": 1
     },
@@ -4698,184 +4698,1068 @@
       "time_bucket": "older_updated_last_24h",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0
+    },
+    {
+      "id": "Foundation-0/math0#515",
+      "category": "candidate",
+      "title": "Hagihara Conjecture 3.3: candidate complete solution",
+      "result": "Necessity of condition (II) in Conjecture 3.3 of arXiv:2611.10920v2 for all real rational coefficients under the paper’s hypotheses (−1/3 − 1/(9x²) ≼₃ P(x) ≺₂ 1 − 2/x and Q nonzero on the natural numbers), in cases II-1, II-2 and II-3 and at every failure order. If (II) fails, the ultimately positive solutions lie on one line of the three-dimensional solution space. With the paper’s Theorem 3.1 (sufficiency) this gives the full if-and-only-if.",
+      "evidence": "Read the pinned report. Replayed both supplied programs at the pinned head: 14 of 14 checks, and separately 11 identities and 16 rational witnesses. The report states an independent review of the written proof.",
+      "limits": "Hand proof, not formalised in Lean; the replays cover the algebra and the witnesses, not the analytic estimates. Sufficiency is quoted from the paper and not re-audited. N1 provisional: discrete Levinson or Benzaid–Lutz theory may already imply part of it. Stated for v2 of the paper only, where the HTML edition numbers it Conjecture 7 and itself proves only part of the necessity, leaving cases (2-b) and (2-c) open. Not refereed. Supersedes #512 (case II-2, dimension at most two).",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/515",
+      "repository": "Foundation-0/math0",
+      "pr_number": 515,
+      "created_at": "2026-12-30T21:48:49Z",
+      "updated_at": "2026-12-30T21:48:49Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "709e2d541ed5607249ca1f0fb585a1067e695e09",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/709e2d541ed5607249ca1f0fb585a1067e695e09/studies/hagihara-conjecture-3-3-complete/HAGIHARA_CONJ33_COMPLETE_REPORT.md",
+      "publication_note": "Pending solve. Do not present as externally accepted.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0,
+      "related_pr_ids": [
+        "Foundation-0/math0#512"
+      ]
+    },
+    {
+      "id": "Foundation-0/math0#514",
+      "category": "candidate",
+      "title": "Huang–Rao Question 5.1: candidate sharp bound in all ranks",
+      "result": "For every k≥2 and n≥2k+3, the (k+2)-nd largest degree of an intersecting family of k-sets on n points is at most C(n−2,k−2). A full star attains equality, and three is the least universal gap.",
+      "evidence": "Read the pinned report. Replayed both supplied programs at the pinned head: ranks 5 to 598 and the counterexamples at ranks 3, 4, 5 and 7 pass. The tail from rank 599 is analytic.",
+      "limits": "Computer-assisted, reductions handwritten and not formalised; both programs come from the same author and session. The gap-two counterexamples are Huang and Rao’s own. N1 provisional, submitted upstream (solved-conjectures #3519), independent review pending.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/514",
+      "repository": "Foundation-0/math0",
+      "pr_number": 514,
+      "created_at": "2026-12-30T21:27:32Z",
+      "updated_at": "2026-12-30T21:27:32Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "0a58096492a5f303c17a8a7a744bff1446c8490f",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/0a58096492a5f303c17a8a7a744bff1446c8490f/studies/hr3519-all-ranks/HR3519_ALL_RANKS_REPORT.md",
+      "publication_note": "Pending solve. Do not present as externally accepted.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
+    },
+    {
+      "id": "Foundation-0/math0#516",
+      "category": "candidate",
+      "title": "Kneser–Poulsen union inequality: two conditional criteria",
+      "result": "When balls move so that no two centres come closer, the volume of their union does not decrease provided, near every moving wall, the influencing balls have joint affine rank at most d+2 (Theorem A). Rank d+4 suffices if every influencing ball strictly power-owns the radical foot along the motion (Theorem B); for d=3 and 4 that leaves no rank condition.",
+      "evidence": "Read the pinned report. Replayed both supplied programs at the pinned head: 77 of 77 and 76 of 76 checks pass.",
+      "limits": "Conditional criteria, not the conjecture: the unrestricted Kneser–Poulsen inequality stays open for d≥3. Theorem A replaces Gorbovickis’s count of at most d+1 other balls by a local rank condition. Hand proof, not formalised; replays cover algebra and examples. N1 provisional, review pending.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/516",
+      "repository": "Foundation-0/math0",
+      "pr_number": 516,
+      "created_at": "2026-12-30T22:11:18Z",
+      "updated_at": "2026-12-30T22:11:18Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "29f3b405ce5790e1a055c1a6915881dd1300c627",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/29f3b405ce5790e1a055c1a6915881dd1300c627/studies/kp599-wall-local-criteria/KNESER_POULSEN_599_REPORT.md",
+      "publication_note": "Theorem candidate with extra hypotheses. Never list as a solve of the conjecture.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
+    },
+    {
+      "id": "Foundation-0/math0#513",
+      "category": "theorem",
+      "title": "Exact certificates across a public quantum-code table",
+      "result": "350 exact rational certificates: 197 exclusions, 85 constructions and 68 two-point feasibility records, with 1,166 positive semidefinite blocks.",
+      "evidence": "Read the pinned report and its prior-art file. Author reports two exact verifiers; not replayed here.",
+      "limits": "All N0: no new record. The ceilings at (14,5) and (17,5) are below the retrieved Grassl table but have earlier proofs. Feasibility records do not show that a code exists.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/513",
+      "repository": "Foundation-0/math0",
+      "pr_number": 513,
+      "created_at": "2026-12-30T21:05:17Z",
+      "updated_at": "2026-12-30T21:05:17Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "1143e5a34f510050f2ca4772725e554ab4547a27",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/1143e5a34f510050f2ca4772725e554ab4547a27/studies/qec-terwilliger-grassl/QEC_TERWILLIGER_REPORT.md",
+      "publication_note": "Theorem/certificate shelf; known results in exact form.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
+    },
+    {
+      "id": "Foundation-0/quotient-lp-bounds#53",
+      "category": "theorem",
+      "title": "Exact three-point certificates for classical codes",
+      "result": "101 exact three-point certificates for 71 parameter sets; 53 of the sets gain an integer over the Delsarte linear bound, and 20 certificates meet an explicit code.",
+      "evidence": "Read the pinned README and prior-art file. Author reports two exact verifiers and 608 of 608 rejected mutations; not replayed here.",
+      "limits": "All N0: no certified ceiling beats the best published one. Four entries below the Brouwer tables were already improved in a 25 December release.",
+      "pr_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/53",
+      "repository": "Foundation-0/quotient-lp-bounds",
+      "pr_number": 53,
+      "created_at": "2026-12-30T19:36:18Z",
+      "updated_at": "2026-12-30T19:36:28Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "a998ebff4e67577aaf7e9ab5c2cc2fa8d3283a5d",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/quotient-lp-bounds/blob/a998ebff4e67577aaf7e9ab5c2cc2fa8d3283a5d/studies/classical-codes-terwilliger-sdp/CLASSICAL_TERWILLIGER_REPORT.md",
+      "publication_note": "Theorem/certificate shelf; known results in exact form.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
+    },
+    {
+      "id": "Moissanite-Labs/kernels#104",
+      "category": "negative",
+      "title": "Prompt-cascade gate at 512K: falsification",
+      "result": "The span pointer extracts 5,760 of 5,760 clean facts on a fresh bank, yet both gates answer 0 of 72 clean queries at 512K tokens. The locked cascade admits 0 of 2,649 non-facts as current and labels 1,872 of 2,664 true current facts for retraction.",
+      "evidence": "Read the pinned report and gate table. Author verifier recomputes 126 criteria and 24 verdicts; no independent GPU run.",
+      "limits": "One 1.5B judge model and synthetic banks. A retraction deletes only when a matching live key exists. Rules out this gate, not the approach.",
+      "pr_url": "https://github.com/Moissanite-Labs/kernels/pull/104",
+      "repository": "Moissanite-Labs/kernels",
+      "pr_number": 104,
+      "created_at": "2026-12-30T21:16:31Z",
+      "updated_at": "2026-12-30T21:16:31Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "d3d1b2683be312c9ff62415711562d1e6dbe520c",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Moissanite-Labs/kernels/blob/d3d1b2683be312c9ff62415711562d1e6dbe520c/studies/prompt_cascade_epigate_512k_falsification/REPORT.md",
+      "publication_note": "Negative result; do not present as a promoted capability.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
+    },
+    {
+      "id": "Moissanite-Labs/kernels#105",
+      "category": "negative",
+      "title": "Learned graph reader, stage 1: partial diagnostic win, stopped",
+      "result": "Typed spans raise strict intact paths from 10 to 63 of 648 on fresh texts (answers 11 to 69) and score 0 of 360 on the earlier bank. Adding local attention gives 31 of 648. Graph feedback recovers 0 of 144 delayed cases.",
+      "evidence": "Read the pinned report and appendix. Author GPU run, 12 seed-by-length groups; no independent GPU run.",
+      "limits": "Verdict PARTIAL_DIAGNOSTIC_WIN, stopped at stage 1. No arm passed the policy gate. Negated tails overwrote the fact on all 11 intact clean paths. Synthetic texts; not an architecture result.",
+      "pr_url": "https://github.com/Moissanite-Labs/kernels/pull/105",
+      "repository": "Moissanite-Labs/kernels",
+      "pr_number": 105,
+      "created_at": "2026-12-30T22:14:02Z",
+      "updated_at": "2026-12-30T22:14:02Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "bdb51146490bfa71ea15aa2396ba9fcc31962a50",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Moissanite-Labs/kernels/blob/bdb51146490bfa71ea15aa2396ba9fcc31962a50/studies/kernels103-stage1-graph-reader/STAGE1_GPU_BENCHMARK_REPORT.md",
+      "publication_note": "Stopped diagnostic; do not present as a promoted capability.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
+    },
+    {
+      "id": "Moissanite-Labs/kernels#106",
+      "category": "negative",
+      "title": "Scope and polarity gate: small transformer loses to a linear probe",
+      "result": "On the same three seeds, a 124,618-parameter transformer made 230 false writes of 1,728 and answered 61 of 216 queries; the existing 13,831-parameter linear probe made none and answered 157. The transformer stored all 72 possessive denials as facts and the probe rejected all 72.",
+      "evidence": "Read the pinned report. Replayed the supplied verifier (six score tapes, twelve tables, 2,592 paired denials) and its 41 of 41 mutation controls. The GPU run itself was not repeated.",
+      "limits": "Verdict SHORT_GATE_INFEASIBLE at 16K tokens: no learned gate passed validation on all three seeds, so no long run took place. The probe also missed one unseen phrasing and failed the test gate. Synthetic single sentences, shared templates, one laptop GPU.",
+      "pr_url": "https://github.com/Moissanite-Labs/kernels/pull/106",
+      "repository": "Moissanite-Labs/kernels",
+      "pr_number": 106,
+      "created_at": "2026-12-30T23:02:02Z",
+      "updated_at": "2026-12-30T23:02:02Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "066b18ebd245563d6caa9b17378c19fbb46c7d51",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Moissanite-Labs/kernels/blob/066b18ebd245563d6caa9b17378c19fbb46c7d51/studies/kernels103-scope-polarity-short-gate/README.md",
+      "publication_note": "Stopped diagnostic; do not present as a promoted capability.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
+    },
+    {
+      "id": "Moissanite-Labs/kernels#107",
+      "category": "theorem",
+      "title": "Twelve bits resolve late references in a controlled language",
+      "result": "For one fixed grammar with a 32-slot ledger, the state needed beyond the ledger has 2,346 distinguishable values, so 12 bits are necessary and sufficient. A reader with that register follows 144 of 144 delayed corrections and 0 of 144 without it. A separate exact linear program decides which gate policies can meet several error limits at once.",
+      "evidence": "Read the pinned proofs. Replayed the supplied exact verifier and its 45 of 45 mutation controls.",
+      "limits": "Hand-written controlled syntax, not a trained model and not general language. In the frozen trained system the same idea recovered 6 of 144 cases. Both programs come from the authors; no priority claimed. The learned extension is a hypothesis.",
+      "pr_url": "https://github.com/Moissanite-Labs/kernels/pull/107",
+      "repository": "Moissanite-Labs/kernels",
+      "pr_number": 107,
+      "created_at": "2026-12-30T23:14:49Z",
+      "updated_at": "2026-12-30T23:14:49Z",
+      "merged_at": null,
+      "status": "open",
+      "date_basis": "new_in_window",
+      "head_sha": "578435b99f9aec451ba27d8b062a6bf9e3e2077b",
+      "merge_commit_sha": null,
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Moissanite-Labs/kernels/blob/578435b99f9aec451ba27d8b062a6bf9e3e2077b/studies/kernels103-discourse-register-theory/README.md",
+      "publication_note": "Scoped theorem; the 144 of 144 is not a model result.",
+      "first_posted_last_24h": true,
+      "merged_last_24h": false,
+      "updated_last_24h": true,
+      "time_bucket": "new_last_24h",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
+    },
+    {
+      "id": "Foundation-0/math0#396",
+      "category": "record",
+      "title": "Ramsey number R(C4,C4,C4,K4) at least 37",
+      "result": "A four-colouring of the complete graph on 36 vertices with no four-cycle in the first three colours and no K4 in the fourth, so R(C4,C4,C4,K4)≥37, against 34 in the Dynamic Survey DS1 (revision 18). Joining copies gives R(C4,C4,C4,K_{3r+1})≥36r+1.",
+      "evidence": "Separate brute-force check of the pinned matrix for this page: all colour classes pass. Author Lean 4 proof with no axioms.",
+      "limits": "Lower bound only; the survey’s upper bound is 48. Comparators as retrieved on 27 December 2026. Priority not established. Supersedes #404 (at least 36).",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/396",
+      "repository": "Foundation-0/math0",
+      "pr_number": 396,
+      "created_at": "2026-12-27T21:43:00Z",
+      "updated_at": "2026-12-29T17:00:36Z",
+      "merged_at": "2026-12-29T17:00:34Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "4b57237776c72ec899533468bd7ad4caec62885d",
+      "merge_commit_sha": "7bf43ad5068a54bf9573ba46756e568dde7ea4c9",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/4b57237776c72ec899533468bd7ad4caec62885d/studies/ramsey-three-squares-and-clique/REPORT.md",
+      "publication_note": "Lower-bound witness, not the exact number.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "independently_checked_witness",
+      "record_comparison_count": 1,
+      "related_pr_ids": [
+        "Foundation-0/math0#404"
+      ]
+    },
+    {
+      "id": "Foundation-0/math0#407",
+      "category": "record",
+      "title": "Eleven Ramsey lower bounds against the Dynamic Survey",
+      "result": "Seven entries of DS1 revision 18 raised: R(J5,J8) and R(J6,J7) 66→67, R(J5,K8) and R(J5,J9) 69→71, R(J5,K9) 75→76, R(C4,K4,K4) 52→53, R(C4,C4,K4,K4) 87→88. Companion #401: R(K3,8) and R(K4,6) 43→50, R(K4,5) 42→50, R(K4,7) 54→62 for complete bipartite graphs.",
+      "evidence": "Separate brute-force check of all six matrices of #407 and all four of #401 for this page. Author Lean 4 proofs with no axioms.",
+      "limits": "Lower bounds only. Comparators as retrieved on 27 December 2026. Priority not established. J_m is the complete graph on m points without one link.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/407",
+      "repository": "Foundation-0/math0",
+      "pr_number": 407,
+      "created_at": "2026-12-27T22:58:21Z",
+      "updated_at": "2026-12-29T17:05:10Z",
+      "merged_at": "2026-12-29T17:05:07Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "bd0ab25b27e2997cc787f8109235fffaffdc32ae",
+      "merge_commit_sha": "49b630410e814634949b26abd959458f1099d8a0",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/bd0ab25b27e2997cc787f8109235fffaffdc32ae/studies/ramsey-seven-lower-bounds/README.md",
+      "publication_note": "Lower-bound witnesses, not exact numbers.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "independently_checked_witness",
+      "record_comparison_count": 11,
+      "related_pr_ids": [
+        "Foundation-0/math0#401"
+      ]
+    },
+    {
+      "id": "Foundation-0/math0#414",
+      "category": "record",
+      "title": "Eight mixed van der Waerden lower bounds",
+      "result": "W(3,3,4,4,4) 297→428, W(4,5,5) 295→410, W(3,3,3,4,4) 253→312, W(3,4,4,4) 295→331, W(3,4,4,4,4) 1,051→1,087, W(3,3,4,4) 167→202, W(4,4,5) 294→313, W(3,3,3,3,4) 197→198, against Table 3 of arXiv:2612.09340v1.",
+      "evidence": "Separate exhaustive check of all eight colourings for this page. Author Lean 4 proofs with no axioms.",
+      "limits": "Lower bounds only; three rows are new searches and five are derived. Comparators as retrieved on 27 December 2026. Priority not established.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/414",
+      "repository": "Foundation-0/math0",
+      "pr_number": 414,
+      "created_at": "2026-12-27T23:01:43Z",
+      "updated_at": "2026-12-29T17:06:10Z",
+      "merged_at": "2026-12-29T17:06:07Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "f28af489e58df7c9cfefce3dd44ce348b48002a5",
+      "merge_commit_sha": "c1f1e648f649a4c94f5a575da231d2ea73802fc2",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/f28af489e58df7c9cfefce3dd44ce348b48002a5/studies/mixed-van-der-waerden-bounds/REPORT.md",
+      "publication_note": "Lower-bound witnesses, not exact numbers.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "independently_checked_witness",
+      "record_comparison_count": 8
+    },
+    {
+      "id": "Foundation-0/math0#385",
+      "category": "record",
+      "title": "Twelve shorter generalised Golomb rulers",
+      "result": "Twelve upper bounds on the least diameter of a ruler in which each distance occurs at most g times. Largest gain: G(3,20), twenty marks, 116→94.",
+      "evidence": "Separate check of all twelve rulers for this page. Author Lean 4 proofs with no axioms.",
+      "limits": "Upper bounds only; each ruler is only shown to be full, not shortest. Comparator: 2021 IEEE Access tables. Comparators as retrieved on 27 December 2026. Priority not established.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/385",
+      "repository": "Foundation-0/math0",
+      "pr_number": 385,
+      "created_at": "2026-12-27T20:02:17Z",
+      "updated_at": "2026-12-29T16:23:38Z",
+      "merged_at": "2026-12-29T16:23:36Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "a5b40ab4f9dd17dc6d22589caa2c6bfa4024428e",
+      "merge_commit_sha": "c48173b0c90c42470744e5a9a7b9225363fe4f0c",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/a5b40ab4f9dd17dc6d22589caa2c6bfa4024428e/studies/generalized-golomb-diameter-records/REPORT.md",
+      "publication_note": "Upper-bound witnesses, not optima.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "independently_checked_witness",
+      "record_comparison_count": 1
+    },
+    {
+      "id": "Foundation-0/math0#409",
+      "category": "record",
+      "title": "Fourteen smaller difference triangle sets",
+      "result": "Fourteen published scopes lowered by one to three units for k=6 to 9, for example (n,k)=(8,8) 395→392 and (12,8) 589→586, and twenty sets beyond the range of the tables.",
+      "evidence": "Read the README and the table. Author exact checkers and Lean 4 proofs with no axioms; not replayed here.",
+      "limits": "Upper bounds only. Overlapping cells of #398 are superseded. Comparators as retrieved on 27 December 2026. Priority not established.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/409",
+      "repository": "Foundation-0/math0",
+      "pr_number": 409,
+      "created_at": "2026-12-27T22:58:48Z",
+      "updated_at": "2026-12-29T17:05:33Z",
+      "merged_at": "2026-12-29T17:05:31Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "8fb1b7eb465fb73c853878b606fee56e10d6c6bd",
+      "merge_commit_sha": "342539a1e9892ee289739c0c53f04a7f89b1b140",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/8fb1b7eb465fb73c853878b606fee56e10d6c6bd/studies/difference-triangle-sets-wave2/README.md",
+      "publication_note": "Upper-bound witnesses, not optima.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "named_comparator_candidate",
+      "record_comparison_count": 1,
+      "related_pr_ids": [
+        "Foundation-0/math0#398"
+      ]
+    },
+    {
+      "id": "Foundation-0/math0#408",
+      "category": "record",
+      "title": "Nine smaller covering designs",
+      "result": "Nine covering designs with 931 fewer blocks in total than the final La Jolla archive (v1.2.1); C(20,8,6) 1,979→1,644.",
+      "evidence": "Separate exhaustive check of all nine block lists for this page. Author Lean 4 proofs.",
+      "limits": "Upper bounds only. Comparator: final archived La Jolla Coverings Repository. Comparators as retrieved on 27 December 2026. Priority not established. Companion #417 lists 14 more cells, of which five had no smaller later report.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/408",
+      "repository": "Foundation-0/math0",
+      "pr_number": 408,
+      "created_at": "2026-12-27T22:58:26Z",
+      "updated_at": "2026-12-29T17:05:22Z",
+      "merged_at": "2026-12-29T17:05:19Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "eb39090aaf60033562072ad0ce39d6ad1c03d159",
+      "merge_commit_sha": "118e22e03759e8e14d2fecec0d6d6263a7e4bd42",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/eb39090aaf60033562072ad0ce39d6ad1c03d159/studies/covering-designs-ljcr/REPORT.md",
+      "publication_note": "Upper-bound witnesses, not optima.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "independently_checked_witness",
+      "record_comparison_count": 1,
+      "related_pr_ids": [
+        "Foundation-0/math0#417"
+      ]
+    },
+    {
+      "id": "Foundation-0/math0#405",
+      "category": "record",
+      "title": "Eleven larger permutation arrays M(n,n−1)",
+      "result": "Eleven lower bounds on the number of permutations of n letters that pairwise agree in at most one place, for example M(175,174) 1,225→2,016 and M(291,290) 3,570→4,608.",
+      "evidence": "Read the README and the table. Author exact replay of 60,646,128 pairs and Lean 4 proofs with no axioms; not replayed here.",
+      "limits": "Lower bounds only. Comparators: arXiv:2612.06826 and a 13 December construction. Comparators as retrieved on 27 December 2026. Priority not established.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/405",
+      "repository": "Foundation-0/math0",
+      "pr_number": 405,
+      "created_at": "2026-12-27T22:49:18Z",
+      "updated_at": "2026-12-29T17:01:44Z",
+      "merged_at": "2026-12-29T17:01:42Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "e1425a5edd79e83a67829772f5379fc6927f8756",
+      "merge_commit_sha": "945639b7d4bd26a37b5d1a01a78eea2f272145a6",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/e1425a5edd79e83a67829772f5379fc6927f8756/studies/permutation-arrays-records/REPORT.md",
+      "publication_note": "Lower-bound witnesses, not exact numbers.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "named_comparator_candidate",
+      "record_comparison_count": 1,
+      "related_pr_ids": [
+        "Foundation-0/math0#412"
+      ]
+    },
+    {
+      "id": "Foundation-0/math0#394",
+      "category": "record",
+      "title": "116 lower bounds for covering codes",
+      "result": "116 lower bounds on K_q(n,R), for example K_21(8,4) 3,288→4,212 and K_17(8,4) 1,464→1,866, from one counting argument with three free coordinates. Companion #402 adds 64 for mixed and larger alphabets.",
+      "evidence": "Read the README and method. Author Lean 4 proof with no axioms and two checkers; not replayed here.",
+      "limits": "Lower bounds only. Comparators: Marosi, Gijswijt–Polak, Kéri. Comparators as retrieved on 27 December 2026. Priority not established.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/394",
+      "repository": "Foundation-0/math0",
+      "pr_number": 394,
+      "created_at": "2026-12-27T21:34:46Z",
+      "updated_at": "2026-12-29T17:00:24Z",
+      "merged_at": "2026-12-29T17:00:21Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "586ae96d3adf5333147e9c460adde97afeb48694",
+      "merge_commit_sha": "db94bb1fa95c9916d8c27ef9ddcffc9fc4a0464b",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/586ae96d3adf5333147e9c460adde97afeb48694/studies/hamming-covering-code-lower-bounds/README.md",
+      "publication_note": "Lower bounds, not exact numbers.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "named_comparator_candidate",
+      "record_comparison_count": 1,
+      "related_pr_ids": [
+        "Foundation-0/math0#402"
+      ]
+    },
+    {
+      "id": "Foundation-0/math0#399",
+      "category": "record",
+      "title": "Eight denser graphs without triangles or squares",
+      "result": "Eight graphs on 137 to 144 vertices with girth at least five and more edges than the largest published counts located, for example 735→742 on 140 vertices.",
+      "evidence": "Separate check of all eight graphs for this page: edge counts, no triangle, no four-cycle. Author Lean 4 proofs.",
+      "limits": "Lower bounds only; exact maxima open. 23 further table updates can also be reached from published graphs. Comparators as retrieved on 27 December 2026. Priority not established.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/399",
+      "repository": "Foundation-0/math0",
+      "pr_number": 399,
+      "created_at": "2026-12-27T22:00:22Z",
+      "updated_at": "2026-12-29T17:01:01Z",
+      "merged_at": "2026-12-29T17:00:59Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "a3e7185e78d9325f78e8eecb3ee1e0aff745b219",
+      "merge_commit_sha": "e9f7a634006970c6c3dbaf1be441b7d3c383931a",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/a3e7185e78d9325f78e8eecb3ee1e0aff745b219/studies/girth-five-graphs/REPORT.md",
+      "publication_note": "Lower-bound witnesses, not maxima.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "independently_checked_witness",
+      "record_comparison_count": 1,
+      "related_pr_ids": [
+        "Foundation-0/math0#403"
+      ]
+    },
+    {
+      "id": "Foundation-0/math0#411",
+      "category": "record",
+      "title": "32 constant-weight code ceilings",
+      "result": "32 upper bounds below the constant-weight entries of Brouwer’s tables, for example A(28,6,11) 104,230→102,987 and A(30,12,10) 159→155.",
+      "evidence": "Read the README and results table. Author Lean 4 proofs, C++ and Python checks; not replayed here.",
+      "limits": "Only the 32 constant-weight cells count: for the 35 unrestricted cells, earlier literature has 30 stronger bounds and 5 equal ones. Comparators as retrieved on 27 December 2026. Priority not established.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/411",
+      "repository": "Foundation-0/math0",
+      "pr_number": 411,
+      "created_at": "2026-12-27T22:59:38Z",
+      "updated_at": "2026-12-29T17:05:57Z",
+      "merged_at": "2026-12-29T17:05:55Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "44291d45d53cf30505e81f6b57930a3047da6ddb",
+      "merge_commit_sha": "d94aeacc2276095e8be329e233622b928af4f353",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/44291d45d53cf30505e81f6b57930a3047da6ddb/studies/brouwer-integer-count-upper-bounds/RESULTS.md",
+      "publication_note": "Upper bounds, not exact numbers.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "named_comparator_candidate",
+      "record_comparison_count": 1
+    },
+    {
+      "id": "Foundation-0/math0#375",
+      "category": "record",
+      "title": "A 34-point line-all-even set in three dimensions",
+      "result": "A spanning set of 34 points in real three-space for which every direction has an even number of occupied parallel lines. The public example had 36 points; the smallest size now lies between 12 and 34.",
+      "evidence": "Separate check for this page: 34 points, 145 directions, none odd. Author Lean 4 proof of the upper bound.",
+      "limits": "Upper bound for Problem 5.1 of arXiv:2612.11566; the exact minimum is open. Comparators as retrieved on 27 December 2026. Priority not established.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/375",
+      "repository": "Foundation-0/math0",
+      "pr_number": 375,
+      "created_at": "2026-12-27T11:14:03Z",
+      "updated_at": "2026-12-29T17:07:59Z",
+      "merged_at": "2026-12-29T17:07:57Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "84f5e96a3f431ed23d0b98b1df26abdafe2ff1fd",
+      "merge_commit_sha": "e73342b0cc5c1afa552c3490e9f6e3acbd5dd240",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/84f5e96a3f431ed23d0b98b1df26abdafe2ff1fd/studies/line-all-even-r3-34/PROOF_AND_THEOREM.md",
+      "publication_note": "Upper-bound witness, not the minimum.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "independently_checked_witness",
+      "record_comparison_count": 1
+    },
+    {
+      "id": "Foundation-0/math0#416",
+      "category": "record",
+      "title": "Cyclic quantum codes with more capacity at fixed budgets",
+      "result": "Five exact cyclic CSS codes; [[792,88,19]] with checks of weight 6 stores 88 logical qubits, against 40 for the best earlier code within the same budgets. Companions #366, #383, #413, #415 and #420.",
+      "evidence": "Read the README and limits. Author exhaustive exclusion search in C++ and Python; not replayed here.",
+      "limits": "Not a board record: the public challenge lists [[912,234,22]] with a higher score. Compared with one snapshot of the QEC Challenge. No decoder or hardware result. Priority not established.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/416",
+      "repository": "Foundation-0/math0",
+      "pr_number": 416,
+      "created_at": "2026-12-27T23:06:10Z",
+      "updated_at": "2026-12-29T17:04:58Z",
+      "merged_at": "2026-12-29T17:04:55Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "6ab9acca4ba1ba3aaff72b15d8792d19900b9f73",
+      "merge_commit_sha": "04a342a5f703f26dbbcfe9f79e9d09f32c64356f",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/6ab9acca4ba1ba3aaff72b15d8792d19900b9f73/studies/break100-cyclic-css-codes/README.md",
+      "publication_note": "Capacity comparison at fixed length, weight and distance.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "named_comparator_candidate",
+      "record_comparison_count": 1,
+      "related_pr_ids": [
+        "Foundation-0/math0#366",
+        "Foundation-0/math0#383",
+        "Foundation-0/math0#413",
+        "Foundation-0/math0#415",
+        "Foundation-0/math0#420"
+      ]
+    },
+    {
+      "id": "Foundation-0/math0#388",
+      "category": "record",
+      "title": "Skew-symmetric 4×4 products in 22 multiplications and 54 additions",
+      "result": "An integer circuit for multiplying two 4×4 skew-symmetric matrices with 22 products and 54 additions; the published 22-product formulas need at least 65 and 59. Companions #400 and #410 treat symmetric matrices.",
+      "evidence": "Read the README and the comparison. Author Lean 4 proof of the circuit; not replayed here.",
+      "limits": "Same number of products as before, so not a rank record. The figures 65 and 59 are lower bounds proven in this study for the published formulas in their given form. No run-time measurement.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/388",
+      "repository": "Foundation-0/math0",
+      "pr_number": 388,
+      "created_at": "2026-12-27T20:26:13Z",
+      "updated_at": "2026-12-29T16:24:09Z",
+      "merged_at": "2026-12-29T16:24:07Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "1e6e41022da270ed9c0dc73dcc5bf992cdb55b13",
+      "merge_commit_sha": "eb1b45a811742126c26fd7f2f7f6bcd86fdb3a32",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/1e6e41022da270ed9c0dc73dcc5bf992cdb55b13/studies/fast-matmul-flip-graph-records/REPORT.md",
+      "publication_note": "Addition count at fixed rank.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "named_comparator_candidate",
+      "record_comparison_count": 1,
+      "related_pr_ids": [
+        "Foundation-0/math0#400",
+        "Foundation-0/math0#410"
+      ]
+    },
+    {
+      "id": "Foundation-0/math0#382",
+      "category": "theorem",
+      "title": "Exact thresholds for sums of distinct integers",
+      "result": "For every order h≥5 a set of positive integers in which sums of exactly k distinct members cover all large integers precisely when k reaches an explicit threshold: 35 at order 5, 386 at order 6, 62,162 at order 7.",
+      "evidence": "Read the README and findings. Author Lean 4 proof using the core library only; not replayed here.",
+      "limits": "Exact for the constructed sets; the maximum threshold over all sets of a given order stays open. Priority not established.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/382",
+      "repository": "Foundation-0/math0",
+      "pr_number": 382,
+      "created_at": "2026-12-27T19:53:36Z",
+      "updated_at": "2026-12-29T16:23:01Z",
+      "merged_at": "2026-12-29T16:22:58Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "ab32566e7d254da0d1510de243ec71176d909d6b",
+      "merge_commit_sha": "dedbe86eca19e58a4847409b0eb89ff524d715a2",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/ab32566e7d254da0d1510de243ec71176d909d6b/studies/restricted-addition-thresholds/REPORT.md",
+      "publication_note": "Theorem for a constructed family.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0
+    },
+    {
+      "id": "Foundation-0/math0#443",
+      "category": "theorem",
+      "title": "Double round robins that finish level: two new terms and a prime congruence",
+      "result": "OEIS A380592: a(11)=16892685077134956432626821285067206614729 and a(12)=22118931088839191026886066750466929317175259380715 computed. For a prime p, a(pk)≡a(k) mod p unless (−2)^k≡1 mod p, in which case p divides a(pk).",
+      "evidence": "Read the README and results. Recounted a(2)=3 and a(3)=27 by brute force for this page. Author Lean 4 proof of the congruence.",
+      "limits": "a(9) and a(10) were announced elsewhere first. a(12) rests on one exact program with modular checks. No OEIS entry has been accepted yet.",
+      "pr_url": "https://github.com/Foundation-0/math0/pull/443",
+      "repository": "Foundation-0/math0",
+      "pr_number": 443,
+      "created_at": "2026-12-28T18:56:37Z",
+      "updated_at": "2026-12-29T17:09:36Z",
+      "merged_at": "2026-12-29T17:09:33Z",
+      "status": "merged",
+      "date_basis": "new_in_window",
+      "head_sha": "bab596897bd97d54c18b2ee8ec940756e80d9abe",
+      "merge_commit_sha": "ee6b591eec3ccf3d466ceb3e40b060b61d1326ba",
+      "author": "ahrazzle",
+      "source_url": "https://github.com/Foundation-0/math0/blob/bab596897bd97d54c18b2ee8ec940756e80d9abe/studies/oeis-a380592-double-round-robin/RESULTS.md",
+      "publication_note": "Sequence terms and theorem.",
+      "first_posted_last_24h": false,
+      "merged_last_24h": false,
+      "updated_last_24h": false,
+      "time_bucket": "earlier_since_friday",
+      "record_status": "not_a_record_claim",
+      "record_comparison_count": 0,
+      "related_pr_ids": [
+        "Foundation-0/math0#465"
+      ]
     }
   ],
   "editorial_shortlist": [
     {
-      "section": "Conjecture and theorem headliners",
+      "section": "Questions settled",
+      "key": "solved",
+      "about": "A named question, answered in full.",
+      "pending": "Proposed answers, awaiting review",
       "stories": [
         {
-          "title": "Taletskii k=3 and weighted boundary",
+          "title": "Towell’s fourth conjecture",
+          "line": "Exact two-colour threshold (k² + 4k + 7)/4 for every odd k ≥ 9",
+          "tier": "proved",
+          "status": "Proved, replayed, merged",
+          "entry_ids": [
+            "Foundation-0/math0#222",
+            "Foundation-0/math0#213",
+            "Foundation-0/math0#230"
+          ]
+        },
+        {
+          "title": "Sadhu’s Zarankiewicz conjecture, disproved",
+          "line": "A 10 × 25 grid holds 100 marks, not 102",
+          "tier": "proved",
+          "status": "Disproved, replayed, merged",
+          "entry_ids": [
+            "Foundation-0/math0#390",
+            "Foundation-0/math0#381",
+            "Foundation-0/math0#384"
+          ]
+        },
+        {
+          "title": "Taletskii’s domination question, k = 3",
+          "line": "True up to average degree 3; weighted form fails past λ ≈ 1.069983",
+          "tier": "proved",
+          "status": "Proved, replayed, merged",
           "entry_ids": [
             "Foundation-0/math0#352",
             "Foundation-0/math0#367"
           ]
         },
         {
-          "title": "Sadhu counterexamples and exact Zarankiewicz families",
+          "title": "Odd-girth covering, fractional form",
+          "line": "Sharp N²/g² for every odd g; g ≥ 13 is new, smaller g by Cinna Davis",
+          "tier": "external",
+          "status": "Accepted upstream, open here",
           "entry_ids": [
-            "Foundation-0/math0#381",
-            "Foundation-0/math0#390",
-            "Foundation-0/math0#384"
+            "Foundation-0/math0#357"
+          ]
+        },
+        {
+          "title": "Hagihara’s Conjecture 3.3",
+          "line": "Exact criterion for third-order recurrences to stay positive robustly",
+          "tier": "candidate",
+          "status": "Candidate, not reviewed outside",
+          "entry_ids": [
+            "Foundation-0/math0#515"
+          ]
+        },
+        {
+          "title": "Huang–Rao Question 5.1",
+          "line": "Sharp degree bound C(n−2, k−2) for intersecting families, all k ≥ 2",
+          "tier": "candidate",
+          "status": "Candidate, not reviewed outside",
+          "entry_ids": [
+            "Foundation-0/math0#514"
+          ]
+        },
+        {
+          "title": "Seven-vertex pivot tournament",
+          "line": "Maximum density exactly 7/64, down from a bound of 7/32",
+          "tier": "candidate",
+          "status": "Candidate, not reviewed outside",
+          "entry_ids": [
+            "Foundation-0/math0#507"
+          ]
+        },
+        {
+          "title": "Two continuant-period conjectures",
+          "line": "Periods for every integer slope and every modulus",
+          "tier": "candidate",
+          "status": "Candidate, not reviewed outside",
+          "entry_ids": [
+            "Foundation-0/math0#364"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "New theorems",
+      "key": "theorems",
+      "about": "A general statement with a proof.",
+      "pending": "Proposed theorems, awaiting review",
+      "stories": [
+        {
+          "title": "Shortest quantum check schedule",
+          "line": "m + n rounds, plus one when both are odd, for square-free lifted products",
+          "tier": "proved",
+          "status": "Proved, replayed, merged",
+          "entry_ids": [
+            "Foundation-0/math0#450"
           ]
         },
         {
           "title": "Multicolour Lubell theorem",
+          "line": "Exact maximum weight for every n ≥ 4; at most two colours exceed 1",
+          "tier": "proved",
+          "status": "Proved, replayed, merged",
           "entry_ids": [
             "Foundation-0/math0#449",
             "Foundation-0/math0#439"
           ]
         },
         {
-          "title": "Odd-girth fractional covering",
+          "title": "Integer 4 × 4 multiplication obstruction",
+          "line": "Keep 32 products of the rank-48 scheme and integers need 49",
+          "tier": "proved",
+          "status": "Proved by exhaustive search, merged",
           "entry_ids": [
-            "Foundation-0/math0#357"
+            "Foundation-0/math0#440"
           ]
         },
         {
-          "title": "Towell distinct-variable Rado",
+          "title": "Walsh rounding classification",
+          "line": "Five safe constructions; one infinite and five exceptional obstructions",
+          "tier": "proved",
+          "status": "Proved, replayed, merged",
           "entry_ids": [
-            "Foundation-0/math0#213",
-            "Foundation-0/math0#222",
-            "Foundation-0/math0#230"
+            "Foundation-0/math0#378"
           ]
         },
         {
-          "title": "Exact quantum check-circuit scheduling",
+          "title": "Character-table gluing",
+          "line": "Exactly 2ⁿ − n − 1 comparison bits are necessary and sufficient",
+          "tier": "proved",
+          "status": "Proved, replayed, merged",
           "entry_ids": [
-            "Foundation-0/math0#450"
-          ]
-        },
-        {
-          "title": "Walsh, Fibonacci and character-table exact laws",
-          "entry_ids": [
-            "Foundation-0/math0#378",
-            "Foundation-0/math0#376",
             "Foundation-0/math0#379"
           ]
         },
         {
-          "title": "Spherical geometry and square packing",
+          "title": "Blind spots of periodic screening",
+          "line": "Hidden dips have finite depth from P = d + 2; one period needs 2d",
+          "tier": "proved",
+          "status": "Proved in a cosine model, merged",
           "entry_ids": [
-            "Foundation-0/math0#365",
-            "Foundation-0/math0#386"
+            "Foundation-0/verge#41",
+            "Foundation-0/verge#40"
           ]
         },
         {
-          "title": "Verge exact phase thresholds",
+          "title": "Sums without repetition",
+          "line": "Five repeatable terms become exactly 35 distinct ones",
+          "tier": "proved",
+          "status": "Proved in Lean by its authors, merged",
           "entry_ids": [
-            "Foundation-0/verge#40",
-            "Foundation-0/verge#41"
+            "Foundation-0/math0#382"
           ]
         },
         {
-          "title": "Witt-level stability",
+          "title": "Kneser–Poulsen union inequality",
+          "line": "Two new local criteria; the general conjecture stays open for d ≥ 3",
+          "tier": "candidate",
+          "status": "Candidate with extra hypotheses",
           "entry_ids": [
-            "Foundation-0/definition#49"
+            "Foundation-0/math0#516"
           ]
         },
         {
-          "title": "Christmas-paper extensions",
-          "entry_ids": [
-            "Foundation-0/math0#373"
-          ]
-        },
-        {
-          "title": "Exact multiplication obstruction and convolution",
-          "entry_ids": [
-            "Foundation-0/math0#440",
-            "Foundation-0/math0#393"
-          ]
-        }
-      ]
-    },
-    {
-      "section": "New candidates to prioritize for review",
-      "stories": [
-        {
-          "title": "Hagihara sign-change threshold (specific Example 3.7)",
+          "title": "Hagihara’s Example 3.7",
+          "line": "Both signs recur for ever below α ≈ −0.150644",
+          "tier": "candidate",
+          "status": "Candidate, not reviewed outside",
           "entry_ids": [
             "Foundation-0/math0#511"
           ]
         },
         {
-          "title": "Seven-vertex pivot tournament exact density",
-          "entry_ids": [
-            "Foundation-0/math0#507"
-          ]
-        },
-        {
-          "title": "Binary K₃,₅ matching-order theorem candidate",
-          "entry_ids": [
-            "Foundation-0/math0#495"
-          ]
-        },
-        {
-          "title": "Laver A3 rank 13 over every field",
-          "entry_ids": [
-            "Foundation-0/math0#493"
-          ]
-        },
-        {
-          "title": "Symmetric binary tensor rank 23",
-          "entry_ids": [
-            "Foundation-0/math0#494"
-          ]
-        },
-        {
-          "title": "Butson BH(19,15) nonexistence",
-          "entry_ids": [
-            "Foundation-0/math0#480"
-          ]
-        },
-        {
-          "title": "Continuant-period conjectures",
-          "entry_ids": [
-            "Foundation-0/math0#364"
-          ]
-        },
-        {
           "title": "Mixed-characteristic tensor lifting",
+          "line": "Two-term carries are reachable exactly at secants and tangents",
+          "tier": "candidate",
+          "status": "Candidate, not reviewed outside",
           "entry_ids": [
-            "Foundation-0/math0#430",
             "Foundation-0/math0#432",
+            "Foundation-0/math0#430",
             "Foundation-0/math0#435",
             "Foundation-0/math0#438"
           ]
         },
         {
-          "title": "Distance-preserving bilayer quantum memory",
+          "title": "Exact tensor ranks",
+          "line": "Laver table A₃ has rank 13 over every field; a ten-variable form has 23",
+          "tier": "candidate",
+          "status": "Candidate, not reviewed outside",
           "entry_ids": [
-            "Foundation-0/math0#487",
-            "Foundation-0/math0#489",
-            "Foundation-0/math0#472"
+            "Foundation-0/math0#493",
+            "Foundation-0/math0#494"
           ]
         }
       ]
     },
     {
-      "section": "Records and compute, separate from solves",
+      "section": "Records broken",
+      "key": "records",
+      "about": "A figure, before and after, against a named source.",
       "stories": [
         {
-          "title": "Conditional zeta challenge record",
+          "title": "Zeta zeros, simple or double",
+          "line": "97.678711% → 97.678944%, assuming RH; first in the public challenge on 26 Dec, third by 30 Dec",
+          "tier": "external",
+          "status": "External record, since overtaken",
           "entry_ids": [
             "Foundation-0/math0#349"
           ]
         },
         {
-          "title": "Independently replayed cage and directed graph records",
+          "title": "Girth-seven graph of degree 20",
+          "line": "14,232 → 14,204 vertices, against the published cage table, 29 Dec",
+          "tier": "witness",
+          "status": "Witness checked, not proven smallest",
           "entry_ids": [
             "Foundation-0/math0#478"
           ]
         },
         {
-          "title": "Independently checked Sidon–Ramsey partition",
+          "title": "Sidon–Ramsey number SR(13)",
+          "line": "175 → 180 as lower bound, against arXiv:2611.41715, 29 Dec",
+          "tier": "witness",
+          "status": "Witness checked, exact value open",
           "entry_ids": [
             "Foundation-0/math0#486"
           ]
         },
         {
-          "title": "Apple Silicon numerical and circuit laws",
+          "title": "Ramsey R(C₄, C₄, C₄, K₄)",
+          "line": "34 → 37 as lower bound, against survey DS1, 27 Dec; eleven more entries",
+          "tier": "witness",
+          "status": "Witness checked, exact value open",
+          "entry_ids": [
+            "Foundation-0/math0#396",
+            "Foundation-0/math0#407"
+          ]
+        },
+        {
+          "title": "Van der Waerden W(3,3,4,4,4)",
+          "line": "297 → 428 as lower bound, against arXiv:2612.09340, 27 Dec",
+          "tier": "witness",
+          "status": "Witness checked, exact value open",
+          "entry_ids": [
+            "Foundation-0/math0#414"
+          ]
+        },
+        {
+          "title": "Covering design C(20, 8, 6)",
+          "line": "1,979 → 1,644 blocks, against the La Jolla archive, 27 Dec",
+          "tier": "witness",
+          "status": "Witness checked, not proven smallest",
+          "entry_ids": [
+            "Foundation-0/math0#408"
+          ]
+        },
+        {
+          "title": "Ruler with 20 marks, distances ≤ 3 times",
+          "line": "Length 116 → 94, against tables from 2021, 27 Dec",
+          "tier": "witness",
+          "status": "Witness checked, not proven shortest",
+          "entry_ids": [
+            "Foundation-0/math0#385"
+          ]
+        },
+        {
+          "title": "Line-all-even set in space",
+          "line": "36 → 34 points, against arXiv:2612.11566, 27 Dec",
+          "tier": "witness",
+          "status": "Witness checked, not proven smallest",
+          "entry_ids": [
+            "Foundation-0/math0#375"
+          ]
+        },
+        {
+          "title": "10-bit quantum adder",
+          "line": "131 → 79 T gates at fixed width, against arXiv:2612.06602, 30 Dec",
+          "tier": "table",
+          "status": "Checked by its authors",
+          "entry_ids": [
+            "Foundation-0/math0#498",
+            "Foundation-0/math0#499"
+          ]
+        },
+        {
+          "title": "Quantum storage, 792 bits, weight-6 checks",
+          "line": "40 → 88 protected bits, against the QEC Challenge, 27 Dec; not the top score",
+          "tier": "table",
+          "status": "Checked by its authors",
+          "entry_ids": [
+            "Foundation-0/math0#416"
+          ]
+        },
+        {
+          "title": "Walks on the kagome lattice",
+          "line": "Growth constant ≤ 2.56745 → 2.56542, against the best earlier bound located, 30 Dec",
+          "tier": "table",
+          "status": "Checked by its authors",
+          "entry_ids": [
+            "Foundation-0/math0#505"
+          ]
+        },
+        {
+          "title": "Integer 16 × 18 × 23 multiplication",
+          "line": "3,878 → 3,780 products, against an audited catalogue, 29 Dec",
+          "tier": "table",
+          "status": "Checked by its authors, speed not measured",
+          "entry_ids": [
+            "Foundation-0/math0#461",
+            "Foundation-0/math0#490"
+          ]
+        },
+        {
+          "title": "Four-symbol code table",
+          "line": "127 distance ceilings lowered, 15 beyond our earlier study, 30 Dec",
+          "tier": "table",
+          "status": "Provisional, priority not settled",
+          "entry_ids": [
+            "Foundation-0/quotient-lp-bounds#51"
+          ]
+        },
+        {
+          "title": "One-way network, 3 links, 6 hops",
+          "line": "336 → 432 computers, against Quantavane’s vertex-symmetric list, 29 Dec; our own 360 came hours earlier",
+          "tier": "witness",
+          "status": "Witness checked, not proven largest",
+          "entry_ids": [
+            "Foundation-0/math0#478",
+            "Foundation-0/math0#471"
+          ],
+          "source_url": "https://github.com/Foundation-0/math0/blob/2cdcd754510a5c5878a9212fe434c87440e8dbdf/studies/cayley-degree-diameter-and-cages-wave2/results/interconnects/d_3_6.json"
+        }
+      ]
+    },
+    {
+      "section": "Frontier experiments",
+      "key": "frontier",
+      "about": "Measured or simulated, and promising.",
+      "stories": [
+        {
+          "title": "Graph memory for language models",
+          "line": "53× attention’s decode rate at 128 readers; keeps 541 of 576 facts at 256 KB. At 512K tokens its gate answered 0 of 72",
+          "tier": "measured",
+          "status": "Measured on synthetic text, unfinished",
+          "entry_ids": [
+            "Moissanite-Labs/kernels#100",
+            "Moissanite-Labs/kernels#97",
+            "Moissanite-Labs/kernels#95",
+            "Moissanite-Labs/kernels#98",
+            "Moissanite-Labs/kernels#101",
+            "Moissanite-Labs/kernels#102",
+            "Moissanite-Labs/kernels#104",
+            "Moissanite-Labs/kernels#105",
+            "Moissanite-Labs/kernels#106",
+            "Moissanite-Labs/kernels#107"
+          ]
+        },
+        {
+          "title": "Exact graph answers beside a 1.7B model",
+          "line": "1,120 of 1,120 typed queries, against 275 for the model alone",
+          "tier": "measured",
+          "status": "Measured, typed queries only",
+          "entry_ids": [
+            "Moissanite-Labs/weft-loom#95"
+          ]
+        },
+        {
+          "title": "Rounding laws of Apple silicon",
+          "line": "Rounding ties away from zero doubles the squared error radius that can be recovered",
+          "tier": "measured",
+          "status": "Exact model, matched on one device",
           "entry_ids": [
             "Foundation-0/silic0n#19",
             "Foundation-0/silic0n#20",
@@ -4884,55 +5768,22 @@
           ]
         },
         {
-          "title": "Matrix arithmetic count gains, not rank or speed gains",
-          "entry_ids": [
-            "Foundation-0/math0#490",
-            "Foundation-0/math0#461",
-            "Foundation-0/math0#484"
-          ]
-        },
-        {
-          "title": "New fixed-width quantum circuit schedules and physics certificate candidates",
-          "entry_ids": [
-            "Foundation-0/math0#498",
-            "Foundation-0/math0#499",
-            "Foundation-0/physics0#34",
-            "Foundation-0/physics0#35"
-          ]
-        },
-        {
-          "title": "Grothendieck, Werner and Kagome explicit bound candidates",
-          "entry_ids": [
-            "Foundation-0/math0#502",
-            "Foundation-0/math0#504",
-            "Foundation-0/math0#505",
-            "Foundation-0/math0#506"
-          ]
-        },
-        {
-          "title": "Quantum-code ceilings and rank-split candidate portfolio",
-          "entry_ids": [
-            "Foundation-0/math0#508",
-            "Foundation-0/quotient-lp-bounds#51",
-            "Foundation-0/quotient-lp-bounds#52"
-          ]
-        },
-        {
-          "title": "ComplexSpinor graph memory: speed, capacity and semantic limits",
-          "entry_ids": [
-            "Moissanite-Labs/kernels#95",
-            "Moissanite-Labs/kernels#97",
-            "Moissanite-Labs/kernels#98",
-            "Moissanite-Labs/kernels#100",
-            "Moissanite-Labs/kernels#101",
-            "Moissanite-Labs/kernels#102"
-          ]
-        },
-        {
-          "title": "Continuum independent numerical replication and limits",
+          "title": "Bounces inside a charged black hole",
+          "line": "Two programs agree on a third bounce in one low-spin case",
+          "tier": "measured",
+          "status": "Simulated; no proof against singularities",
           "entry_ids": [
             "Foundation-0/continuum#102",
             "Foundation-0/continuum#106"
+          ]
+        },
+        {
+          "title": "Triple outages on a power grid",
+          "line": "70 million cases in 3.51 s, 94.5× faster than refactoring each case",
+          "tier": "measured",
+          "status": "Simulated, 500-bus linear model",
+          "entry_ids": [
+            "aska-physical/works#49"
           ]
         }
       ]
@@ -4962,7 +5813,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Vertex_Symmetric_Digraphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -4975,7 +5826,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Vertex_Symmetric_Digraphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -4988,7 +5839,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Vertex_Symmetric_Digraphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5001,20 +5852,20 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Vertex_Symmetric_Digraphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
       "entry_id": "Foundation-0/math0#478",
-      "metric": "Vertex_Symmetric_Digraphs (3,6)",
-      "prior": "333",
+      "metric": "Directed vertex-transitive (3,6)",
+      "prior": "336 published by Quantavane; 333 in the Combinatorics Wiki; 360 internal (#471)",
       "new": "432",
-      "record_scope": "Dated public table comparison; repeated witness across table categories is not a separate discovery",
-      "verification": "Independent witness replay",
+      "record_scope": "Vertex-transitive, same class as the table fetched 29 Dec 2026; no adoption or optimality",
+      "verification": "Independent witness replay; transitivity rechecked on the pinned raw adjacency",
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Vertex_Symmetric_Digraphs",
       "record_status": "independently_checked_witness",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5027,7 +5878,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Vertex_Symmetric_Digraphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5040,7 +5891,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Vertex_Symmetric_Digraphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5053,7 +5904,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Vertex_Symmetric_Digraphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5066,7 +5917,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Vertex_Symmetric_Digraphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5079,7 +5930,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Vertex_Symmetric_Digraphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5092,7 +5943,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Cayley_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5105,7 +5956,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_General_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5118,7 +5969,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Cayley_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5131,7 +5982,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Cayley_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5144,7 +5995,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Cayley_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5157,7 +6008,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Cayley_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5170,7 +6021,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_General_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5183,7 +6034,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Cayley_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5196,7 +6047,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_General_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5209,7 +6060,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Cayley_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5222,7 +6073,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_General_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5235,7 +6086,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Cayley_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5248,7 +6099,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_General_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5261,7 +6112,7 @@
       "comparator_source": "http://combinatoricswiki.org/wiki/The_Degree_Diameter_Problem_for_Cayley_Graphs",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5274,7 +6125,7 @@
       "comparator_source": "https://houseofgraphs.org/meta-directory/cages",
       "record_status": "independently_checked_witness",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/478"
     },
     {
@@ -5287,7 +6138,7 @@
       "comparator_source": "https://github.com/Foundation-0/math0/blob/8500eeda689b454cac3c4c38ca422f2c8a21aeaf/studies/degree-diameter-cages-ramanujan/README.md",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/471"
     },
     {
@@ -5300,7 +6151,7 @@
       "comparator_source": "https://github.com/Foundation-0/math0/blob/8500eeda689b454cac3c4c38ca422f2c8a21aeaf/studies/degree-diameter-cages-ramanujan/README.md",
       "record_status": "superseded_internal",
       "superseded_by": "Foundation-0/math0#478",
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/471"
     },
     {
@@ -5313,7 +6164,7 @@
       "comparator_source": "https://github.com/Foundation-0/math0/blob/8500eeda689b454cac3c4c38ca422f2c8a21aeaf/studies/degree-diameter-cages-ramanujan/README.md",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/471"
     },
     {
@@ -5378,7 +6229,7 @@
       "comparator_source": "https://github.com/unitaryfoundation/qldpc-challenge/tree/31ccd0826fc99ba045bf4f05dd33433653328d9a",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/466"
     },
     {
@@ -5391,7 +6242,7 @@
       "comparator_source": "https://github.com/unitaryfoundation/qldpc-challenge/tree/31ccd0826fc99ba045bf4f05dd33433653328d9a",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/466"
     },
     {
@@ -5404,7 +6255,7 @@
       "comparator_source": "https://github.com/Foundation-0/quotient-lp-bounds/pull/46",
       "record_status": "named_comparator_candidate",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/46"
     },
     {
@@ -5534,7 +6385,7 @@
       "comparator_source": "https://github.com/Foundation-0/quotient-lp-bounds/blob/e090aea59863a11f268cb9ca8196e973db43486c/studies/gf2-gf7-gf8-gf9-grand-slam/prior_art/FINDINGS.md",
       "record_status": "portfolio_pending_priority_audit",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/37"
     },
     {
@@ -5560,7 +6411,7 @@
       "comparator_source": "https://github.com/Foundation-0/quotient-lp-bounds/blob/ca919539b6b64be67f12a0cc6e10c4bbca5404c8/studies/equiangular-sic-mub-tdesigns/README.md",
       "record_status": "portfolio_pending_priority_audit",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/42"
     },
     {
@@ -5573,7 +6424,7 @@
       "comparator_source": "https://github.com/Foundation-0/quotient-lp-bounds/blob/06380c59c827da1294c3c5aee7d40668d15f4af8/studies/spherical-designs-high-strength/README.md",
       "record_status": "portfolio_pending_priority_audit",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/44"
     },
     {
@@ -5586,7 +6437,7 @@
       "comparator_source": "https://github.com/Foundation-0/quotient-lp-bounds/pull/45",
       "record_status": "portfolio_pending_priority_audit",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/quotient-lp-bounds/pull/45"
     },
     {
@@ -5638,7 +6489,7 @@
       "comparator_source": "https://github.com/Foundation-0/math0/pull/475",
       "record_status": "portfolio_pending_priority_audit",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/475"
     },
     {
@@ -5664,7 +6515,7 @@
       "comparator_source": "https://github.com/Foundation-0/physics0/pull/27",
       "record_status": "portfolio_pending_priority_audit",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/physics0/pull/27"
     },
     {
@@ -5677,7 +6528,7 @@
       "comparator_source": "https://github.com/Foundation-0/math0/pull/482",
       "record_status": "portfolio_pending_priority_audit",
       "superseded_by": null,
-      "first_posted_last_24h": true,
+      "first_posted_last_24h": false,
       "pr_url": "https://github.com/Foundation-0/math0/pull/482"
     },
     {
@@ -6017,23 +6868,402 @@
       "superseded_by": null,
       "first_posted_last_24h": true,
       "pr_url": "https://github.com/Foundation-0/physics0/pull/41"
+    },
+    {
+      "entry_id": "Foundation-0/math0#396",
+      "metric": "R(C4,C4,C4,K4) lower bound",
+      "prior": "34",
+      "new": "37",
+      "record_scope": "DS1 revision 18, §6.3.3; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/396"
+    },
+    {
+      "entry_id": "Foundation-0/math0#407",
+      "metric": "R(J5,J8) lower bound",
+      "prior": "66",
+      "new": "67",
+      "record_scope": "DS1 revision 18; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/407"
+    },
+    {
+      "entry_id": "Foundation-0/math0#407",
+      "metric": "R(J6,J7) lower bound",
+      "prior": "66",
+      "new": "67",
+      "record_scope": "DS1 revision 18; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/407"
+    },
+    {
+      "entry_id": "Foundation-0/math0#407",
+      "metric": "R(J5,K8) lower bound",
+      "prior": "69",
+      "new": "71",
+      "record_scope": "DS1 revision 18; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/407"
+    },
+    {
+      "entry_id": "Foundation-0/math0#407",
+      "metric": "R(J5,J9) lower bound",
+      "prior": "69",
+      "new": "71",
+      "record_scope": "DS1 revision 18; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/407"
+    },
+    {
+      "entry_id": "Foundation-0/math0#407",
+      "metric": "R(J5,K9) lower bound",
+      "prior": "75",
+      "new": "76",
+      "record_scope": "DS1 revision 18; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/407"
+    },
+    {
+      "entry_id": "Foundation-0/math0#407",
+      "metric": "R(C4,K4,K4) lower bound",
+      "prior": "52",
+      "new": "53",
+      "record_scope": "DS1 revision 18; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/407"
+    },
+    {
+      "entry_id": "Foundation-0/math0#407",
+      "metric": "R(C4,C4,K4,K4) lower bound",
+      "prior": "87",
+      "new": "88",
+      "record_scope": "DS1 revision 18; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/407"
+    },
+    {
+      "entry_id": "Foundation-0/math0#407",
+      "metric": "R(K3,8) biclique (#401) lower bound",
+      "prior": "43",
+      "new": "50",
+      "record_scope": "DS1 revision 18; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/407"
+    },
+    {
+      "entry_id": "Foundation-0/math0#407",
+      "metric": "R(K4,5) biclique (#401) lower bound",
+      "prior": "42",
+      "new": "50",
+      "record_scope": "DS1 revision 18; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/407"
+    },
+    {
+      "entry_id": "Foundation-0/math0#407",
+      "metric": "R(K4,6) biclique (#401) lower bound",
+      "prior": "43",
+      "new": "50",
+      "record_scope": "DS1 revision 18; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/407"
+    },
+    {
+      "entry_id": "Foundation-0/math0#407",
+      "metric": "R(K4,7) biclique (#401) lower bound",
+      "prior": "54",
+      "new": "62",
+      "record_scope": "DS1 revision 18; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/407"
+    },
+    {
+      "entry_id": "Foundation-0/math0#414",
+      "metric": "W(3,3,4,4,4) lower bound",
+      "prior": "297",
+      "new": "428",
+      "record_scope": "Table 3 of the cited preprint, v1; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://arxiv.org/abs/2612.09340v1",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/414"
+    },
+    {
+      "entry_id": "Foundation-0/math0#414",
+      "metric": "W(4,5,5) lower bound",
+      "prior": "295",
+      "new": "410",
+      "record_scope": "Table 3 of the cited preprint, v1; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://arxiv.org/abs/2612.09340v1",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/414"
+    },
+    {
+      "entry_id": "Foundation-0/math0#414",
+      "metric": "W(3,3,3,4,4) lower bound",
+      "prior": "253",
+      "new": "312",
+      "record_scope": "Table 3 of the cited preprint, v1; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://arxiv.org/abs/2612.09340v1",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/414"
+    },
+    {
+      "entry_id": "Foundation-0/math0#414",
+      "metric": "W(3,4,4,4) lower bound",
+      "prior": "295",
+      "new": "331",
+      "record_scope": "Table 3 of the cited preprint, v1; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://arxiv.org/abs/2612.09340v1",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/414"
+    },
+    {
+      "entry_id": "Foundation-0/math0#414",
+      "metric": "W(3,4,4,4,4) lower bound",
+      "prior": "1051",
+      "new": "1087",
+      "record_scope": "Table 3 of the cited preprint, v1; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://arxiv.org/abs/2612.09340v1",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/414"
+    },
+    {
+      "entry_id": "Foundation-0/math0#414",
+      "metric": "W(3,3,4,4) lower bound",
+      "prior": "167",
+      "new": "202",
+      "record_scope": "Table 3 of the cited preprint, v1; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://arxiv.org/abs/2612.09340v1",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/414"
+    },
+    {
+      "entry_id": "Foundation-0/math0#414",
+      "metric": "W(4,4,5) lower bound",
+      "prior": "294",
+      "new": "313",
+      "record_scope": "Table 3 of the cited preprint, v1; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://arxiv.org/abs/2612.09340v1",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/414"
+    },
+    {
+      "entry_id": "Foundation-0/math0#414",
+      "metric": "W(3,3,3,3,4) lower bound",
+      "prior": "197",
+      "new": "198",
+      "record_scope": "Table 3 of the cited preprint, v1; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://arxiv.org/abs/2612.09340v1",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/414"
+    },
+    {
+      "entry_id": "Foundation-0/math0#385",
+      "metric": "G(3,20) ruler diameter",
+      "prior": "116",
+      "new": "94",
+      "record_scope": "Largest of 12 gains vs 2021 IEEE Access tables; upper bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://github.com/Foundation-0/math0/blob/a5b40ab4f9dd17dc6d22589caa2c6bfa4024428e/studies/generalized-golomb-diameter-records/REPORT.md",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/385"
+    },
+    {
+      "entry_id": "Foundation-0/math0#409",
+      "metric": "Difference triangle set (8,8) scope",
+      "prior": "395",
+      "new": "392",
+      "record_scope": "One of 14 published scopes lowered; upper bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Author exact checkers and Lean 4 proof; not replayed here",
+      "comparator_source": "https://github.com/Foundation-0/math0/blob/8fb1b7eb465fb73c853878b606fee56e10d6c6bd/studies/difference-triangle-sets-wave2/README.md",
+      "record_status": "named_comparator_candidate",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/409"
+    },
+    {
+      "entry_id": "Foundation-0/math0#408",
+      "metric": "Covering design C(20,8,6)",
+      "prior": "1979",
+      "new": "1644",
+      "record_scope": "Largest of 9 gains vs final La Jolla archive; upper bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://doi.org/10.5281/zenodo.24119701",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/408"
+    },
+    {
+      "entry_id": "Foundation-0/math0#405",
+      "metric": "Permutation array M(175,174)",
+      "prior": "1225",
+      "new": "2016",
+      "record_scope": "One of 11 gains; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Author exact checkers and Lean 4 proof; not replayed here",
+      "comparator_source": "https://arxiv.org/abs/2612.06826",
+      "record_status": "named_comparator_candidate",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/405"
+    },
+    {
+      "entry_id": "Foundation-0/math0#394",
+      "metric": "Covering code K_21(8,4)",
+      "prior": "3288",
+      "new": "4212",
+      "record_scope": "Largest of 116 gains; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Author exact checkers and Lean 4 proof; not replayed here",
+      "comparator_source": "https://github.com/Foundation-0/math0/blob/586ae96d3adf5333147e9c460adde97afeb48694/studies/hamming-covering-code-lower-bounds/README.md",
+      "record_status": "named_comparator_candidate",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/394"
+    },
+    {
+      "entry_id": "Foundation-0/math0#399",
+      "metric": "Edges at girth five, 140 vertices",
+      "prior": "735",
+      "new": "742",
+      "record_scope": "One of 8 gains; lower bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://github.com/Foundation-0/math0/blob/a3e7185e78d9325f78e8eecb3ee1e0aff745b219/studies/girth-five-graphs/REPORT.md",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/399"
+    },
+    {
+      "entry_id": "Foundation-0/math0#411",
+      "metric": "Constant-weight code A(28,6,11)",
+      "prior": "104230",
+      "new": "102987",
+      "record_scope": "Largest of 32 gains vs Brouwer tables; upper bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Author exact checkers and Lean 4 proof; not replayed here",
+      "comparator_source": "https://github.com/Foundation-0/math0/blob/44291d45d53cf30505e81f6b57930a3047da6ddb/studies/brouwer-integer-count-upper-bounds/RESULTS.md",
+      "record_status": "named_comparator_candidate",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/411"
+    },
+    {
+      "entry_id": "Foundation-0/math0#375",
+      "metric": "Smallest line-all-even set in R³",
+      "prior": "36",
+      "new": "34",
+      "record_scope": "Problem 5.1; upper bound, as retrieved 27 Dec 2026; priority not established",
+      "verification": "Separate brute-force check for this catalogue; author Lean 4 proof",
+      "comparator_source": "https://arxiv.org/abs/2612.11566",
+      "record_status": "independently_checked_witness",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/375"
+    },
+    {
+      "entry_id": "Foundation-0/math0#416",
+      "metric": "Cyclic CSS code, n=792, weight 6, d=19: logical qubits",
+      "prior": "40",
+      "new": "88",
+      "record_scope": "QEC Challenge snapshot at the same budgets; not a board record",
+      "verification": "Author exhaustive exclusion search; not replayed here",
+      "comparator_source": "https://github.com/Foundation-0/math0/blob/6ab9acca4ba1ba3aaff72b15d8792d19900b9f73/studies/break100-cyclic-css-codes/README.md",
+      "record_status": "named_comparator_candidate",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/416"
+    },
+    {
+      "entry_id": "Foundation-0/math0#388",
+      "metric": "Skew-symmetric 4×4, 22 products: additions",
+      "prior": "59",
+      "new": "54",
+      "record_scope": "Prior is a lower bound proven in the study for the published formula; not a rank record",
+      "verification": "Author exact checkers and Lean 4 proof; not replayed here",
+      "comparator_source": "https://github.com/Foundation-0/math0/blob/1e6e41022da270ed9c0dc73dcc5bf992cdb55b13/studies/fast-matmul-flip-graph-records/REPORT.md",
+      "record_status": "named_comparator_candidate",
+      "superseded_by": null,
+      "first_posted_last_24h": false,
+      "pr_url": "https://github.com/Foundation-0/math0/pull/388"
     }
   ],
   "last_24h": {
-    "from": "2026-12-29T19:23:44Z",
-    "through": "2026-12-30T19:23:44Z",
+    "from": "2026-12-29T23:19:31Z",
+    "through": "2026-12-30T23:19:31Z",
     "new_entry_ids": [
-      "Foundation-0/math0#472",
-      "Foundation-0/math0#473",
-      "Foundation-0/quotient-lp-bounds#37",
-      "Foundation-0/math0#466",
-      "Moissanite-Labs/kernels#90",
-      "Foundation-0/math0#471",
-      "Foundation-0/math0#470",
-      "Foundation-0/quotient-lp-bounds#42",
-      "Foundation-0/quotient-lp-bounds#40",
-      "Foundation-0/math0#478",
-      "Foundation-0/math0#480",
       "Foundation-0/math0#493",
       "Foundation-0/math0#494",
       "Foundation-0/math0#486",
@@ -6041,29 +7271,17 @@
       "Foundation-0/math0#489",
       "Foundation-0/math0#490",
       "Foundation-0/math0#484",
-      "Foundation-0/math0#475",
-      "Foundation-0/math0#477",
-      "Foundation-0/math0#481",
       "Foundation-0/math0#483",
       "Foundation-0/math0#485",
       "Foundation-0/math0#492",
       "Foundation-0/math0#491",
-      "Foundation-0/math0#476",
       "Foundation-0/math0#488",
-      "Foundation-0/quotient-lp-bounds#43",
-      "Foundation-0/quotient-lp-bounds#44",
-      "Foundation-0/quotient-lp-bounds#45",
-      "Foundation-0/quotient-lp-bounds#46",
-      "Foundation-0/quotient-lp-bounds#47",
       "Foundation-0/quotient-lp-bounds#48",
       "Foundation-0/quotient-lp-bounds#49",
       "Foundation-0/quotient-lp-bounds#50",
-      "Foundation-0/physics0#27",
       "Foundation-0/physics0#28",
       "Foundation-0/physics0#29",
       "Foundation-0/physics0#30",
-      "Foundation-0/continuum#106",
-      "Foundation-0/math0#482",
       "Foundation-0/physics0#35",
       "Foundation-0/physics0#34",
       "Foundation-0/math0#499",
@@ -6116,36 +7334,35 @@
       "Moissanite-Labs/kernels#102",
       "Moissanite-Labs/weft-loom#93",
       "Moissanite-Labs/weft-loom#94",
-      "Moissanite-Labs/weft-loom#95"
+      "Moissanite-Labs/weft-loom#95",
+      "Foundation-0/math0#515",
+      "Foundation-0/math0#514",
+      "Foundation-0/math0#516",
+      "Foundation-0/math0#513",
+      "Foundation-0/quotient-lp-bounds#53",
+      "Moissanite-Labs/kernels#104",
+      "Moissanite-Labs/kernels#105",
+      "Moissanite-Labs/kernels#106",
+      "Moissanite-Labs/kernels#107"
     ],
     "older_newly_merged_entry_ids": [],
     "older_updated_only_entry_ids": [
       "Foundation-0/continuum#104",
       "Moissanite-Labs/holosphere#35",
       "Foundation-0/continuum#102",
-      "Moissanite-Labs/weft-loom#63"
+      "Moissanite-Labs/weft-loom#63",
+      "Foundation-0/continuum#106"
     ],
     "record_register_entry_ids": [
-      "Foundation-0/math0#478",
-      "Foundation-0/math0#471",
       "Foundation-0/math0#486",
       "Foundation-0/math0#490",
-      "Foundation-0/math0#466",
-      "Foundation-0/quotient-lp-bounds#46",
       "Foundation-0/physics0#32",
       "Foundation-0/physics0#34",
       "Foundation-0/physics0#35",
       "Foundation-0/math0#498",
-      "Foundation-0/quotient-lp-bounds#37",
-      "Foundation-0/quotient-lp-bounds#42",
-      "Foundation-0/quotient-lp-bounds#44",
-      "Foundation-0/quotient-lp-bounds#45",
       "Foundation-0/quotient-lp-bounds#49",
       "Foundation-0/quotient-lp-bounds#50",
-      "Foundation-0/math0#475",
       "Foundation-0/math0#484",
-      "Foundation-0/physics0#27",
-      "Foundation-0/math0#482",
       "Foundation-0/math0#502",
       "Foundation-0/math0#504",
       "Foundation-0/math0#506",
@@ -6159,56 +7376,44 @@
     ]
   },
   "since_previous": {
-    "from": "2026-12-30T06:29:27Z",
-    "through": "2026-12-30T19:23:44Z",
+    "from": "2026-12-30T19:23:44Z",
+    "through": "2026-12-30T23:19:31Z",
     "new_entry_ids": [
-      "Foundation-0/math0#511",
-      "Foundation-0/math0#507",
-      "Foundation-0/math0#508",
-      "Foundation-0/math0#506",
-      "Foundation-0/math0#505",
-      "Foundation-0/math0#504",
-      "Foundation-0/math0#502",
-      "Foundation-0/math0#503",
-      "Foundation-0/math0#501",
-      "Foundation-0/math0#500",
-      "Foundation-0/math0#509",
-      "Foundation-0/math0#510",
-      "Foundation-0/quotient-lp-bounds#51",
-      "Foundation-0/quotient-lp-bounds#52",
-      "Foundation-0/physics0#36",
-      "Foundation-0/physics0#37",
-      "Foundation-0/physics0#38",
-      "Foundation-0/physics0#39",
-      "Foundation-0/physics0#40",
-      "Foundation-0/physics0#41",
-      "Foundation-0/physics0#42",
-      "Foundation-0/physics0#44",
-      "Foundation-0/physics0#45",
-      "Moissanite-Labs/kernels#92",
-      "Moissanite-Labs/kernels#93",
-      "Moissanite-Labs/kernels#94",
-      "Moissanite-Labs/kernels#95",
-      "Moissanite-Labs/kernels#96",
-      "Moissanite-Labs/kernels#97",
-      "Moissanite-Labs/kernels#98",
-      "Moissanite-Labs/kernels#99",
-      "Moissanite-Labs/kernels#100",
-      "Moissanite-Labs/kernels#101",
-      "Moissanite-Labs/kernels#102",
-      "Moissanite-Labs/weft-loom#93",
-      "Moissanite-Labs/weft-loom#94",
-      "Moissanite-Labs/weft-loom#95"
+      "Foundation-0/math0#515",
+      "Foundation-0/math0#514",
+      "Foundation-0/math0#516",
+      "Foundation-0/math0#513",
+      "Foundation-0/quotient-lp-bounds#53",
+      "Moissanite-Labs/kernels#104",
+      "Moissanite-Labs/kernels#105",
+      "Moissanite-Labs/kernels#106",
+      "Moissanite-Labs/kernels#107"
     ],
     "older_newly_curated_entry_ids": [
-      "Moissanite-Labs/weft-loom#63"
+      "Foundation-0/math0#375",
+      "Foundation-0/math0#382",
+      "Foundation-0/math0#385",
+      "Foundation-0/math0#388",
+      "Foundation-0/math0#394",
+      "Foundation-0/math0#396",
+      "Foundation-0/math0#399",
+      "Foundation-0/math0#405",
+      "Foundation-0/math0#407",
+      "Foundation-0/math0#408",
+      "Foundation-0/math0#409",
+      "Foundation-0/math0#411",
+      "Foundation-0/math0#414",
+      "Foundation-0/math0#416",
+      "Foundation-0/math0#443"
     ],
     "updated_entry_ids": [
       "Foundation-0/continuum#102",
-      "Foundation-0/continuum#106",
-      "Moissanite-Labs/holosphere#35"
+      "Foundation-0/math0#349",
+      "Foundation-0/math0#478",
+      "Foundation-0/math0#390",
+      "Foundation-0/verge#41"
     ],
-    "observed_new_pr_count": 46,
-    "observed_delta_pr_count": 55
+    "observed_new_pr_count": 21,
+    "observed_delta_pr_count": 23
   }
 }
