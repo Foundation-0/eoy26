@@ -1,7 +1,6 @@
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-const TOPIC = { ai: 'AI memory and reasoning', fast: 'AI speed and size', quant: 'Quantum computing', matter: 'Matter and energy', nets: 'Networks and patterns', num: 'Numbers', arith: 'Fast arithmetic', shape: 'Shapes and packing', code: 'Codes and signals', chips: 'Chips and hardware', eng: 'Engineering', space: 'Space, time and chaos', trust: 'Tools for proof and trust' };
-const CHECK = { independent: 'Independently checked', authors: 'Checked by its authors', measured: 'Measured or simulated', hold: 'Rests on unreviewed work' };
-const T0 = Date.parse('2026-12-25T06:00:00Z'), PAGE = document.documentElement.dataset, T1 = Date.parse(PAGE.through), HOUR = 36e5;
+const TOPIC = { ai: 'AI memory and reasoning', fast: 'AI speed and size', quant: 'Quantum computing', matter: 'Matter and energy', nets: 'Networks and patterns', num: 'Numbers', arith: 'Fast arithmetic', shape: 'Shapes and packing', code: 'Codes and signals', chips: 'Chips and hardware', eng: 'Engineering', space: 'Space, time and chaos', trust: 'Tools for proof' };
+const T0 = Date.parse('2026-12-25T06:00:00Z'), T1 = Date.parse(document.documentElement.dataset.through), HOUR = 36e5;
 const ct = (at, o) => new Date(at).toLocaleString('en-GB', { timeZone: 'America/Chicago', ...o });
 const when = at => ct(at, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
 // Highlights first: the breakthroughs below the opening, in its own order, then these.
@@ -18,7 +17,7 @@ const steer = () => { if (Warp.still) return; let best = null, area = 0; open.fo
 const watch = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? open.set(e.target, e.intersectionRect.height) : open.delete(e.target)); steer(); }, { threshold: [0, .15, .3, .5, .7, .9] });
 $$('[data-warp]').forEach(e => watch.observe(e));
 
-Promise.all(['data/entries.json', 'data/primers.json'].map(u => fetch(u).then(r => r.json()))).then(([e, a]) => { E = e; ABOUT = a; E.forEach(x => { byId[x.id] = x; x.time = Date.parse(x.at); }); hero(); chains(); volume(); funnel(); map(); filters(); route(); simulate(); })
+Promise.all(['data/entries.json', 'data/primers.json'].map(u => fetch(u).then(r => r.json()))).then(([e, a]) => { E = e; ABOUT = a; E.forEach(x => { byId[x.id] = x; x.time = Date.parse(x.at); }); hero(); chains(); volume(); moves(); map(); filters(); route(); simulate(); })
   .catch(() => { $('#found').textContent = 'The list of results could not be loaded. Please reload the page.'; });
 
 // ---------- hero: the week as a throttle ----------
@@ -60,31 +59,35 @@ function fly() {
 
 // ---------- pace ----------
 function chains() {
-  const L = [['Graph memory for AI', 'sixteen studies', ['kernels-94', 'kernels-95', 'kernels-96', 'kernels-97', 'kernels-98', 'kernels-99', 'kernels-100', 'kernels-101', 'kernels-102', 'kernels-104', 'kernels-105', 'kernels-106', 'kernels-107', 'kernels-108', 'kernels-109', 'kernels-110']], ['Superconductor model', 'floor raised twice', ['physics0-31', 'physics0-33', 'physics0-36']], ['Chessboard magnet', 'floor raised once', ['physics0-30', 'physics0-35']], ['Kagome magnet', 'floor raised once', ['physics0-32', 'physics0-34']], ['One-way network', '360 to 432 computers', ['math0-471', 'math0-478']]], S = Math.ceil(Math.max(...L.map(l => byId[l[2].at(-1)].time - byId[l[2][0]].time)) / HOUR);
+  const L = [['Graph memory for AI', 'sixteen steps', ['kernels-94', 'kernels-95', 'kernels-96', 'kernels-97', 'kernels-98', 'kernels-99', 'kernels-100', 'kernels-101', 'kernels-102', 'kernels-104', 'kernels-105', 'kernels-106', 'kernels-107', 'kernels-108', 'kernels-109', 'kernels-110']], ['Superconductor model', 'floor raised twice', ['physics0-31', 'physics0-33', 'physics0-36']], ['Chessboard magnet', 'floor raised once', ['physics0-30', 'physics0-35']], ['Kagome magnet', 'floor raised once', ['physics0-32', 'physics0-34']], ['One-way network', '360 to 432 computers', ['math0-471', 'math0-478']]], S = Math.ceil(Math.max(...L.map(l => byId[l[2].at(-1)].time - byId[l[2][0]].time)) / HOUR);
   $('#chains').innerHTML = L.map(([n, s, ids]) => { const t = ids.map(i => (byId[i].time - byId[ids[0]].time) / HOUR); return `<div class="chain"><span>${n}<small>${s}</small></span><div class="line"><i style="left:0;width:${t.at(-1) / S * 100}%"></i>${ids.map((i, j) => `<button type="button" data-id="${i}" data-h="${t[j]}" style="left:${t[j] / S * 100}%" aria-pressed="false" aria-label="${esc(byId[i].t)}"></button>`).join('')}</div></div>`; }).join('') + `<div class="chain"><span></span><div class="hours">${range(S + 1).map(h => `<span style="left:${h / S * 100}%">${h ? h + ' h' : 'start'}</span>`).join('')}</div></div>`;
-  const pick = b => { $$('#chains button').forEach(x => x.setAttribute('aria-pressed', x === b)); const x = byId[b.dataset.id], h = +b.dataset.h, m = Math.round(h * 60); $('#chain-say').innerHTML = `<b>${esc(x.t)}.</b> Posted ${when(x.at)}${m ? `, ${m >= 60 ? Math.floor(m / 60) + ' h ' : ''}${m % 60} min after the first study in this chain` : ''}. ${esc(x.s)} <a href="#${x.id}">Open the entry</a>`; };
+  const pick = b => { $$('#chains button').forEach(x => x.setAttribute('aria-pressed', x === b)); const x = byId[b.dataset.id], h = +b.dataset.h, m = Math.round(h * 60); $('#chain-say').innerHTML = `<b>${esc(x.t)}.</b> ${when(x.at)}${m ? `, ${m >= 60 ? Math.floor(m / 60) + ' h ' : ''}${m % 60} min after the first in this chain` : ''}. ${esc(x.s)} <a href="#${x.id}">Open this result</a>`; };
   $('#chains').onclick = e => { const b = e.target.closest('button'); if (b) pick(b); }; pick($('#chains [data-id="kernels-102"]'));
 }
 function volume() {
-  const D0 = [['16 Sep', 10], ['23 Sep', 98], ['30 Sep', 0], ['7 Oct', 12], ['14 Oct', 259], ['21 Oct', 317], ['28 Oct', 639], ['4 Nov', 481], ['11 Nov', 336], ['18 Nov', 329], ['25 Nov', 443], ['2 Dec', 199], ['9 Dec', 100], ['16 Dec', 605], ['23 Dec', 386], ['30 Dec', 591]];
-  const draw = v => {
-    let c = 0; const y = D0.map(d => v === 'sum' ? c += d[1] : d[1]), mx = v === 'sum' ? 5000 : 700, X = i => 56 + i * 56, Y = q => 250 - q / mx * 215;
-    let o = (v === 'sum' ? [0, 2500, 5000] : [0, 350, 700]).map(q => li(50, Y(q), 950, Y(q), q ? '#1b2234' : G) + tx(42, Y(q) + 5, num(q), 'end', M, 14)).join('');
-    if (v === 'sum') o += `<path d="M${X(0) + 22} 250L${y.map((q, i) => f1(X(i) + 22) + ' ' + f1(Y(q))).join('L')}L${X(15) + 22} 250Z" fill="var(--cool)" opacity=".2"/>` + pl(y.map((q, i) => [X(i) + 22, Y(q)]), C, 3) + glow(X(15) + 22, Y(y[15]), 5, '#fff') + tx(X(15) + 12, Y(y[15]) + 6, num(y[15]), 'end', I, 17);
-    else y.forEach((q, i) => { o += re(X(i), Y(q), 44, 250 - Y(q), i === 15 ? '#fff' : C, 'rx="2"') + tx(X(i) + 22, Y(q) - 7, num(q), 'middle', I, 14); });
-    D0.forEach((d, i) => { if (i % 3 === 0) o += tx(X(i) + 22, 274, d[0], 'middle', M, 14); });
-    $('#volume').innerHTML = `<svg viewBox="0 0 960 284" role="img" aria-label="${v === 'sum' ? 'Running total rising from 10 to 4,805 over sixteen weeks' : 'Weekly counts: ' + D0.map(d => d.join(' ')).join(', ')}">${o}</svg>`;
+  const day = x => Math.floor((x.time - T0) / HOUR / 24), n = day({ time: T1 }) + 1, wk = E.filter(x => !x.old), D = range(n).map(i => ct(T0 + (i * 24 + 12) * HOUR, { weekday: 'short', day: 'numeric' })), per = range(n).map(i => wk.filter(x => day(x) === i).length);
+  const topics = Object.keys(TOPIC).map(k => [k, range(n).map(i => wk.filter(x => x.topic === k && day(x) === i).length)]);
+  const chart = v => {
+    let c = 0; const y = v === 'sum' ? per.map(q => c += q) : per, step = v === 'sum' ? 100 : 40, wide = innerWidth < 640 ? 420 : 960, W = (wide - 60) / n, X = i => 50 + i * W, Y = q => 250 - q / (step * 2) * 210;
+    let o = [0, step, step * 2].map(q => li(44, Y(q), wide - 10, Y(q), q ? '#1b2234' : G) + tx(36, Y(q) + 5, q, 'end', M, 14)).join('');
+    if (v === 'sum') o += `<path d="M${X(0) + W / 2} 250L${y.map((q, i) => f1(X(i) + W / 2) + ' ' + f1(Y(q))).join('L')}L${X(n - 1) + W / 2} 250Z" fill="var(--cool)" opacity=".2"/>` + pl(y.map((q, i) => [X(i) + W / 2, Y(q)]), C, 3) + y.map((q, i) => glow(X(i) + W / 2, Y(q), 4, '#fff') + tx(X(i) + W / 2 - (wide < 960 ? 0 : 14), Y(q) - (wide < 960 ? 14 : 8), q, wide < 960 ? 'middle' : 'end', I, 17)).join('');
+    else y.forEach((q, i) => { o += re(X(i) + W * .2, Y(q), W * .6, 250 - Y(q), C, 'rx="3"') + tx(X(i) + W / 2, Y(q) - 9, q, 'middle', I, 17); });
+    D.forEach((d, i) => { o += tx(X(i) + W / 2, 274, d, 'middle', M, 15); });
+    return `<svg viewBox="0 0 ${wide} 284" role="img" aria-label="${v === 'sum' ? 'Running total' : 'Results per day'}: ${D.map((d, i) => d + ' ' + y[i]).join(', ')}">${o}</svg>`;
   };
-  $('#vol-pick').onclick = e => { const b = e.target.closest('button'); if (!b) return; $$('#vol-pick button').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(b.dataset.v); }; draw('week');
+  const grid = () => { const mx = Math.max(...topics.flatMap(t => t[1])); return `<table><thead><tr><th scope="col">Subject</th>${D.map(d => `<th scope="col">${d}</th>`).join('')}</tr></thead><tbody>${topics.map(([k, y]) => `<tr><th scope="row">${TOPIC[k]}</th>${y.map(q => `<td><i style="--r:${(q ? 9 + 25 * Math.sqrt(q / mx) : 0).toFixed(1)}px"></i>${q || ''}</td>`).join('')}</tr>`).join('')}</tbody></table>`; };
+  const draw = v => { $('#volume').innerHTML = v === 'topic' ? grid() : chart(v); };
+  $('#vol-pick').onclick = e => { const b = e.target.closest('button'); if (!b) return; $$('#vol-pick button').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(b.dataset.v); }; draw('day');
 }
-function funnel() {
-  const m = E.filter(e => e.merged).length, o = E.length - m, rest = PAGE.prs - E.length, box = $('#funnel');
-  box.setAttribute('aria-label', `${PAGE.prs} pull requests, of which ${E.length} were selected, of which ${m} are merged and ${o} are open`);
-  box.innerHTML = `<div class="dots">${'<i class="m"></i>'.repeat(m)}${'<i class="o"></i>'.repeat(o)}${'<i></i>'.repeat(rest)}</div><div class="legend"><span><i class="m"></i>${m} results, merged</span><span><i class="o"></i>${o} results, still open</span><span><i></i>${rest} other pull requests that week</span></div>`;
+// Built from the records listed under the opening: every one with a value before and after.
+function moves() {
+  const L = $$('#records li').map(l => { const q = (l.querySelector('b')?.textContent || '').split('→').map(t => parseFloat((t.match(/[\d.,]+/) || [''])[0].replace(/,/g, ''))); return { a: l.querySelector('a'), f: l.querySelector('b')?.textContent, c: (q[1] / q[0] - 1) * 100 }; }).filter(m => Number.isFinite(m.c)).sort((a, b) => Math.abs(b.c) - Math.abs(a.c)), mx = Math.abs(L[0].c);
+  const pct = c => (c < 0 ? '−' : '+') + (Math.abs(c) >= 10 ? Math.abs(c).toFixed(0) : +Math.abs(c).toPrecision(2)) + '%';
+  $('#moves').innerHTML = L.map(m => `<a href="${m.a.hash}"><span>${esc(m.a.textContent)}<small>${esc(m.f)}</small></span><span><i class="${m.c < 0 ? 'down' : 'up'}" style="--w:${(Math.abs(m.c) / mx).toFixed(4)}"></i><b>${pct(m.c)}</b></span></a>`).join('');
 }
 
 // ---------- all results ----------
-const F = { q: '', topic: '', kind: '', chk: '', sort: 'first', fresh: false, n: 24 };
+const F = { q: '', topic: '', kind: '', sort: 'first', fresh: false, n: 24 };
 function map() {
   const X = t => Math.max(0, (t - T0) / (T1 - T0)) * 985 + 8;
   $('#map').innerHTML = `<div class="days"><span></span><div>${range(6).map(d => `<span style="left:${X(T0 + d * 24 * HOUR) / 10}%">${25 + d} Dec</span>`).join('')}</div></div>` + Object.entries(TOPIC).map(([k, n]) => { const x = E.filter(e => e.topic === k); return `<div class="row" data-t="${k}"><button type="button" aria-pressed="false">${n}<span>${x.length}</span></button><svg viewBox="0 0 1000 44" preserveAspectRatio="none" aria-hidden="true"></svg></div>`; }).join('');
@@ -94,23 +97,23 @@ function map() {
 }
 function filters() {
   const opt = (id, first, o) => { $(id).innerHTML = (first ? `<option value="">${first}</option>` : '') + o.map(([v, l]) => `<option value="${v}">${l}</option>`).join(''); }, count = (k, v) => E.filter(e => e[k] === v).length;
-  opt('#f-topic', 'All subjects', Object.entries(TOPIC)); opt('#f-kind', 'All types', [...new Set(E.map(e => e.kind))].sort().map(k => [k, `${k} (${count('kind', k)})`])); opt('#f-chk', 'Any evidence', Object.entries(CHECK).map(([k, l]) => [k, `${l} (${count('chk', k)})`]));
-  opt('#f-sort', '', [['first', 'Highlights first'], ['new', 'Newest first'], ['chk', 'Best checked first'], ['topic', 'By subject'], ['az', 'A to Z']]);
+  opt('#f-topic', 'All subjects', Object.entries(TOPIC)); opt('#f-kind', 'All types', [...new Set(E.map(e => e.kind))].sort().map(k => [k, `${k} (${count('kind', k)})`])); 
+  opt('#f-sort', '', [['first', 'Highlights first'], ['new', 'Newest first'], ['topic', 'By subject'], ['az', 'A to Z']]);
   const on = (id, k, get) => { $(id).oninput = e => { F[k] = get(e.target); F.n = 24; list(); }; };
-  on('#q', 'q', e => e.value.trim().toLowerCase()); on('#f-topic', 'topic', e => e.value); on('#f-kind', 'kind', e => e.value); on('#f-chk', 'chk', e => e.value); on('#f-sort', 'sort', e => e.value); on('#f-new', 'fresh', e => e.checked);
-  $('#clear').onclick = () => { Object.assign(F, { q: '', topic: '', kind: '', chk: '', sort: 'first', fresh: false, n: 24 }); $('#filters').reset(); list(); };
+  on('#q', 'q', e => e.value.trim().toLowerCase()); on('#f-topic', 'topic', e => e.value); on('#f-kind', 'kind', e => e.value); on('#f-sort', 'sort', e => e.value); on('#f-new', 'fresh', e => e.checked);
+  $('#clear').onclick = () => { Object.assign(F, { q: '', topic: '', kind: '', sort: 'first', fresh: false, n: 24 }); $('#filters').reset(); list(); };
   $('#more').onclick = () => { const at = F.n; F.n += 24; list(); $$('.card')[at]?.focus(); };
   list();
 }
-const RANK = { independent: 0, authors: 1, measured: 2, hold: 3 }, place = e => { const i = FIRST.indexOf(e.id); return i < 0 ? 99 : i; };
-const SORT = { first: (a, b) => place(a) - place(b) || b.time - a.time, new: (a, b) => b.time - a.time, chk: (a, b) => RANK[a.chk] - RANK[b.chk] || b.time - a.time, topic: (a, b) => Object.keys(TOPIC).indexOf(a.topic) - Object.keys(TOPIC).indexOf(b.topic) || b.time - a.time, az: (a, b) => a.t.localeCompare(b.t) };
+const place = e => { const i = FIRST.indexOf(e.id); return i >= 0 ? i : /Negative|Tool/.test(e.kind) ? 100 : 99; };
+const SORT = { first: (a, b) => place(a) - place(b) || b.time - a.time, new: (a, b) => b.time - a.time, topic: (a, b) => Object.keys(TOPIC).indexOf(a.topic) - Object.keys(TOPIC).indexOf(b.topic) || b.time - a.time, az: (a, b) => a.t.localeCompare(b.t) };
 let shown = [];
 const pics = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { pics.unobserve(e.target); const x = byId[e.target.dataset.pic]; e.target.innerHTML = thumb(x.viz, x.p); } }), { rootMargin: '300px' });
 function list() {
   const words = F.q.split(/\s+/).filter(Boolean);
-  shown = E.filter(e => (!F.topic || e.topic === F.topic) && (!F.kind || e.kind === F.kind) && (!F.chk || e.chk === F.chk) && (!F.fresh || e.new) && words.every(w => (e.hay ||= [e.t, e.s, e.d, e.m, e.name, e.ref, TOPIC[e.topic], ABOUT[e.viz]].join(' ').toLowerCase()).includes(w))).sort(SORT[F.sort]);
+  shown = E.filter(e => (!F.topic || e.topic === F.topic) && (!F.kind || e.kind === F.kind) && (!F.fresh || e.new) && words.every(w => (e.hay ||= [e.t, e.s, e.d, e.m, e.x, e.kind, TOPIC[e.topic], ABOUT[e.viz]].join(' ').toLowerCase()).includes(w))).sort(SORT[F.sort]);
   $('#found').textContent = shown.length === E.length ? `Showing all ${E.length} results.` : shown.length ? `${shown.length} of ${E.length} results match.` : 'Nothing matches. Try a shorter word, or clear the filters.';
-  $('#cards').innerHTML = shown.slice(0, F.n).map(e => `<a class="card" href="#${e.id}"><span class="pic" data-pic="${e.id}" aria-hidden="true"></span><div><h3>${esc(e.t)}</h3><p>${esc(e.s)}</p><small>${TOPIC[e.topic]}, ${ct(e.at, { day: 'numeric', month: 'long' })}<br><i class="mark ${e.chk}"></i>${CHECK[e.chk]}</small></div></a>`).join('');
+  $('#cards').innerHTML = shown.slice(0, F.n).map(e => `<a class="card" href="#${e.id}"><span class="pic" data-pic="${e.id}" aria-hidden="true"></span><div><h3>${esc(e.t)}</h3><p>${esc(e.s)}</p><small>${TOPIC[e.topic]}, ${ct(e.at, { day: 'numeric', month: 'long' })}<br>${e.kind}</small></div></a>`).join('');
   $$('[data-pic]').forEach(e => pics.observe(e)); $('#more').hidden = shown.length <= F.n; $('#more').textContent = `Show more (${shown.length - F.n} left)`;
   $$('.row').forEach(r => { const on = F.topic === r.dataset.t; r.classList.toggle('dim', !!F.topic && !on); r.querySelector('button').setAttribute('aria-pressed', on); });
 }
@@ -123,10 +126,9 @@ function route() {
   $('#e-body').innerHTML = `<div class="bar"><span>${TOPIC[x.topic]}</span>${side(1) ? `<button type="button" data-go="${side(-1)}">Previous</button><button type="button" data-go="${side(1)}">Next</button>` : ''}<button type="button" data-close>Close</button></div>
     <div class="body"><h2 id="e-title" tabindex="-1">${esc(x.t)}</h2><p>${esc(x.s)}</p>
     <div class="two"><div><h3>From the ground up</h3><p>${esc(ABOUT[x.viz])}</p><div class="viz"></div></div>
-    <div><h3>What we found</h3><p>${esc(x.d)}</p><h3>Why it matters</h3><p>${esc(x.m)}</p><h3>What it does not show</h3><p>${esc(x.l)}</p>
-    <h3>Evidence</h3><p><i class="mark ${x.chk}"></i>${CHECK[x.chk]}. ${x.kind}, ${x.merged ? 'merged into our project' : 'open, not yet accepted'}. Posted ${when(x.at)} Central Time.</p>
-    <p class="links"><a href="${esc(x.pr)}">Discussion on GitHub</a>${x.src && x.src !== x.pr ? `<a href="${esc(x.src)}">Source files</a>` : ''}</p>
-    <details><summary>Technical record</summary><p><b>${esc(x.name)}</b></p><p>Result: ${esc(x.rec.R)}</p><p>Evidence: ${esc(x.rec.E)}</p><p>Limits: ${esc(x.rec.L)}</p></details></div></div></div>`;
+    <div><h3>What we found</h3><p>${esc(x.d)}</p><h3>Why it matters</h3><p>${esc(x.m)}</p><h3>${x.kind}</h3>${x.c ? `<p>${esc(x.c)}</p>` : ''}
+    <h3>In exact terms</h3><p class="exact">${esc(x.x)}</p>
+    <p class="links"><a href="${esc(x.src)}" aria-label="${x.link}: ${esc(x.t)}">${x.link}</a></p></div></div></div>`;
   mount($('#e-body .viz'), x.viz, x.p); if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; $('#e-title').focus({ preventScroll: true });
 }
 addEventListener('hashchange', route);
@@ -135,20 +137,20 @@ dlg.onclose = () => { $('#e-body').innerHTML = ''; if (byId[location.hash.slice(
 
 // ---------- 2027 ----------
 function simulate() {
-  const wk = E.filter(e => !e.old).length, days0 = (T1 - T0) / HOUR / 24, now = Math.round(wk / days0), last = E.filter(e => e.new).length, ok = Math.round(E.filter(e => e.merged).length / days0);
-  const s = { r: now, g: 0, c: ok }, host = $('#sim'), ctl = [['r', 'Results posted per day in January', 1, 100, x => x], ['g', 'Growth per month', 0, 30, x => x + '%'], ['c', 'Results merged per day', 1, 100, x => x]];
-  host.innerHTML = ctl.map(([k, l, a, b]) => `<label for="s-${k}"><span>${l} <output id="s-${k}-o"></output></span><input type="range" id="s-${k}" min="${a}" max="${b}" value="${s[k]}"></label>`).join('') + `<div class="sets"><button type="button" data-set="${now},0,${ok}">This week’s rate</button><button type="button" data-set="${last},0,${ok}">The final day’s rate</button></div>`;
+  const wk = E.filter(e => !e.old).length, days0 = (T1 - T0) / HOUR / 24, now = Math.round(wk / days0), last = E.filter(e => e.new).length;
+  const s = { r: now, g: 0 }, host = $('#sim'), ctl = [['r', 'Results per day in January', 1, 100, x => x], ['g', 'Growth per month', 0, 30, x => x + '%']];
+  host.innerHTML = ctl.map(([k, l, a, b]) => `<label for="s-${k}"><span>${l} <output id="s-${k}-o"></output></span><input type="range" id="s-${k}" min="${a}" max="${b}" value="${s[k]}"></label>`).join('') + `<div class="sets"><button type="button" data-set="${now},0">This week’s rate</button><button type="button" data-set="${last},0">The final day’s rate</button></div>`;
   const draw = () => {
-    const days = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]; let made = 0, done = 0; const A = [0], Q = [0];
-    days.forEach((d, i) => { const m = s.r * d * (1 + s.g / 100) ** i; made += m; done = Math.min(made, done + s.c * d); A.push(made); Q.push(done); });
+    const days = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]; let made = 0; const A = [0];
+    days.forEach((d, i) => { made += s.r * d * (1 + s.g / 100) ** i; A.push(made); });
     const mx = Math.max(made, 1), X = i => 14 + i * 56, Y = v => 196 - v / mx * 165, area = (a, f) => `<path d="M14 196L${a.map((v, i) => f1(X(i)) + ' ' + f1(Y(v))).join('L')}L${X(12)} 196Z" fill="${f}"/>`;
     const small = innerWidth < 640, z = small ? 24 : 15;
-    $('#sim-chart').innerHTML = `<svg viewBox="0 0 700 ${small ? 236 : 226}" role="img" aria-label="Results posted and merged through 2027">${area(A, 'rgb(255 98 70 / .75)')}${area(Q, '#62b0ff')}${li(14, 196, 686, 196, G)}${tx(14, 222, 'January', 'start', M, z)}${tx(686, 222, 'December 2027', 'end', M, z)}</svg>`;
+    $('#sim-chart').innerHTML = `<svg viewBox="0 0 700 ${small ? 236 : 226}" role="img" aria-label="Running total of results through 2027">${area(A, '#62b0ff')}${li(14, 196, 686, 196, G)}${tx(14, 222, 'January', 'start', M, z)}${tx(686, 222, 'December 2027', 'end', M, z)}</svg>`;
     ctl.forEach(([k, , , , f]) => { $(`#s-${k}`).value = s[k]; $(`#s-${k}-o`).textContent = f(s[k]); });
-    const n = v => num(+v.toPrecision(3)); $('#sim-say').textContent = `By the end of 2027 that makes about ${n(made)} results, with ${n(done)} merged (blue) and ${made - done < 1 ? 'none' : n(made - done)} still open (red).`;
+    const n = v => num(+v.toPrecision(3)), gap = 1440 / (s.r * (1 + s.g / 100) ** 11); $('#sim-say').textContent = `By the end of 2027 that makes about ${n(made)} results. In December a new one arrives every ${gap < 2 ? Math.max(1, Math.round(gap * 60)) + ' seconds' : gap < 90 ? Math.round(gap) + ' minutes' : Math.round(gap / 60) + ' hours'}.`;
     simSpeed = Math.min(1, .2 + Math.log10(s.r * (1 + s.g / 100) ** 11 + 1) / 4.2); steer();
   };
   host.oninput = e => { s[e.target.id.slice(2)] = +e.target.value; draw(); };
-  host.onclick = e => { const b = e.target.closest('[data-set]'); if (b) { [s.r, s.g, s.c] = b.dataset.set.split(',').map(Number); draw(); } };
+  host.onclick = e => { const b = e.target.closest('[data-set]'); if (b) { [s.r, s.g] = b.dataset.set.split(',').map(Number); draw(); } };
   draw();
 }

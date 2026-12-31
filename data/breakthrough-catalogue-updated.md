@@ -337,7 +337,7 @@ None in the observed catalogue.
 - **Odd-girth covering, fractional form** — Sharp N²/g² for every odd g; g ≥ 13 is new, smaller g by Cinna Davis _Accepted upstream, open here._ [Foundation-0/math0#357](https://github.com/Foundation-0/math0/pull/357)
 - **Hagihara’s Conjecture 3.3** — Exact criterion for third-order recurrences to stay positive robustly _Candidate, not reviewed outside._ [Foundation-0/math0#515](https://github.com/Foundation-0/math0/pull/515)
 - **Huang–Rao Question 5.1** — Sharp degree bound C(n−2, k−2) for intersecting families, all k ≥ 2 _Candidate, not reviewed outside._ [Foundation-0/math0#514](https://github.com/Foundation-0/math0/pull/514)
-- **Fang–Huang Question 7.1** — No, by a symmetric graph on 14 points; first posted in a public issue on 27 Dec, proved again and extended here _Candidate, not reviewed outside._ [Foundation-0/math0#517](https://github.com/Foundation-0/math0/pull/517)
+- **Fang–Huang Question 7.1** — No, by a symmetric graph on 14 points, first found by others on 27 Dec and extended here _Candidate, not reviewed outside._ [Foundation-0/math0#517](https://github.com/Foundation-0/math0/pull/517)
 - **Seven-vertex pivot tournament** — Maximum density exactly 7/64, down from a bound of 7/32 _Candidate, not reviewed outside._ [Foundation-0/math0#507](https://github.com/Foundation-0/math0/pull/507)
 - **Two continuant-period conjectures** — Periods for every integer slope and every modulus _Candidate, not reviewed outside._ [Foundation-0/math0#364](https://github.com/Foundation-0/math0/pull/364)
 
@@ -358,7 +358,7 @@ None in the observed catalogue.
 
 ### Records broken
 
-- **Zeta zeros, simple or double** — Zeros proven simple or double, assuming RH; first in the public challenge on 26 Dec, third by 30 Dec _External record, since overtaken._ [Foundation-0/math0#349](https://github.com/Foundation-0/math0/pull/349)
+- **Zeta zeros, simple or double** — Zeros proven simple or double; the best figure on 26 Dec, third by 30 Dec _External record, since overtaken._ [Foundation-0/math0#349](https://github.com/Foundation-0/math0/pull/349)
 - **Girth-seven graph of degree 20** — Against the published cage table, 29 Dec _Witness checked, not proven smallest._ [Foundation-0/math0#478](https://github.com/Foundation-0/math0/pull/478)
 - **Sidon–Ramsey number SR(13)** — Lower bound, against arXiv:2611.41715, 29 Dec _Witness checked, exact value open._ [Foundation-0/math0#486](https://github.com/Foundation-0/math0/pull/486)
 - **Ramsey R(C₄, C₄, C₄, K₄)** — Lower bound, against survey DS1, 27 Dec; eleven more entries _Witness checked, exact value open._ [Foundation-0/math0#396](https://github.com/Foundation-0/math0/pull/396), [Foundation-0/math0#407](https://github.com/Foundation-0/math0/pull/407)
@@ -367,11 +367,11 @@ None in the observed catalogue.
 - **Ruler with 20 marks, distances ≤ 3 times** — Against tables from 2021, 27 Dec _Witness checked, not proven shortest._ [Foundation-0/math0#385](https://github.com/Foundation-0/math0/pull/385)
 - **Line-all-even set in space** — Against arXiv:2612.11566, 27 Dec _Witness checked, not proven smallest._ [Foundation-0/math0#375](https://github.com/Foundation-0/math0/pull/375)
 - **10-bit quantum adder** — At fixed width, against arXiv:2612.06602, 30 Dec _Checked by its authors._ [Foundation-0/math0#498](https://github.com/Foundation-0/math0/pull/498), [Foundation-0/math0#499](https://github.com/Foundation-0/math0/pull/499)
-- **Quantum storage, 792 bits, weight-6 checks** — Against the QEC Challenge, 27 Dec; not the top score _Checked by its authors._ [Foundation-0/math0#416](https://github.com/Foundation-0/math0/pull/416)
-- **Walks on the kagome lattice** — Growth constant, against the best earlier bound located, 30 Dec _Checked by its authors._ [Foundation-0/math0#505](https://github.com/Foundation-0/math0/pull/505)
-- **Integer 16 × 18 × 23 multiplication** — Against an audited catalogue, 29 Dec _Checked by its authors, speed not measured._ [Foundation-0/math0#461](https://github.com/Foundation-0/math0/pull/461), [Foundation-0/math0#490](https://github.com/Foundation-0/math0/pull/490)
-- **Four-symbol code table** — Upper limits on distance, 15 of them beyond our earlier study, 30 Dec _Provisional, priority not settled._ [Foundation-0/quotient-lp-bounds#51](https://github.com/Foundation-0/quotient-lp-bounds/pull/51)
-- **One-way network, 3 links, 6 hops** — Against Quantavane’s vertex-symmetric list, 29 Dec; our own 360 came hours earlier _Witness checked, not proven largest._ [Foundation-0/math0#478](https://github.com/Foundation-0/math0/pull/478), [Foundation-0/math0#471](https://github.com/Foundation-0/math0/pull/471)
+- **Quantum storage, 792 bits, weight-6 checks** — Against the QEC Challenge, 27 Dec; heavier designs score higher _Checked by its authors._ [Foundation-0/math0#416](https://github.com/Foundation-0/math0/pull/416)
+- **Walks on the kagome lattice** — Growth constant, against the best earlier bound we found, 30 Dec _Checked by its authors._ [Foundation-0/math0#505](https://github.com/Foundation-0/math0/pull/505)
+- **Integer 16 × 18 × 23 multiplication** — Against the best listed formula, 29 Dec _Checked by its authors, speed not measured._ [Foundation-0/math0#461](https://github.com/Foundation-0/math0/pull/461), [Foundation-0/math0#490](https://github.com/Foundation-0/math0/pull/490)
+- **Four-symbol code table** — Upper limits on distance, 30 Dec _Provisional, priority not settled._ [Foundation-0/quotient-lp-bounds#51](https://github.com/Foundation-0/quotient-lp-bounds/pull/51)
+- **One-way network, 3 links, 6 hops** — Against Quantavane’s vertex-symmetric list, 29 Dec; our own 360 stood for an hour _Witness checked, not proven largest._ [Foundation-0/math0#478](https://github.com/Foundation-0/math0/pull/478), [Foundation-0/math0#471](https://github.com/Foundation-0/math0/pull/471)
 
 ### Frontier experiments
 

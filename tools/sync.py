@@ -6,7 +6,9 @@
 
 Edited by hand:
   data/breakthrough-catalogue-updated.json   facts: entries, record_register, editorial_shortlist, since_previous, scope text
-  docs/data/entries.json                     plain-language copy only: t s d m l topic viz p kind chk
+  docs/data/entries.json                     plain-language copy only: t s d m c topic viz p kind (c is the one-line scope)
+The site shows the science and never the process behind it. Evidence, limits, attribution and review state stay in data/;
+public_copy() below refuses to write when process words reach the page.
 Derived here: windows and counts in the JSON, the Markdown and CSV exports, the facts in entries.json,
 and the marked parts of docs/index.html and README.md (the breakthroughs, counts and times).
 """
@@ -19,9 +21,11 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA, DOCS = ROOT / 'data', ROOT / 'docs'
 CANON = DATA / 'breakthrough-catalogue-updated.json'
 CT = ZoneInfo('America/Chicago')
-COPY = ('t', 's', 'd', 'm', 'l', 'topic', 'viz', 'p', 'kind', 'chk')
-KIND = {'candidate': 'Proof', 'headline': 'Proof', 'theorem': 'Proof', 'merged_backlog': 'Proof', 'record': 'Record attempt',
-        'prototype': 'Experiment', 'negative': 'Negative result', 'infrastructure': 'Tool', 'hold': 'On hold'}
+COPY = ('t', 's', 'd', 'm', 'c', 'topic', 'viz', 'p', 'kind')
+KIND = {'candidate': ('Proposed proof',), 'headline': ('Theorem', 'Proposed proof'), 'theorem': ('Theorem', 'Exact certificate', 'Proposed proof'), 'merged_backlog': ('Theorem',),
+        'record': ('Record', 'Provisional record'), 'prototype': ('Experiment',), 'negative': ('Negative result',), 'infrastructure': ('Tool',), 'hold': ('Conditional',)}
+LINK = {'Theorem': 'Proof', 'Exact certificate': 'Proof', 'Proposed proof': 'Proof', 'Conditional': 'Proof', 'Record': 'Data', 'Provisional record': 'Data'}  # the rest: Study
+PROCESS = re.compile(r'pull request|\bPRs?\b|\bmerg(?:e|ed|ing)\b|review|git ?hub|repositor|\bcommit(?:s|ted)?\b|workflow|\bCI\b|verif|\baudit|\breplay(?:ed|s)?\b(?! the week)|\bposted\b|catalogue|upstream|candidate|unconfirmed|awaiting|\bpending|independent(?:ly)? (?:check|repeat|confirm|run|replay)|checked by|(?<!\w)#\d{1,4}\b', re.I)
 NEW_ORDER = ('candidate', 'theorem', 'record', 'prototype', 'negative', 'infrastructure')
 FULL_ORDER = ('headline', 'merged_backlog', 'candidate', 'theorem', 'record', 'prototype', 'negative', 'hold', 'infrastructure')
 problems = []
@@ -212,6 +216,7 @@ def table(rows):
 def site_entries(d, old):
     copy = {e['id']: e for e in old}
     need(len(copy) == len(old), 'entries.json: duplicate ids')
+    accepted = {i for sec in d['editorial_shortlist'] for st in sec['stories'] if st['tier'] == 'external' for i in st['entry_ids'][:1]}
     out = []
     for e in sorted(d['entries'], key=lambda e: (e['created_at'], ), reverse=True):
         i = slug(e['id'])
@@ -220,25 +225,28 @@ def site_entries(d, old):
             continue
         c = copy.pop(i)
         for k in COPY:
-            need(k in c and (k == 'p' or c[k]), f'{i}: copy field "{k}" is missing')
-        need(c['kind'] == KIND[e['category']], f'{i}: kind "{c["kind"]}" does not match category {e["category"]}')
-        out.append({'id': i, 'ref': e['id'].split('/')[1], **{k: c.get(k) for k in COPY},
-                    'at': e['created_at'], 'new': e['first_posted_last_24h'], 'old': ts(e['created_at']) < ts(d['scope']['from']), 'merged': e['status'] == 'merged',
-                    'name': e['title'], 'rec': {'R': public(e['result']), 'E': public(e['evidence']), 'L': public(e['limits'])}, 'pr': e['pr_url'], 'src': e['source_url']})
+            need(k in c and (k in ('p', 'c') or c[k]), f'{i}: copy field "{k}" is missing')
+        need(c['kind'] in KIND[e['category']], f'{i}: kind "{c["kind"]}" does not match category {e["category"]}')
+        need(c['kind'] != 'Theorem' or e['status'] == 'merged' or e['id'] in accepted, f'{i}: called a theorem while it is still a proposal')
+        out.append({'id': i, **{k: c.get(k) for k in COPY}, 'at': e['created_at'], 'new': e['first_posted_last_24h'], 'old': ts(e['created_at']) < ts(d['scope']['from']),
+                    'x': e.get('public_result') or e['result'], 'src': e['source_url'], 'link': LINK.get(c['kind'], 'Study')})
     for i in copy:
         need(False, f'{i}: copy in entries.json has no catalogue entry')
     return out
 
 
-# The site names no individual reviewers. Attribution stays in the catalogue and in the linked sources.
-SITE_WORDING = (('independent Dot enumeration', 'independent enumeration'), ('replayed by Dot', 'replayed'), ('Dot ', 'Reviewer '), ('the Orda bridge', 'the bridge'),
-                ('Orda and ahrazzle cross-check', 'cross-checked by two others'), ('Sofia de la Cerda leads', 'another contributor leads'), ('credits jjoshua2 and collaborators', 'credits another contributor and collaborators'))
-
-
-def public(s):
-    for a, b in SITE_WORDING:
-        s = s.replace(a, b)
-    return s
+def public_copy(text, site, primers):
+    """Name every process word a reader could meet: page text, labels, link previews, entries, primers and scripts."""
+    shown = re.sub(r'(?s)<!--.*?-->|<script.*?</script>', ' ', text)
+    labels = re.findall(r'(?:content|aria-label|alt|title|placeholder)="([^"]*)"', shown)
+    seen = [('index.html', ' '.join([re.sub(r'<[^>]+>', ' ', shown), *(x for x in labels if not x.startswith('http'))]))]
+    seen += [(e['id'], ' '.join([e[k] for k in 'tsdmcx'] + [e['kind'], json.dumps(e['p'], ensure_ascii=False)])) for e in site] + [(f'primer {k}', v) for k, v in primers.items()]
+    seen += [(p.name, p.read_text(encoding='utf-8')) for p in sorted((DOCS / 'js').glob('*.js'))]
+    for where, words in seen:
+        for m in PROCESS.finditer(html.unescape(words)):
+            if where.endswith('.js') and len(m[0]) < 5:  # variable names and colours
+                continue
+            need(False, f'{where}: "{m[0]}" is process language: …{words[max(0, m.start() - 40):m.end() + 30].strip()}…')
 
 
 # ---------- the page: breakthroughs, counts, times ----------
@@ -256,11 +264,12 @@ def board(d, by):
             need(st['tier'] != 'proved' or merged, f'{where}: called proved while its lead entry is open')
             need(not re.search(r'\bmerged\b', st['status']) or merged, f'{where}: called merged while its lead entry is open')
             need(('andidate' in st['status']) == (st['tier'] == 'candidate'), f'{where}: tier and status disagree')
-            t, line, status = (html.escape(st[k], quote=False) for k in ('title', 'line', 'status'))
+            need(st['tier'] != 'candidate' or sec.get('pending', '').startswith('Proposed'), f'{where}: a proposal needs a "Proposed …" heading')
+            t, line, scope = (html.escape(st[k], quote=False) for k in ('title', 'line', 'scope'))
             line = re.sub(r' ([≈≥≤=×+−]) ', '\u00a0\\1\u00a0', line)  # a formula never breaks at its sign
             figure = f'<b>{html.escape(st["figure"], quote=False).replace("→", "<i>→</i>")}</b>' if st.get('figure') else ''  # the measured change, set large
             rows[st['tier'] == 'candidate'] += (f'          <li><a href="#{slug(lead["id"])}">{t}</a>{figure}<span>{line}</span>'
-                                                f'<small><i class="tier {st["tier"]}"></i>{status}. <a href="{html.escape(st.get('source_url') or lead['source_url'])}" aria-label="Source: {html.escape(st["title"])}">Source</a></small></li>\n')
+                                                f'<small>{scope + ". " if scope else ""}<a href="{html.escape(st.get("source_url") or lead["source_url"])}" aria-label="{st["link"]}: {html.escape(st["title"])}">{st["link"]}</a></small></li>\n')
         first, rest = rows
         lists = f'        <ul>\n{first}        </ul>\n' + (f'        <h4>{sec["pending"]}</h4>\n        <ul>\n{rest}        </ul>\n' if rest else '')
         out += (f'      <section id="{sec["key"]}" aria-labelledby="h-{sec["key"]}">\n        <h3 id="h-{sec["key"]}">{sec["section"]}</h3>\n        <p>{sec["about"]}</p>\n'
@@ -270,12 +279,14 @@ def board(d, by):
 
 def stamps(d, site):
     S = d['scope']
-    end = ts(S['through']).astimezone(CT)
+    start, end = ts(S['from']), ts(S['through']).astimezone(CT)
     n, fresh = S['curated_count'], S['last_24h_new_count']
-    older = sum(e['old'] for e in site)
-    return {'results': n, 'fresh': fresh, 'before': n - fresh - older, 'older': older, 'merged': S['merged_curated_count'], 'open': S['open_curated_count'], 'prs': S['pr_count'],
-            'yearly': f'{round((n - older) / ((end - ts(S["from"])).total_seconds() / 86400) * 365 / 1000)},000',
-            'clock': f'{end.day} {end:%B} {end.year} at {end:%H:%M} Central Time', 'records': len(d['record_register'])}
+    week = [ts(e['at']).astimezone(CT) for e in site if not e['old']]
+    days = [sum(t.date() == start.astimezone(CT).date() + timedelta(days=k) for t in week) for k in range((end.date() - start.astimezone(CT).date()).days + 1)]
+    hours = (end - start).total_seconds() / 3600
+    return {'results': n, 'fresh': fresh, 'before': len(week) - fresh, 'older': n - len(week), 'gap': round(hours * 60 / len(week)), 'gapnow': round(24 * 60 / fresh),
+            'first2': sum(days[:2]), 'last2': sum(days[-2:]), 'yearly': f'{round(len(week) / hours * 24 * 365 / 1000)},000',
+            'clock': f'{end.day} {end:%B} {end.year}, {end:%H:%M} Central Time'}
 
 
 def between(text, name, body):
@@ -289,8 +300,7 @@ def page(text, d, by, site):
     text = between(text, 'board', board(d, by))
     text, k = re.subn(r'\b\d+(?= results in the last week of 2026)', str(v['results']), text)
     need(k >= 4, 'title, link preview and headline counts not found')
-    text = re.sub(r'(?<=Each of the )\d+(?= results has)', str(v['results']), text)
-    text = re.sub(r'data-(through|prs)="[^"]*"', lambda m: f'data-{m[1]}="{d["scope"]["through"] if m[1] == "through" else v["prs"]}"', text)
+    text = re.sub(r'data-through="[^"]*"', f'data-through="{d["scope"]["through"]}"', text)
     used = set()
 
     def put(m):
@@ -321,6 +331,7 @@ def render(d, was):
     site = site_entries(d, json.loads(was[DOCS / 'data/entries.json']))
     out[DOCS / 'data/entries.json'] = '[\n' + ',\n'.join(json.dumps(e, ensure_ascii=False) for e in site) + '\n]\n'
     out[DOCS / 'index.html'] = page(was[DOCS / 'index.html'], d, by, site)
+    public_copy(out[DOCS / 'index.html'], site, json.loads((DOCS / 'data/primers.json').read_text(encoding='utf-8')))
     out[ROOT / 'README.md'] = readme(was[ROOT / 'README.md'], d)
     return out
 

@@ -53,7 +53,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "externally_verified_challenge_record",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "It does not prove the Riemann hypothesis and in fact assumes it. When we rechecked on 30 December the result ranked third, and another contributor led with 97.786434%.",
+      "evidence_grade": "independent",
+      "public_result": "At least 97.678944493980% of the zeros are simple or double, assuming RH; the previous best was 97.6787112601%. By 30 December the leading figure was 97.7864336152%, by Sofia de la Cerda."
     },
     {
       "id": "Foundation-0/math0#352",
@@ -80,7 +83,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The next case, with four friends, is still open for connected networks.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#367",
@@ -107,7 +112,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It holds for demands of up to three friends and under the stated conditions on how many each person has.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#381",
@@ -134,7 +141,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "For the wider grids the result uses one interpretation of the conjecture that allows repeated blocks. The first case does not depend on that.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#390",
@@ -161,7 +170,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "One case is still open, where the answer is either 141 or 142. The rule for very large grids relies on a written argument that uses an established theorem.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#449",
@@ -188,7 +199,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The case of a single colour had already been proven by others, and we make no claim to be first there.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#450",
@@ -215,7 +228,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It covers one well-defined family of codes under a regularity condition. It is a theorem about timetables and has not been demonstrated on a machine.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#378",
@@ -242,7 +257,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It covers readings from one standard family, Walsh patterns, and a particular definition of safe. It does not apply to compressing arbitrary weights.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#376",
@@ -269,7 +286,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Some of the counting arguments are written out and have not been checked by computer. Whether we are the first has not been established.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#379",
@@ -296,7 +315,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The work was motivated by a famous open problem, the Birch and Swinnerton-Dyer conjecture, and it does not prove that conjecture.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#386",
@@ -323,7 +344,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It applies only under that rule. Without it, packing squares is a different and much harder problem.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#365",
@@ -350,7 +373,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It covers one family, with more points than dimensions but at most twice as many. It is not a general solution to spreading points on spheres.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#393",
@@ -377,7 +402,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "On the processor we tested, a different arrangement was still slightly faster in practice.",
+      "evidence_grade": "independent",
+      "public_result": "Four-point convolution with 8 products and 19 additions over Z and GF(2), against 9 and 20."
     },
     {
       "id": "Foundation-0/math0#440",
@@ -404,7 +432,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It covers versions that keep those 32 steps. A completely different whole-number formula with 48 steps is still possible.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#373",
@@ -431,7 +461,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "These are extensions of specific statements. The full papers have not been verified by computer, and no major conjecture is proven.",
+      "evidence_grade": "independent",
+      "public_result": "A missing triangle term in an Euler-characteristic spectral formula, with its sharp range; integral sign gluing requires compatibility (2N of 2^N signs in the model)."
     },
     {
       "id": "Foundation-0/math0#213",
@@ -458,7 +491,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The research began earlier and was merged this week. The smallest odd cases were settled by computer.",
+      "evidence_grade": "independent",
+      "public_result": "Exact threshold (k²+4k+7)/4 for odd k≥9, completed by “The other half of the odd case”."
     },
     {
       "id": "Foundation-0/math0#230",
@@ -485,7 +521,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It has been repeated and approved independently but is not yet merged. The exceptional small cases were settled by computer.",
+      "evidence_grade": "independent",
+      "public_result": "Even k=2m, m≥6: m²+ceil(5m/2)+2, plus exceptions and k=1."
     },
     {
       "id": "Foundation-0/math0#306",
@@ -512,7 +551,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It covers only the two strongest frequencies. The research began earlier and was merged this week, and the full computer search has been repeated independently only in part.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#364",
@@ -539,7 +580,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It is open, and an independent repeat and a check of priority are pending.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#357",
@@ -566,7 +609,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Another researcher had already settled lengths 5, 7, 9 and 11, so what is new begins at 13. The version with whole cuts is still open in general.",
+      "evidence_grade": "independent",
+      "public_result": "Sharp N²/g² for all odd g≥5; integral bound for stated graph classes."
     },
     {
       "id": "Foundation-0/math0#430",
@@ -593,7 +639,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It describes an obstacle and does not provide a faster method. External review is pending.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#432",
@@ -620,7 +668,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It is open, and a related study extends it further.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#438",
@@ -647,7 +697,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It covers one family of transformations. An unrelated whole-number formula is not excluded.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#387",
@@ -674,7 +726,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The interpretation for a continuous square is written out and has not been checked by computer.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#406",
@@ -701,7 +755,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It was proven for an exact model of the link and has not been tested on a physical one. Timing errors reduce the figure for noticed bursts.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#472",
@@ -728,7 +784,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The new design protects 2 bits where the other protects 12, so it gives up capacity for safety. The simulation covered a single cycle with a perfect final reading and used no hardware.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#473",
@@ -755,7 +813,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The step from the recipe to the primes is written out and has not been checked by computer. Approaches that let the recipe vary go further, and this is not a new theorem about the zeros.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#461",
@@ -782,7 +842,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "These improve on one particular catalogue and are not proven to be the best possible. We have not measured whether they make a real program faster.",
+      "evidence_grade": "authors",
+      "public_result": "202 exact formulas, 154 formats, 244 improvements on the best listed; 16×18×23 over the integers, 3878→3780."
     },
     {
       "id": "Foundation-0/math0#462",
@@ -809,7 +872,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "Some of the rewrites use far more two-bit operations, which are expensive on today’s machines. Nothing was run on hardware.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/definition#49",
@@ -836,7 +901,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Some of the general steps are written out and have not been checked by computer. The case of two special points is open.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/definition#38",
@@ -863,7 +930,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It concerns an abstract model with a chosen definition of height, and it says nothing directly about heights in number theory.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/verge#40",
@@ -890,7 +959,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It covers one specific family and does not solve the general problem.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/verge#41",
@@ -917,7 +988,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It applies to a simplified model with one dimension of repetition and does not certify the full stability of a real material.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#27",
@@ -944,7 +1017,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It describes what can be approached in the limit and does not cover every finite average.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#28",
@@ -971,7 +1046,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It applies to a specific mathematical model and makes no general promise for more complex tables.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#26",
@@ -998,7 +1075,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The central identities are standard, and the possible novelty lies in the refinements.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#37",
@@ -1025,7 +1104,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "The figure of 14,225 should not be read as that many discoveries. The search for earlier work is provisional.",
+      "evidence_grade": "authors",
+      "public_result": "14,225 tightened table ceilings and 116 exact dimensions; 3,518 ceilings and 20 dimensions look new."
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#36",
@@ -1052,7 +1134,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "Most of the results are not new. Acceptance by the people who maintain the tables is pending.",
+      "evidence_grade": "authors",
+      "public_result": "137 exact distances, 46 of which look new; 1,430 tightened ceilings, 67 of which look new."
     },
     {
       "id": "Foundation-0/silic0n#19",
@@ -1079,7 +1164,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It applies to one rounding model and to the device and settings we tested. It is not a guarantee for other chips.",
+      "evidence_grade": "independent",
+      "public_result": "Recoverable squared radius of an FP16 Walsh transform: 4,202,500 rounding ties away against 2,105,353 rounding ties to even; 8,388,609 with one parity bit. The model matches 1,835,008 raw outputs of the device."
     },
     {
       "id": "Foundation-0/silic0n#20",
@@ -1106,7 +1194,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The input range at which such colliding pairs first appear is known only to lie between ±95 and ±125. It does not make compression faster in general.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/silic0n#21",
@@ -1133,7 +1223,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It holds for a model with 34 wires and has not been measured on a real chip.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/silic0n#23",
@@ -1160,7 +1252,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The model was inspired by Apple’s Neural Engine, but the traffic on the real hardware has not been measured.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/silic0n#18",
@@ -1187,7 +1281,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It works only while delays stay within limits, and an extreme delay breaks it. Energy, area and speed have not been measured on a physical chip.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Moissanite-Labs/holosphere#36",
@@ -1214,7 +1310,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It covers only small errors, to first order. It concerns individual gates and is not a new kind of AI model.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Moissanite-Labs/holosphere#31",
@@ -1241,7 +1339,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The archive keeps growing, so the total memory is not constant. The test measured recall of synthetic sequences and makes no claim about language.",
+      "evidence_grade": "measured",
+      "public_result": "45,958 parameters; 100% synthetic recall through length 512 after training at 32; bounded recurrent state plus archive."
     },
     {
       "id": "Moissanite-Labs/kernels#76",
@@ -1268,7 +1369,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Against the strongest standard decoder the gain is about 8%, and copying ahead does not help with free-form writing.",
+      "evidence_grade": "measured"
     },
     {
       "id": "Moissanite-Labs/kernels#69",
@@ -1295,7 +1398,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Two existing 4-bit formats were just as fast, so the new format has no speed advantage of its own. With four readers at once the packed model was about 4% slower.",
+      "evidence_grade": "measured",
+      "public_result": "196 packed projections; 132.93 tokens/s against 85.58 for dense FP16; weights 2,944→1,109 MiB."
     },
     {
       "id": "Moissanite-Labs/kernels#88",
@@ -1322,7 +1428,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The model’s numbers were synthetic, and there was no comparison with a trained large model of equal quality.",
+      "evidence_grade": "measured",
+      "public_result": "8.28× synthetic RoPE at d4096 with CUDA graphs; five of six targets met."
     },
     {
       "id": "Moissanite-Labs/weft-loom#87",
@@ -1349,7 +1458,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The graph was handed its facts and did not learn them. The combined system ran about 10% more slowly, and there were only 32 questions.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Moissanite-Labs/kernels#79",
@@ -1376,7 +1487,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Drift is an indirect measure of quality, and on one test with mathematical text the model became slightly worse.",
+      "evidence_grade": "measured",
+      "public_result": "About 20–31% lower KL than the baseline at the same size; no material speed gain."
     },
     {
       "id": "Moissanite-Labs/kernels#80",
@@ -1403,7 +1517,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "No gain in reasoning is claimed, and the study cannot yet explain exactly why the method works.",
+      "evidence_grade": "measured",
+      "public_result": "15–22% lower KL at unchanged size; about 40.57 against 40.66 tokens/s."
     },
     {
       "id": "Moissanite-Labs/kernels#81",
@@ -1430,7 +1547,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The same passages of text were reused, one task score became slightly worse, and speed did not change.",
+      "evidence_grade": "measured"
     },
     {
       "id": "Foundation-0/continuum#104",
@@ -1457,7 +1576,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The result is negative. It does not provide a regular rotating black hole, and it depends on an assumption about how time is measured in the model.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#25",
@@ -1484,7 +1605,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It does not explain why time has a direction, and it adds no new theory of gravity.",
+      "evidence_grade": "authors"
     },
     {
       "id": "aska-physical/works#49",
@@ -1511,7 +1634,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It uses a simplified linear model of power flow on synthetic data. It has not been tested on a real network or with the full equations.",
+      "evidence_grade": "measured",
+      "public_result": "70,031,500 synthetic triple outages on 500 buses in 3.51 s on up to eight CPU threads; 94.5× faster than refactoring each case."
     },
     {
       "id": "aska-physical/works#51",
@@ -1538,7 +1664,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It has not been tested on a physical part, and the internal tension has to be known beforehand.",
+      "evidence_grade": "measured"
     },
     {
       "id": "aska-physical/optifab#45",
@@ -1565,7 +1693,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Tuning the simpler method also closes most of the gap in the design example. The work is simulated in two dimensions, with no clinical test.",
+      "evidence_grade": "measured",
+      "public_result": "At 10 points per wavelength, angular spread 0.8592→0.0119 percentage points and phase error 124.03°→2.47°; simulated ultrasound +4.12 dB at the target."
     },
     {
       "id": "Foundation-0/math0#253",
@@ -1592,7 +1723,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "We do not regard these problems as settled. They stand only if the outside library is correct and means what it appears to mean.",
+      "evidence_grade": "hold",
+      "public_result": "Two Erdős problems (324 and 212) and part I of a third (208), conditional on the outside library."
     },
     {
       "id": "Foundation-0/math0#301",
@@ -1619,7 +1753,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "This is not a proof of the abc conjecture, and it offers no independent support for the library’s claim to have one.",
+      "evidence_grade": "hold",
+      "public_result": "Exponent 2 with inner exponent 59, down from 89, conditional on the outside library."
     },
     {
       "id": "Foundation-0/math0#354",
@@ -1646,7 +1783,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The case of four friends in a connected network is still open. An example with 61 people rules out one method of proof there and does not settle the question.",
+      "evidence_grade": "authors",
+      "public_result": "Critical λ_c(k): k²λ_c(k)→2; connected counterexamples for k≥5, the smallest with ten vertices at k=5."
     },
     {
       "id": "Foundation-0/math0#384",
@@ -1673,7 +1813,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "These grids stay narrow, with six or seven rows, while the number of columns grows.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#435",
@@ -1700,7 +1842,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Longer formulas and higher dimensions are open. The comparison concerns carries up to a certain equivalence and does not use their raw values.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#439",
@@ -1727,7 +1871,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The maximum itself, and the cases that reach it, were already known for one colour. This result belongs together with the later one on several colours.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#466",
@@ -1754,7 +1900,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 2
+      "record_comparison_count": 2,
+      "plain_limits": "These are records against a dated snapshot of the challenge, and the challenge itself has not confirmed them. How strong the codes remain during operation is a separate question.",
+      "evidence_grade": "authors",
+      "public_result": "15 CSS codes with exact distance, among them [[150,30,11]] with checks of weight 8 and [[160,32,10]] with weight 7."
     },
     {
       "id": "Foundation-0/physics0#26",
@@ -1781,7 +1930,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Stronger published methods win in some cases, including on this orbit, so we do not claim a general advantage.",
+      "evidence_grade": "measured"
     },
     {
       "id": "Foundation-0/silic0n#13",
@@ -1808,7 +1959,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "In another case, leaving the data unscrambled was faster. We have not shown a gain for a complete AI model.",
+      "evidence_grade": "measured"
     },
     {
       "id": "Foundation-0/silic0n#16",
@@ -1835,7 +1988,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It was simulated and not built, and it is recorded as a negative result.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/silic0n#22",
@@ -1862,7 +2017,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It was simulated only. The combined goal was not met, and it is recorded as a negative result.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Moissanite-Labs/holosphere#35",
@@ -1889,7 +2046,9 @@
       "updated_last_24h": true,
       "time_bucket": "older_updated_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The result covers small errors in specific gates, and it has not been shown to help real models. Part of the checking was repeated independently.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Moissanite-Labs/kernels#54",
@@ -1916,7 +2075,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The larger figure is for synthetic data and uses more coarsely rounded numbers than the method it was compared with. With equal numbers the gain was 7.1 times, and only one layer of a real model was tested.",
+      "evidence_grade": "measured",
+      "public_result": "8.51× on synthetic data at 128K with 98.3% pruned; one real layer at 8K 1.63× faster than Flash BF16."
     },
     {
       "id": "Moissanite-Labs/kernels#70",
@@ -1943,7 +2105,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The two versions were run in different modes, and in the same mode the gain in speed is about 8%.",
+      "evidence_grade": "measured",
+      "public_result": "19.47 against 13.55 tokens/s for version 3; perplexity on fresh text 16.183→16.009."
     },
     {
       "id": "Moissanite-Labs/kernels#85",
@@ -1970,7 +2135,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "An even simpler method was faster still, and the long sequences had a structure that made the task easier.",
+      "evidence_grade": "measured"
     },
     {
       "id": "Moissanite-Labs/kernels#90",
@@ -1997,7 +2164,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Small models on one graphics chip.",
+      "evidence_grade": "authors",
+      "public_result": "Zero-shock expansion holds in 18 of 18 cases; three of five training predictions fail, including differential learning rates and width-scaled memory decay."
     },
     {
       "id": "Moissanite-Labs/weft-loom#65",
@@ -2024,7 +2194,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "This was a small synthetic test.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Moissanite-Labs/weft-loom#83",
@@ -2051,7 +2223,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The list of possible operations was given to the model. A simpler method that looks up the operation for each word was not compared, and it might do as well.",
+      "evidence_grade": "measured",
+      "public_result": "8,000 of 8,000 fresh synthetic tasks at long length, against a weak pooling baseline."
     },
     {
       "id": "aska-physical/works#48",
@@ -2078,7 +2253,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The work is simulated only and has not been tried on a scanner, a real quantum bit or a patient.",
+      "evidence_grade": "measured"
     },
     {
       "id": "aska-physical/works#50",
@@ -2105,7 +2282,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The scenarios are synthetic, and it is not certified for use in space. Whether it leads to better decisions is uncertain.",
+      "evidence_grade": "measured",
+      "public_result": "Bit-identical rotations in C and Python over 100,000 steps; C with prepared buffers is 85.9× faster."
     },
     {
       "id": "aska-physical/impedence-analyzers#11",
@@ -2132,7 +2312,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It has not been tried on physical or clinical measurements, and we have not searched for earlier work.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/aletheia#172",
@@ -2159,7 +2341,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It is infrastructure for checking and is not itself a scientific discovery.",
+      "evidence_grade": "authors",
+      "public_result": "Detects changes to the meaning of a claim caused by changed dependencies."
     },
     {
       "id": "Foundation-0/aletheia#175",
@@ -2186,7 +2371,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It covers four specific claims so far. It is infrastructure for checking and is not a new theorem.",
+      "evidence_grade": "authors",
+      "public_result": "Rejects valid mathematical witnesses that prove a different claim."
     },
     {
       "id": "Foundation-0/m1#4",
@@ -2213,7 +2401,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It used an artificial workload on one type of chip and does not show that AI models run faster in general.",
+      "evidence_grade": "measured",
+      "public_result": "2,224,704 multiply-add outputs; 1.29 ms back to back against 6.29 ms at a 20 ms cadence on the same synthetic graph."
     },
     {
       "id": "Foundation-0/math0#471",
@@ -2240,7 +2431,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "mixed_see_record_register",
-      "record_comparison_count": 3
+      "record_comparison_count": 3,
+      "plain_limits": "Larger networks without this symmetry are already known, and priority has not been established. The entry for six hops was improved again within the hour.",
+      "evidence_grade": "authors",
+      "public_result": "Three table gains: (3,4) 60→72, (3,6) 336→360, (4,3) 60→72."
     },
     {
       "id": "Foundation-0/math0#470",
@@ -2267,7 +2461,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The result depends on the stated condition. One of the other parts assumes that P equals NP, which most researchers believe to be false.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#42",
@@ -2294,7 +2490,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "The arrangements are compared with specific tables and are not proven to be the smallest. The study does not show that such measurement patterns exist in every dimension.",
+      "evidence_grade": "authors",
+      "public_result": "Five two-sphere designs with two fewer points each; 22 exact Weyl–Heisenberg SIC fiducials."
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#40",
@@ -2321,7 +2520,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "They set no new record. Some of the analysis is cited from published work and has not been checked by computer.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#478",
@@ -2348,7 +2549,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "mixed_see_record_register",
-      "record_comparison_count": 25
+      "record_comparison_count": 25,
+      "plain_limits": "Larger networks without this symmetry are already known. This one is not proven to be the largest of its kind, and the table has not adopted it. We repeated the check of both networks independently, but not of the other 25 comparisons in the study.",
+      "evidence_grade": "independent",
+      "public_result": "Directed degree-3 diameter-6 Cayley graph on 432 vertices, up from our 360; published vertex-symmetric orders are 336 (Quantavane) and 333 (Combinatorics Wiki). Also a connected 20-regular girth-7 graph on 14,204 vertices, 28 fewer than Millions’ 14,232."
     },
     {
       "id": "Foundation-0/math0#480",
@@ -2375,7 +2579,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The proof is incomplete, because it has not been shown that every possible table belongs to the two families that were tested.",
+      "evidence_grade": "authors",
+      "public_result": "Proposed exclusion of a 19×19 fifteenth-root Hadamard matrix; proposed order-65 determinant ceiling 0.956% below Barba."
     },
     {
       "id": "Foundation-0/math0#493",
@@ -2402,7 +2609,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "A full independent run of the proof checker is pending. The result says nothing about larger tables or faster hardware.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#494",
@@ -2429,7 +2638,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The number applies only to symmetrical pieces, and pieces without symmetry might do better. We have not repeated the proof that 22 are not enough.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#486",
@@ -2456,7 +2667,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "independently_checked_witness",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "The true limit is unknown but lies somewhere below 213, and priority is pending.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#487",
@@ -2483,7 +2696,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The proofs that fewer faults can never defeat these designs still need to be repeated independently, and no hardware has been built.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#489",
@@ -2510,7 +2725,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It is shown only for the listed designs, over one cycle that starts clean and ends with a perfect check.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#490",
@@ -2537,7 +2754,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 2
+      "record_comparison_count": 2,
+      "plain_limits": "The number of multiplications is unchanged, and we have not measured any gain in speed. Priority and an independent repeat are pending.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#484",
@@ -2564,7 +2783,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "No formula uses fewer multiplications. The study overlaps with a later one, so the two totals should not be added together.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#475",
@@ -2591,7 +2812,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "Priority is pending, and the study overlaps with a companion. A counterexample in the study concerns a weakened version of an older lemma and does not contradict the original.",
+      "evidence_grade": "authors",
+      "public_result": "158 designs; 66 table gaps filled, with 11 values at orders 180 and 184 that look new."
     },
     {
       "id": "Foundation-0/math0#477",
@@ -2618,7 +2842,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The general argument is written out and has not been checked by computer. For eight elements the later study is stronger.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#481",
@@ -2645,7 +2871,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The exclusion applies only under the added condition. Priority has not been checked.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#483",
@@ -2672,7 +2900,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The limits hold within the stated families. The result on waves overlaps with two companion studies.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#485",
@@ -2699,7 +2929,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The 64 theorems are building blocks and should not be counted as 64 discoveries. A later version replaces this one.",
+      "evidence_grade": "authors",
+      "public_result": "64 theorems across eight reusable proof engines."
     },
     {
       "id": "Foundation-0/math0#492",
@@ -2726,7 +2959,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "One module was left out because it does not yet compile. The 345 statements are not separate discoveries.",
+      "evidence_grade": "authors",
+      "public_result": "345 proven statements, including 253 gap-row theorems; one polynomial positive for a whole family."
     },
     {
       "id": "Foundation-0/math0#491",
@@ -2753,7 +2989,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Tables without this symmetric core are not excluded. It is recorded as a negative result.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#476",
@@ -2780,7 +3018,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The figure of 38 is calculated and has not been measured. The catalogue lists this as a limitation study because there is not yet a test of real traffic or of matched quality.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#488",
@@ -2807,7 +3047,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "In the learned version, the wave rule did no better than a simple baseline based on position. The perfect scores come from the exact solver.",
+      "evidence_grade": "measured"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#43",
@@ -2834,7 +3076,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The 156 consequences should not be counted as separate discoveries. Independent review and priority are pending.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#44",
@@ -2861,7 +3105,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "It does not show that fewer points are impossible, and it overlaps with a related study.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#45",
@@ -2888,7 +3134,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "None of the seven gaps is closed completely, one step is not fully checked by computer, and priority is pending.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#46",
@@ -2915,7 +3163,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "They are not proven to be the best. Some of the entries they improve on were weak, and the table has not adopted them.",
+      "evidence_grade": "authors",
+      "public_result": "21 improved entries in dimensions 22 and 23; for 88 points in dimension 23 the largest inner product falls from 0.090895083541 to 0.090862910761."
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#47",
@@ -2942,7 +3193,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Some of the geometric steps are not checked by computer, and there is no new entry in a table of records. The range for the wave recipe overlaps with companion studies.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#48",
@@ -2969,7 +3222,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Acceptance by the table’s maintainers is pending, and one derivation needs independent review.",
+      "evidence_grade": "authors",
+      "public_result": "18 improved binary constant-weight ceilings; eight quaternary stabilizer distances raised 4→5, seven of them meeting the table’s upper bound."
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#49",
@@ -2996,7 +3252,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "The comparison is with the named earlier sources we found, and we make no claim to worldwide priority.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#50",
@@ -3023,7 +3281,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "The other three depended on additional results when this was posted, and two of those were settled in later studies. A sixth entry turned out to be known already. The entries overlap with later studies and should not be counted twice.",
+      "evidence_grade": "authors",
+      "public_result": "Five strict table improvements; [191,10] and [195,10] hold outright, and three depend on extension results."
     },
     {
       "id": "Foundation-0/physics0#27",
@@ -3050,7 +3311,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "Only the two matched comparisons may be new, and other parts of the study reproduce known results.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#28",
@@ -3077,7 +3340,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The step from small samples to an endless material still needs independent review, and numerical methods may give tighter ranges.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#29",
@@ -3104,7 +3369,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The analytical estimates are written out and still need independent review.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#30",
@@ -3131,7 +3398,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Published numerical values are stronger, and one step of the argument is written out but has not been checked by computer.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/continuum#102",
@@ -3158,7 +3427,10 @@
       "updated_last_24h": true,
       "time_bucket": "older_updated_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "A case with a stronger wall stayed inside every limit, but its two runs disagree on one number, so by the rule set in advance it does not count. The fast cases remain unresolved, and there is no general proof that singularities are avoided.",
+      "evidence_grade": "independent",
+      "public_result": "A Ricci wall leaves Kerr unchanged. With a clock wall, the low-spin wall-30 case has a third bounce; the wall-100 case stays unresolved. Two programs agree on three milder fourth bounces to 0.2% or better. Before phase 3 the strongly charged interior changes in steps: 67 of 67 velocity pairs obey v→2−v or v→1−v."
     },
     {
       "id": "Foundation-0/continuum#106",
@@ -3185,7 +3457,10 @@
       "updated_last_24h": true,
       "time_bucket": "older_updated_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The agreement between programs is not a guaranteed error margin. The fast cases are still unresolved, and there is no general proof that singularities are avoided.",
+      "evidence_grade": "independent",
+      "public_result": "Sharp axisymmetric charged-area inequality and quartic entropy bound; 16 rational equilibrium certificates, nine counterexamples; third bounce matched by a second program (max grid gap 0.0495%)."
     },
     {
       "id": "Foundation-0/math0#482",
@@ -3212,7 +3487,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "These are counts of operations and no speed was measured. Whether the timing could leak secrets on real hardware was not examined.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#222",
@@ -3239,7 +3516,10 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It belongs to the same result as its companion and should not be counted as a separate solution. It was merged this week, although the research began earlier.",
+      "evidence_grade": "independent",
+      "public_result": "k=4t+1, t≥2: exact distinct-variable two-colour Rado threshold 4t²+6t+3."
     },
     {
       "id": "Foundation-0/physics0#35",
@@ -3266,7 +3546,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 3
+      "record_comparison_count": 3,
+      "plain_limits": "It does not say which state is correct. At one setting it is weaker than earlier work, and an independent repeat is pending.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#34",
@@ -3293,7 +3575,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "It is a candidate record against named earlier values and awaits an independent repeat. It credits earlier collaborators whose proposals it builds on.",
+      "evidence_grade": "authors",
+      "public_result": "−0.445942291, up from our −0.447865601; numerical comparators −0.446080 and −0.445996."
     },
     {
       "id": "Foundation-0/math0#499",
@@ -3320,7 +3605,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The proofs apply only to fixed sizes. The reference circuits were taken as supplied and were not compared with their original publications.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#33",
@@ -3347,7 +3634,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It is not a record, and the step from a small sample to an endless sheet lies outside the part checked by computer.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#498",
@@ -3374,7 +3663,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 4
+      "record_comparison_count": 4,
+      "plain_limits": "Some versions reduce one cost by raising another. Other groups have reached lower depth under different assumptions, and we searched only 639 possible schedules.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#32",
@@ -3401,7 +3692,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "superseded_internal",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "It has been superseded, and an outside numerical proposal was already stronger.",
+      "evidence_grade": "authors",
+      "public_result": "Lower bound −0.449032265→−0.447865601."
     },
     {
       "id": "Foundation-0/math0#497",
@@ -3428,7 +3722,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The lower limits for seven and eight still need an independent repeat, and the general growth rate is known only to within a factor of four.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#496",
@@ -3455,7 +3751,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The original question was answered by others between 2003 and 2005, and we do not claim that 30 is the smallest possible dimension.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#495",
@@ -3482,7 +3780,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The geometric step is written out and has not been checked by computer. It does not improve on related results in a different setting.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/physics0#31",
@@ -3509,7 +3809,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It has been superseded, and a stronger published limit of −0.8525 already existed.",
+      "evidence_grade": "authors",
+      "public_result": "e≥−0.88336 at U=8, n=7/8, up from our earlier −1.0724884625."
     },
     {
       "id": "Moissanite-Labs/weft-loom#92",
@@ -3536,7 +3839,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Every version of the related technique failed a separate stability test at depth, and energy was measured for the graphics card only.",
+      "evidence_grade": "measured"
     },
     {
       "id": "Moissanite-Labs/weft-loom#91",
@@ -3563,7 +3868,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "This is a specific counterexample using ordinary distance, and other arrangements might avoid it.",
+      "evidence_grade": "independent",
+      "public_result": "1.81× expansion on one pair despite a directional gain of 0.709; the positive-part residual is flat on the negative hemisphere."
     },
     {
       "id": "Moissanite-Labs/holosphere#37",
@@ -3590,7 +3898,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "A second experiment in the same study missed its pass mark, and all the results come from one family of models.",
+      "evidence_grade": "measured",
+      "public_result": "15.39% lower pooled KL than raw rounding on three text sources; the newer observer loses to the simpler one, and the graph test reaches 8,839 of 9,216."
     },
     {
       "id": "Moissanite-Labs/kernels#91",
@@ -3617,7 +3928,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "This is a repair and brings no gain in speed. We have not checked whether the released version is affected.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Moissanite-Labs/weft-loom#90",
@@ -3644,7 +3957,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The tasks were synthetic and were run on one graphics chip.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Moissanite-Labs/weft-loom#89",
@@ -3671,7 +3986,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The partner supplies the answers. The automatic sorter that should choose between tasks failed, and one of the five tasks turned out to be too easy to be informative, as the report says.",
+      "evidence_grade": "measured",
+      "public_result": "Every answer correct with a supplied solver on five synthetic tasks at 2–8× training length; the baseline is near zero on three."
     },
     {
       "id": "Foundation-0/math0#511",
@@ -3698,7 +4016,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It concerns one specific sequence. What happens between this value and zero is not settled here, and the proof has not been checked by computer.",
+      "evidence_grade": "independent",
+      "public_result": "For every real t<α≈−0.150644251426 the binomial-sum sequence takes both signs infinitely often; exact radius and order-three recurrence. With positivity already known at α, this closes the gap."
     },
     {
       "id": "Foundation-0/math0#507",
@@ -3725,7 +4046,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "The upper limit has not yet been repeated by us independently. A related pattern of seven is still open, and so is the general conjecture.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#508",
@@ -3752,7 +4075,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 3
+      "record_comparison_count": 3,
+      "plain_limits": "These are small provisional improvements in three cases. For 9 to 19 bits, other published limits are as good or better.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#506",
@@ -3779,7 +4104,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 2
+      "record_comparison_count": 2,
+      "plain_limits": "The improvement is in the seventh decimal place, and the exact border is still unknown.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#505",
@@ -3806,7 +4133,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "The exact value is still unknown. The written part of the argument needs independent review.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#504",
@@ -3833,7 +4162,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 2
+      "record_comparison_count": 2,
+      "plain_limits": "For the version with complex numbers, stronger results are already published, and the priority of the new floors is provisional.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#502",
@@ -3860,7 +4191,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 5
+      "record_comparison_count": 5,
+      "plain_limits": "These are improved floors and the exact values remain unknown. Whether they are the best in the world has not been settled.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#503",
@@ -3887,7 +4220,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It is not a new record, since a code with the same figures was already in the tables.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#501",
@@ -3914,7 +4249,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It does not show that the two full definitions are equivalent.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#500",
@@ -3941,7 +4278,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It covers one way of building such landscapes. A different construction might be harder still.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#509",
@@ -3968,7 +4307,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Nothing new has been ruled out. An earlier claim to be first with exact proofs was withdrawn after the literature was checked.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#510",
@@ -3995,7 +4336,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "All sixteen limits were known already, and some are weaker than the best published ones.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#51",
@@ -4022,7 +4365,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "portfolio_pending_priority_audit",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "The search for earlier work cannot be complete. The step from codes to inequalities is written out and has not been checked by computer.",
+      "evidence_grade": "authors",
+      "public_result": "127 table cells lowered; 125 look new (118 unconditional, 7 table-dependent), 15 of them beyond our set from earlier that day."
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#52",
@@ -4049,7 +4395,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It compares two methods, and the limits themselves may not be new, so priority is provisional.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#36",
@@ -4076,7 +4424,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The plain version is still slightly weaker than the best published value, and no superconducting state is identified.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#37",
@@ -4103,7 +4453,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Stronger values exist for the plainest case, and the full certificate of 318 MB has not been checked independently.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#38",
@@ -4130,7 +4482,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "The comparison is with one named earlier value. A proof checker confirmed a slightly weaker floor of −0.55499, and the figure of −0.553795 was checked only by a program using exact fractions.",
+      "evidence_grade": "authors",
+      "public_result": "e_std≥−0.553795191452054757, against −0.565 (Han, numerical)."
     },
     {
       "id": "Foundation-0/physics0#39",
@@ -4157,7 +4512,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It does not say at what strength the change happens, and the value at 8 is the same as in the previous entry.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#40",
@@ -4184,7 +4541,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 5
+      "record_comparison_count": 5,
+      "plain_limits": "Some of the values used for comparison are interpolated. At a strength of one half, another of our studies from the same day is stronger.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#41",
@@ -4211,7 +4570,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 5
+      "record_comparison_count": 5,
+      "plain_limits": "Several of the values for triangles were already improved by a companion study that day, and no state of matter is identified.",
+      "evidence_grade": "authors",
+      "public_result": "14 thermodynamic brackets; triangular q=0.06, 0.10, 0.125, 0.15, 0.20: e≥−0.5623426, −0.5517897, −0.5474462, −0.5441961, −0.5435389. Shastry–Sutherland at 0.8, 0.85 and 1; continuous width bounds."
     },
     {
       "id": "Foundation-0/physics0#42",
@@ -4238,7 +4600,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Eleven of the ranges are provisional firsts and nine were known. No new state of matter is claimed.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#44",
@@ -4265,7 +4629,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Seventeen of the ranges are provisional firsts and seven were known. For the plainest pyrochlore case, published numerical values are tighter.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/physics0#45",
@@ -4292,7 +4658,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "All the values were already known, some of them exactly, and no new record is claimed.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Moissanite-Labs/kernels#92",
@@ -4319,7 +4687,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The tests of training speed and quality failed, so this is recorded as a negative result.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Moissanite-Labs/kernels#93",
@@ -4346,7 +4716,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "A version with ordinary numbers also solved the rhythm task, so the rotation is not essential there. The tests used small models reading text one byte at a time.",
+      "evidence_grade": "measured"
     },
     {
       "id": "Moissanite-Labs/kernels#94",
@@ -4373,7 +4745,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The model is also slower when writing one character at a time, and it needed more memory than attention at its peak during training. It is recorded as a negative result.",
+      "evidence_grade": "authors",
+      "public_result": "At 8,192 bytes: 1.65× training speed, 1.77× board energy efficiency and a 765× smaller cache than Flash SDPA, with lower NLL."
     },
     {
       "id": "Moissanite-Labs/kernels#95",
@@ -4400,7 +4775,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The model has only 2.24 million parameters and the texts were synthetic. The model it was compared with had no graph, so the result measures what the graph adds and says nothing about which style of network reasons better. One of three training runs missed its target.",
+      "evidence_grade": "measured",
+      "public_result": "With 128 readers and 8,192 bytes: 70.20× decode for the bare recurrent model, 47.92× with the graph and 94× the bytes per board joule, against Flash SDPA; 2,304 of 2,304 typed queries."
     },
     {
       "id": "Moissanite-Labs/kernels#96",
@@ -4427,7 +4805,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The router also stored 664 things from encyclopedia text that were not facts. With a single reader it ran more slowly than the plain model, which the next study addressed.",
+      "evidence_grade": "measured",
+      "public_result": "19,689 parameters; 7,573 of 7,680 typed retrievals, with 664 spurious writes on encyclopedia text."
     },
     {
       "id": "Moissanite-Labs/kernels#97",
@@ -4454,7 +4835,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "These speeds are for short passages on one graphics chip, and the attention model has no comparable memory of its own. On very long texts the system still lost some facts, which is what the next study set out to explain.",
+      "evidence_grade": "measured",
+      "public_result": "Decode 1.45× attention at one reader and 53.36× at 128; 7,573 of 7,680 retrievals preserved; 94.88% at 16K and 91.84% at 32K."
     },
     {
       "id": "Moissanite-Labs/kernels#98",
@@ -4481,7 +4865,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The speed figures in the same study are for short passages and do not describe the long ones where the memory failed.",
+      "evidence_grade": "measured",
+      "public_result": "1.61× decode at one reader and 64.55× at 128, against precast attention; recall at 64 KiB drops to 193 of 1,152, and an unlimited memory rescues 906 of the misses."
     },
     {
       "id": "Moissanite-Labs/kernels#99",
@@ -4508,7 +4895,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It was replaced half an hour later by a version that works with 32 slots.",
+      "evidence_grade": "measured",
+      "public_result": "A 128-slot memory recovers 1,101 of 1,152 at 128 KiB; a 32-slot memory ordered by action margin does not."
     },
     {
       "id": "Moissanite-Labs/kernels#100",
@@ -4535,7 +4925,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Each text contained 16 planted facts and synthetic questions. The system still could not read denials, and stored 173 of 198 sentences saying that something was not true as though they were facts.",
+      "evidence_grade": "measured",
+      "public_result": "At 64 KiB, 193→1,099 of 1,152; at 256 KiB, 34→541 of 576. Matches an unlimited synthetic detector across 5,184 prompts without retraining."
     },
     {
       "id": "Moissanite-Labs/kernels#101",
@@ -4562,7 +4955,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It rules out the methods we tried on this small model and does not show that every method would fail.",
+      "evidence_grade": "authors",
+      "public_result": "At 256 KiB, 541 of 576 falls to 161 of 576 under semantic decoys; all 4,520 exact decoys were stored."
     },
     {
       "id": "Moissanite-Labs/kernels#102",
@@ -4589,7 +4985,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Tested on its own, the gatekeeper missed the pass mark we had set, with 12.3% false entries against a limit of 10%. A version in which the reading was fully learned still failed, finding 15 of 72. The result comes from a controlled replay and is not a finished product.",
+      "evidence_grade": "measured",
+      "public_result": "Under semantic decoys at 256 KiB, a larger judging model raises recall from 161 to 533 of 576; none of the 4,520 extracted decoys was stored. A fully learned pointer reaches 15 of 72 at 256K tokens."
     },
     {
       "id": "Moissanite-Labs/weft-loom#93",
@@ -4616,7 +5015,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "One graphics chip and synthetic graph tasks.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Moissanite-Labs/weft-loom#94",
@@ -4643,7 +5044,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The longer reach made training about 2.5 times slower and used more energy, and the graph tasks were synthetic.",
+      "evidence_grade": "measured",
+      "public_result": "NLL improves by 0.33560 nats at length 256; typed route 4,608 of 4,608 exact; the adaptive gamma version misses its quality target."
     },
     {
       "id": "Moissanite-Labs/weft-loom#95",
@@ -4670,7 +5074,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Of the model’s misses, 524 were answers in the wrong format under a tight word limit, so they should not be read as failures of reasoning. The questions had to be written in a strict form. The report also gives a very large energy ratio that leaves out the processor’s own energy, so we do not repeat it here.",
+      "evidence_grade": "measured",
+      "public_result": "1,120 of 1,120 typed queries, against 275 of 1,120 for the base model; text logits unchanged."
     },
     {
       "id": "Moissanite-Labs/weft-loom#63",
@@ -4697,7 +5104,9 @@
       "updated_last_24h": true,
       "time_bucket": "older_updated_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The result locates the limit and does not give an efficient way to build the best simplification.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#515",
@@ -4727,7 +5136,9 @@
       "record_comparison_count": 0,
       "related_pr_ids": [
         "Foundation-0/math0#512"
-      ]
+      ],
+      "plain_limits": "It is a candidate that awaits outside review. The argument is written by hand and has not been checked line by line by computer. Our replay covered its algebra and examples only, and older theory may already contain part of it.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#514",
@@ -4754,7 +5165,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It is a candidate that awaits outside review. The links between the computer checks and the theorem are written by hand, and both checking programs come from the same author.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#516",
@@ -4781,7 +5194,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The general statement in three dimensions, posed in the 1950s, is still open. These are partial results under extra conditions, proven by hand and awaiting review.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#513",
@@ -4808,7 +5223,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Nothing here is a new record. The 68 feasibility entries do not show that such codes exist.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/quotient-lp-bounds#53",
@@ -4835,7 +5252,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "None of these limits beats the best published one. Four of them are lower than a well-known table, but a release on 25 December had already gone further.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Moissanite-Labs/kernels#104",
@@ -4862,7 +5281,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "It tested one judge model on synthetic texts, and it rules out this gatekeeper rather than the idea of having one.",
+      "evidence_grade": "measured"
     },
     {
       "id": "Moissanite-Labs/kernels#105",
@@ -4889,7 +5310,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "All scores are low and the texts are synthetic. No version passed the checks we had fixed beforehand, so this is a diagnosis and not a new design.",
+      "evidence_grade": "measured"
     },
     {
       "id": "Moissanite-Labs/kernels#106",
@@ -4916,7 +5339,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "None of the learned gates passed the checks fixed beforehand, and the work stopped before any long texts. The linear test failed its final check too, because it was unsure about one new phrasing. The sentences were synthetic.",
+      "evidence_grade": "measured"
     },
     {
       "id": "Moissanite-Labs/kernels#107",
@@ -4943,7 +5368,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The sentences follow a fixed, simple grammar, and the reader was written by hand. In the trained system the same idea recovered only 6 of 144 cases.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#396",
@@ -4973,7 +5400,9 @@
       "record_comparison_count": 1,
       "related_pr_ids": [
         "Foundation-0/math0#404"
-      ]
+      ],
+      "plain_limits": "It is a lower limit. The true answer lies between 37 and 48, and we have not established that nobody reached 37 before.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#407",
@@ -5003,7 +5432,10 @@
       "record_comparison_count": 11,
       "related_pr_ids": [
         "Foundation-0/math0#401"
-      ]
+      ],
+      "plain_limits": "These are lower limits, and the exact numbers are unknown. The comparison is with the survey as it stood on 27 December.",
+      "evidence_grade": "independent",
+      "public_result": "R(J5,J8) and R(J6,J7) 66→67, R(J5,K8) and R(J5,J9) 69→71, R(J5,K9) 75→76, R(C4,K4,K4) 52→53, R(C4,C4,K4,K4) 87→88. Complete bipartite: R(K3,8) and R(K4,6) 43→50, R(K4,5) 42→50, R(K4,7) 54→62."
     },
     {
       "id": "Foundation-0/math0#414",
@@ -5030,7 +5462,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "independently_checked_witness",
-      "record_comparison_count": 8
+      "record_comparison_count": 8,
+      "plain_limits": "These are lower limits, and the exact lengths are unknown. The comparison is with one table, published by A. Wagner in December 2026.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#385",
@@ -5057,7 +5491,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "independently_checked_witness",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "None of the twelve is proven to be the shortest possible, and the comparison is with tables from 2021.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#409",
@@ -5087,7 +5523,9 @@
       "record_comparison_count": 1,
       "related_pr_ids": [
         "Foundation-0/math0#398"
-      ]
+      ],
+      "plain_limits": "The gains are small, none is proven to be the best possible, and we have not repeated the check ourselves.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#408",
@@ -5117,7 +5555,9 @@
       "record_comparison_count": 1,
       "related_pr_ids": [
         "Foundation-0/math0#417"
-      ]
+      ],
+      "plain_limits": "No list is proven to be the shortest. The comparison is with the final archived version of a public collection.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#405",
@@ -5147,7 +5587,9 @@
       "record_comparison_count": 1,
       "related_pr_ids": [
         "Foundation-0/math0#412"
-      ]
+      ],
+      "plain_limits": "The lists are not proven to be the longest. The authors checked every pair, and we have not repeated that.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#394",
@@ -5177,7 +5619,10 @@
       "record_comparison_count": 1,
       "related_pr_ids": [
         "Foundation-0/math0#402"
-      ]
+      ],
+      "plain_limits": "The limits are not known to be exact. The proof was checked by computer by its authors, and we have not repeated it.",
+      "evidence_grade": "authors",
+      "public_result": "116 lower bounds on K_q(n,R), for example K_21(8,4) 3,288→4,212 and K_17(8,4) 1,464→1,866, from one counting argument with three free coordinates; 64 more for mixed and larger alphabets."
     },
     {
       "id": "Foundation-0/math0#399",
@@ -5207,7 +5652,9 @@
       "record_comparison_count": 1,
       "related_pr_ids": [
         "Foundation-0/math0#403"
-      ]
+      ],
+      "plain_limits": "The true maximum is unknown for all eight sizes.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#411",
@@ -5234,7 +5681,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "named_comparator_candidate",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "The study also lists 35 other entries, but earlier papers already had results at least as good for those, so we do not count them.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#375",
@@ -5261,7 +5710,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "independently_checked_witness",
-      "record_comparison_count": 1
+      "record_comparison_count": 1,
+      "plain_limits": "We do not know whether fewer dots are possible. The smallest number lies somewhere between 12 and 34.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Foundation-0/math0#416",
@@ -5295,7 +5746,10 @@
         "Foundation-0/math0#413",
         "Foundation-0/math0#415",
         "Foundation-0/math0#420"
-      ]
+      ],
+      "plain_limits": "It is not the highest score on the public board, which belongs to a design with heavier checks. How well it works with real, noisy checks has not been tested.",
+      "evidence_grade": "authors",
+      "public_result": "Five exact cyclic CSS codes; [[792,88,19]] with checks of weight 6 stores 88 logical qubits, against 40 for the best earlier code within the same budgets."
     },
     {
       "id": "Foundation-0/math0#388",
@@ -5326,7 +5780,10 @@
       "related_pr_ids": [
         "Foundation-0/math0#400",
         "Foundation-0/math0#410"
-      ]
+      ],
+      "plain_limits": "The number of multiplications is unchanged, and we have not measured whether the recipe is faster on a real chip.",
+      "evidence_grade": "authors",
+      "public_result": "An integer circuit for multiplying two 4×4 skew-symmetric matrices with 22 products and 54 additions; the published 22-product formulas need at least 65 and 59."
     },
     {
       "id": "Foundation-0/math0#382",
@@ -5353,7 +5810,9 @@
       "updated_last_24h": false,
       "time_bucket": "earlier_since_friday",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The thresholds are exact for these sets. Whether some other set has an even larger gap is not known.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#443",
@@ -5383,7 +5842,9 @@
       "record_comparison_count": 0,
       "related_pr_ids": [
         "Foundation-0/math0#465"
-      ]
+      ],
+      "plain_limits": "The counts for nine and ten teams had been announced by others first. The one for twelve teams comes from a single program, with several partial checks.",
+      "evidence_grade": "authors"
     },
     {
       "id": "Foundation-0/math0#517",
@@ -5410,7 +5871,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "This counterexample was first posted by others in a public list of solved conjectures on 27 December. Our study proves it again and extends it to further families, and nobody outside has reviewed that yet. The question also has a second half, which stays open.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Moissanite-Labs/kernels#108",
@@ -5437,7 +5900,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "No version passed the checks fixed beforehand, so the work stopped before any long texts. On new phrasing the repaired gate still stored 32 false facts. The sentences were synthetic.",
+      "evidence_grade": "measured"
     },
     {
       "id": "Foundation-0/math0#518",
@@ -5464,7 +5929,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The general rule from ten dimensions on is still missing, so the problem as they posed it is not solved. In the public list where it is discussed, someone else has announced an argument for a full rule, which nobody has checked yet. Our study has had no outside review either, and the search for earlier work is incomplete.",
+      "evidence_grade": "independent"
     },
     {
       "id": "Moissanite-Labs/kernels#109",
@@ -5491,7 +5958,10 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "Because the checks failed on short texts, no long text was tried. On the fresh set the gain was only 7 of 216 answers. The sentences were synthetic.",
+      "evidence_grade": "measured",
+      "public_result": "Four fixed yes-or-no questions, asked only when a write is proposed, answer 540 of 648 questions at 16K tokens against 466 for the linear probe alone. 65 of the 74 extra answers come from one earlier set. All six targets are met in 4 of 9 seed-by-test cells. No false deletions. Reading speed falls from 7,445 to 5,153 tokens per second."
     },
     {
       "id": "Moissanite-Labs/kernels#110",
@@ -5518,7 +5988,9 @@
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
-      "record_comparison_count": 0
+      "record_comparison_count": 0,
+      "plain_limits": "The study’s own verdict is not to adopt the method. On the long texts the graph never held two competing answers, so the good score says nothing about choosing between them. On texts with later corrections the new memory did worse than the old one, with 121 against 162 of 216. The texts were synthetic.",
+      "evidence_grade": "measured"
     }
   ],
   "editorial_shortlist": [
@@ -5526,7 +5998,7 @@
       "section": "Questions settled",
       "key": "solved",
       "about": "A named question, answered in full.",
-      "pending": "Proposed answers, awaiting review",
+      "pending": "Proposed answers",
       "stories": [
         {
           "title": "Towell’s fourth conjecture",
@@ -5537,7 +6009,9 @@
             "Foundation-0/math0#222",
             "Foundation-0/math0#213",
             "Foundation-0/math0#230"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Sadhu’s Zarankiewicz conjecture, disproved",
@@ -5548,7 +6022,9 @@
             "Foundation-0/math0#390",
             "Foundation-0/math0#381",
             "Foundation-0/math0#384"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Taletskii’s domination question, k = 3",
@@ -5558,7 +6034,9 @@
           "entry_ids": [
             "Foundation-0/math0#352",
             "Foundation-0/math0#367"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Odd-girth covering, fractional form",
@@ -5567,7 +6045,9 @@
           "status": "Accepted upstream, open here",
           "entry_ids": [
             "Foundation-0/math0#357"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Hagihara’s Conjecture 3.3",
@@ -5576,7 +6056,9 @@
           "status": "Candidate, not reviewed outside",
           "entry_ids": [
             "Foundation-0/math0#515"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Huang–Rao Question 5.1",
@@ -5585,16 +6067,20 @@
           "status": "Candidate, not reviewed outside",
           "entry_ids": [
             "Foundation-0/math0#514"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Fang–Huang Question 7.1",
-          "line": "No, by a symmetric graph on 14 points; first posted in a public issue on 27 Dec, proved again and extended here",
+          "line": "No, by a symmetric graph on 14 points, first found by others on 27 Dec and extended here",
           "tier": "candidate",
           "status": "Candidate, not reviewed outside",
           "entry_ids": [
             "Foundation-0/math0#517"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Seven-vertex pivot tournament",
@@ -5603,7 +6089,9 @@
           "status": "Candidate, not reviewed outside",
           "entry_ids": [
             "Foundation-0/math0#507"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Two continuant-period conjectures",
@@ -5612,7 +6100,9 @@
           "status": "Candidate, not reviewed outside",
           "entry_ids": [
             "Foundation-0/math0#364"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         }
       ]
     },
@@ -5620,7 +6110,7 @@
       "section": "New theorems",
       "key": "theorems",
       "about": "A general statement with a proof.",
-      "pending": "Proposed theorems, awaiting review",
+      "pending": "Proposed theorems",
       "stories": [
         {
           "title": "Shortest quantum check schedule",
@@ -5629,7 +6119,9 @@
           "status": "Proved, replayed, merged",
           "entry_ids": [
             "Foundation-0/math0#450"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Multicolour Lubell theorem",
@@ -5639,7 +6131,9 @@
           "entry_ids": [
             "Foundation-0/math0#449",
             "Foundation-0/math0#439"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Integer 4 × 4 multiplication obstruction",
@@ -5648,7 +6142,9 @@
           "status": "Proved by exhaustive search, merged",
           "entry_ids": [
             "Foundation-0/math0#440"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Walsh rounding classification",
@@ -5657,7 +6153,9 @@
           "status": "Proved, replayed, merged",
           "entry_ids": [
             "Foundation-0/math0#378"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Character-table gluing",
@@ -5666,7 +6164,9 @@
           "status": "Proved, replayed, merged",
           "entry_ids": [
             "Foundation-0/math0#379"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Blind spots of periodic screening",
@@ -5676,7 +6176,9 @@
           "entry_ids": [
             "Foundation-0/verge#41",
             "Foundation-0/verge#40"
-          ]
+          ],
+          "scope": "Cosine model",
+          "link": "Proof"
         },
         {
           "title": "Sums without repetition",
@@ -5685,7 +6187,9 @@
           "status": "Proved in Lean by its authors, merged",
           "entry_ids": [
             "Foundation-0/math0#382"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Kneser–Poulsen union inequality",
@@ -5694,7 +6198,9 @@
           "status": "Candidate with extra hypotheses",
           "entry_ids": [
             "Foundation-0/math0#516"
-          ]
+          ],
+          "scope": "Under extra hypotheses",
+          "link": "Proof"
         },
         {
           "title": "Jung–Lew rigidity, dimensions 2 to 8",
@@ -5703,7 +6209,9 @@
           "status": "Candidate, problem not solved in full",
           "entry_ids": [
             "Foundation-0/math0#518"
-          ]
+          ],
+          "scope": "Partial answer",
+          "link": "Proof"
         },
         {
           "title": "Hagihara’s Example 3.7",
@@ -5712,7 +6220,9 @@
           "status": "Candidate, not reviewed outside",
           "entry_ids": [
             "Foundation-0/math0#511"
-          ]
+          ],
+          "scope": "One sequence",
+          "link": "Proof"
         },
         {
           "title": "Mixed-characteristic tensor lifting",
@@ -5724,7 +6234,9 @@
             "Foundation-0/math0#430",
             "Foundation-0/math0#435",
             "Foundation-0/math0#438"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         },
         {
           "title": "Exact tensor ranks",
@@ -5734,24 +6246,28 @@
           "entry_ids": [
             "Foundation-0/math0#493",
             "Foundation-0/math0#494"
-          ]
+          ],
+          "scope": "",
+          "link": "Proof"
         }
       ]
     },
     {
       "section": "Records broken",
       "key": "records",
-      "about": "A figure, before and after, against a named source.",
+      "about": "Before and after, against a named earlier value.",
       "stories": [
         {
           "title": "Zeta zeros, simple or double",
-          "line": "Zeros proven simple or double, assuming RH; first in the public challenge on 26 Dec, third by 30 Dec",
+          "line": "Zeros proven simple or double; the best figure on 26 Dec, third by 30 Dec",
           "tier": "external",
           "status": "External record, since overtaken",
           "entry_ids": [
             "Foundation-0/math0#349"
           ],
-          "figure": "97.678711% → 97.678944%"
+          "figure": "97.678711% → 97.678944%",
+          "scope": "Assumes the Riemann hypothesis",
+          "link": "Proof"
         },
         {
           "title": "Girth-seven graph of degree 20",
@@ -5761,7 +6277,9 @@
           "entry_ids": [
             "Foundation-0/math0#478"
           ],
-          "figure": "14,232 → 14,204 vertices"
+          "figure": "14,232 → 14,204 vertices",
+          "scope": "",
+          "link": "Data"
         },
         {
           "title": "Sidon–Ramsey number SR(13)",
@@ -5771,7 +6289,9 @@
           "entry_ids": [
             "Foundation-0/math0#486"
           ],
-          "figure": "175 → 180"
+          "figure": "175 → 180",
+          "scope": "",
+          "link": "Data"
         },
         {
           "title": "Ramsey R(C₄, C₄, C₄, K₄)",
@@ -5782,7 +6302,9 @@
             "Foundation-0/math0#396",
             "Foundation-0/math0#407"
           ],
-          "figure": "34 → 37"
+          "figure": "34 → 37",
+          "scope": "",
+          "link": "Data"
         },
         {
           "title": "Van der Waerden W(3,3,4,4,4)",
@@ -5792,7 +6314,9 @@
           "entry_ids": [
             "Foundation-0/math0#414"
           ],
-          "figure": "297 → 428"
+          "figure": "297 → 428",
+          "scope": "",
+          "link": "Data"
         },
         {
           "title": "Covering design C(20, 8, 6)",
@@ -5802,7 +6326,9 @@
           "entry_ids": [
             "Foundation-0/math0#408"
           ],
-          "figure": "1,979 → 1,644 blocks"
+          "figure": "1,979 → 1,644 blocks",
+          "scope": "",
+          "link": "Data"
         },
         {
           "title": "Ruler with 20 marks, distances ≤ 3 times",
@@ -5812,7 +6338,9 @@
           "entry_ids": [
             "Foundation-0/math0#385"
           ],
-          "figure": "Length 116 → 94"
+          "figure": "Length 116 → 94",
+          "scope": "",
+          "link": "Data"
         },
         {
           "title": "Line-all-even set in space",
@@ -5822,7 +6350,9 @@
           "entry_ids": [
             "Foundation-0/math0#375"
           ],
-          "figure": "36 → 34 points"
+          "figure": "36 → 34 points",
+          "scope": "",
+          "link": "Data"
         },
         {
           "title": "10-bit quantum adder",
@@ -5833,52 +6363,62 @@
             "Foundation-0/math0#498",
             "Foundation-0/math0#499"
           ],
-          "figure": "131 → 79 T gates"
+          "figure": "131 → 79 T gates",
+          "scope": "Provisional",
+          "link": "Study"
         },
         {
           "title": "Quantum storage, 792 bits, weight-6 checks",
-          "line": "Against the QEC Challenge, 27 Dec; not the top score",
+          "line": "Against the QEC Challenge, 27 Dec; heavier designs score higher",
           "tier": "table",
           "status": "Checked by its authors",
           "entry_ids": [
             "Foundation-0/math0#416"
           ],
-          "figure": "40 → 88 protected bits"
+          "figure": "40 → 88 protected bits",
+          "scope": "Provisional",
+          "link": "Study"
         },
         {
           "title": "Walks on the kagome lattice",
-          "line": "Growth constant, against the best earlier bound located, 30 Dec",
+          "line": "Growth constant, against the best earlier bound we found, 30 Dec",
           "tier": "table",
           "status": "Checked by its authors",
           "entry_ids": [
             "Foundation-0/math0#505"
           ],
-          "figure": "≤ 2.56745 → ≤ 2.56542"
+          "figure": "≤ 2.56745 → ≤ 2.56542",
+          "scope": "Provisional",
+          "link": "Study"
         },
         {
           "title": "Integer 16 × 18 × 23 multiplication",
-          "line": "Against an audited catalogue, 29 Dec",
+          "line": "Against the best listed formula, 29 Dec",
           "tier": "table",
           "status": "Checked by its authors, speed not measured",
           "entry_ids": [
             "Foundation-0/math0#461",
             "Foundation-0/math0#490"
           ],
-          "figure": "3,878 → 3,780 products"
+          "figure": "3,878 → 3,780 products",
+          "scope": "Provisional",
+          "link": "Study"
         },
         {
           "title": "Four-symbol code table",
-          "line": "Upper limits on distance, 15 of them beyond our earlier study, 30 Dec",
+          "line": "Upper limits on distance, 30 Dec",
           "tier": "table",
           "status": "Provisional, priority not settled",
           "entry_ids": [
             "Foundation-0/quotient-lp-bounds#51"
           ],
-          "figure": "127 ceilings lowered"
+          "figure": "127 ceilings lowered",
+          "scope": "Provisional",
+          "link": "Study"
         },
         {
           "title": "One-way network, 3 links, 6 hops",
-          "line": "Against Quantavane’s vertex-symmetric list, 29 Dec; our own 360 came hours earlier",
+          "line": "Against Quantavane’s vertex-symmetric list, 29 Dec; our own 360 stood for an hour",
           "tier": "witness",
           "status": "Witness checked, not proven largest",
           "entry_ids": [
@@ -5886,7 +6426,9 @@
             "Foundation-0/math0#471"
           ],
           "source_url": "https://github.com/Foundation-0/math0/blob/2cdcd754510a5c5878a9212fe434c87440e8dbdf/studies/cayley-degree-diameter-and-cages-wave2/results/interconnects/d_3_6.json",
-          "figure": "336 → 432 computers"
+          "figure": "336 → 432 computers",
+          "scope": "",
+          "link": "Data"
         }
       ]
     },
@@ -5914,7 +6456,9 @@
             "Moissanite-Labs/kernels#108",
             "Moissanite-Labs/kernels#109",
             "Moissanite-Labs/kernels#110"
-          ]
+          ],
+          "scope": "Synthetic text",
+          "link": "Study"
         },
         {
           "title": "Exact graph answers beside a 1.7B model",
@@ -5923,7 +6467,9 @@
           "status": "Measured, typed queries only",
           "entry_ids": [
             "Moissanite-Labs/weft-loom#95"
-          ]
+          ],
+          "scope": "Typed queries only",
+          "link": "Study"
         },
         {
           "title": "Rounding laws of Apple silicon",
@@ -5935,7 +6481,9 @@
             "Foundation-0/silic0n#20",
             "Foundation-0/silic0n#21",
             "Foundation-0/silic0n#23"
-          ]
+          ],
+          "scope": "Exact model, matched on one device",
+          "link": "Study"
         },
         {
           "title": "Bounces inside a charged black hole",
@@ -5945,7 +6493,9 @@
           "entry_ids": [
             "Foundation-0/continuum#102",
             "Foundation-0/continuum#106"
-          ]
+          ],
+          "scope": "Simulation",
+          "link": "Study"
         },
         {
           "title": "Triple outages on a power grid",
@@ -5954,7 +6504,9 @@
           "status": "Simulated, 500-bus linear model",
           "entry_ids": [
             "aska-physical/works#49"
-          ]
+          ],
+          "scope": "Simulated 500-bus linear model",
+          "link": "Study"
         }
       ]
     }
