@@ -4,7 +4,7 @@ Last week of 2026 breakthrough tracker.
 
 ## Website
 
-https://foundation-0.github.io/eoy26/ explains all 199 entries for readers without a technical background, with an interactive picture for each one.
+https://foundation-0.github.io/eoy26/ explains all 202 entries for readers without a technical background, with an interactive picture for each one.
 
 The site is in [docs](docs). It is plain HTML, CSS and JavaScript with no build step, and it shows the snapshot below. To see it locally, run `python3 -m http.server` inside `docs`.
 
@@ -19,7 +19,7 @@ The site is in [docs](docs). It is plain HTML, CSS and JavaScript with no build 
 ## Research data snapshot
 
 <!-- snapshot:start (written by tools/sync.py) -->
-December 25, 00:00 CT through December 30, 17:55 CT (2026-12-30T23:55:33Z). 199 curated entries (49 merged, 150 open); 69 first posted in the latest 24 hours. Since the previous snapshot: 2 new research PRs, 0 older entries newly curated and 1 existing entries updated. 113 named record-comparison rows, not 113 independently confirmed world records.
+December 25, 00:00 CT through December 30, 18:53 CT (2026-12-31T00:53:04Z). 202 curated entries (49 merged, 153 open); 67 first posted in the latest 24 hours. Since the previous snapshot: 3 new research PRs, 0 older entries newly curated and 1 existing entries updated. 113 named record-comparison rows, not 113 independently confirmed world records.
 <!-- snapshot:end -->
 
 - [Changes since previous snapshot](data/breakthroughs-since-previous.md)

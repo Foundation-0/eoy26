@@ -1,4 +1,4 @@
-// Explorable pictures: teams that must meet, discs, spacing, rulers, tickets, loops and level tables.
+// Explorable pictures: teams that must meet, discs, spacing, rulers, tickets, loops, webs of bars and level tables.
 {
   const comb = (n, k) => { const out = [], go = (a, i) => { if (a.length === k) out.push(a); else for (let j = i; j < n; j++) go([...a, j], j + 1); }; go([], 0); return out; };
   const seat = (i, n, r = 82, x = 100, y = 100) => [x + r * Math.sin(i / n * 6.2832), y - r * Math.cos(i / n * 6.2832)];
@@ -82,6 +82,22 @@
     draw: s => { if (s.a.length !== s.k) { s.a = pairUp(s.k); s.b = pairUp(s.k); } const m = s.m = layOut([...s.a, ...s.b]), L = i => seat(i, 14, 74, 88, 100), Q = i => seat(i % 7, 7, i < 7 ? 84 : 46, 268, 104), both = (f, g) => s.a.map(e => li(...f(g(e[0])), ...f(g(e[1])), C, 5)).join('') + s.b.map(e => li(...f(g(e[0])), ...f(g(e[1])), H, 2.5)).join('');
       return FRAME.map(e => li(...Q(e[0]), ...Q(e[1]), '#3a4663', 1.5)).join('') + both(L, i => i) + both(Q, i => m.at[i]) + range(14).map(i => ci(...L(i), 5, I) + ci(...Q(m.at[i]), 5, I)).join(''); },
     say: s => `The links form ${s.m.rings || 'no'} ring${s.m.rings === 1 ? '' : 's'} and ${s.m.paths || 'no'} path${s.m.paths === 1 ? '' : 's'}, and every one of them lies on an edge of the prism. This works for any two sets, and there are 2,390,480 sets to choose from.`
+  };
+
+  // ---------- rigid: joints in three groups, a bar between every two joints from different groups ----------
+  const two = n => n * (n - 1) / 2;
+  const webCheck = (t, d) => { // exact for groups of two or more and 2 to 8 dimensions (math0 #518, Theorem B)
+    const n = t.reduce((a, b) => a + b), bars = two(n) - t.reduce((a, b) => a + two(b), 0), need = n > d ? d * n - two(d + 1) : two(n);
+    const pair = [[0, 1], [0, 2], [1, 2]].every(([i, j]) => { const e = d + t[i] + t[j] - n; return e < 1 || t[i] + t[j] >= two(e + 2); });
+    return { bars, need, count: n > d + 1 && bars >= need, pair, odd: d === 8 && [...t].sort((a, b) => b - a).join() === '10,6,4' };
+  };
+  V.rigid = {
+    hint: 'Change the groups or the dimension. The start shows the one exception.', check: webCheck,
+    init: () => ({ a: 10, b: 6, c: 4, d: 8 }),
+    ctl: () => [R('a', 'First group', 2, 12), R('b', 'Second group', 2, 12), R('c', 'Third group', 2, 12), R('d', 'Dimensions', 2, 8)],
+    draw: s => { const t = [s.a, s.b, s.c], w = s.w = webCheck(t, s.d), stiff = w.count && w.pair && !w.odd, at = t.map((n, g) => range(n).map(i => { const q = [0, 2.0944, 4.18879][g] + (i - (n - 1) / 2) * Math.min(.17, 1.5 / n); return [180 + 150 * Math.sin(q), 100 - 86 * Math.cos(q)]; }));
+      return [[0, 1], [0, 2], [1, 2]].flatMap(([g, h]) => at[g].flatMap(p => at[h].map(q => li(...p, ...q, stiff ? C : H, .7, 'opacity=".5"')))).join('') + at.flatMap((g, i) => g.map(p => ci(...p, 4.5, [C, I, H][i]))).join(''); },
+    say: s => { const w = s.w, x = `${w.bars} bars, and ${w.need} are needed in ${s.d} dimensions. `; return x + (w.odd ? 'The count is exact and every pair of groups passes, yet the web bends. It is the only basic exception up to eight dimensions.' : !w.count ? 'There are too few, so the web bends.' : !w.pair ? 'There are enough, but two of the groups have too few joints between them, so the web bends.' : 'Every pair of groups passes too, so the web is stiff.'); }
   };
 
   // ---------- evenlines: the 34-point set ----------
