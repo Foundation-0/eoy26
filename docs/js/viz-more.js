@@ -1,4 +1,4 @@
-// Explorable pictures: teams that must meet, discs, spacing, rulers, tickets, loops, webs of bars and level tables.
+// Explorable pictures: teams that must meet, discs, spacing, rulers, tickets, loops, webs of bars, level tables, runners, equal angles, octonions, rounding and friends.
 {
   const comb = (n, k) => { const out = [], go = (a, i) => { if (a.length === k) out.push(a); else for (let j = i; j < n; j++) go([...a, j], j + 1); }; go([], 0); return out; };
   const seat = (i, n, r = 82, x = 100, y = 100) => [x + r * Math.sin(i / n * 6.2832), y - r * Math.cos(i / n * 6.2832)];
@@ -130,5 +130,65 @@
     draw: s => { const pts = [0, 0, 0]; GAME.forEach(([a, b], i) => { pts[a] += [3, 1, 0][s.r[i]]; pts[b] += [0, 1, 3][s.r[i]]; }); s.p = pts; return GAME.map(([a, b], i) => { const x = 10 + (i % 2) * 116, y = 12 + Math.floor(i / 2) * 60; return `<g ${key(i)} data-n="${'ABC'[a]} at home to ${'ABC'[b]}">${re(x, y, 108, 50, Z, `rx="5" stroke="${G}"`)}${tx(x + 54, y + 20, 'ABC'[a] + ' v ' + 'ABC'[b], 'middle', I, 14)}${tx(x + 54, y + 39, [`${'ABC'[a]} wins`, 'draw', `${'ABC'[b]} wins`][s.r[i]], 'middle', s.r[i] === 1 ? M : C, 13)}</g>`; }).join('') + pts.map((v, i) => tx(256, 47 + i * 60, 'ABC'[i], 'middle', M, 14) + re(272, 34 + i * 60, v * 5.4, 16, new Set(pts).size === 1 ? '#fff' : C) + tx(278 + v * 5.4, 47 + i * 60, v, 'start', I, 14)).join(''); },
     tap: (s, k) => { s.r[k] = (s.r[k] + 1) % 3; },
     say: s => (new Set(s.p).size === 1 ? 'All three teams finish level.' : 'Not level yet.') + ' Of the 729 possible seasons for three teams, 27 end level.'
+  };
+
+  // ---------- runner: one stands still, the others lap a round track ----------
+  const PACE = [['1, 2, 3, 4', [1, 2, 3, 4], '1/5'], ['1, 3, 4, 5', [1, 3, 4, 5], '2/9'], ['1, 4, 5, 9', [1, 4, 5, 9], '3/13'], ['1, 7, 8, 9', [1, 7, 8, 9], '4/17']];
+  const gapAt = (v, t) => Math.min(...v.map(q => Math.abs(q * t - Math.round(q * t))));
+  const alone = v => v.flatMap((a, i) => v.slice(i).flatMap(b => [a + b, Math.abs(a - b)])).filter(m => m).flatMap(m => range(m).map(k => k / m)).reduce((a, t) => gapAt(v, t) > a[1] + 1e-9 ? [t, gapAt(v, t)] : a, [0, 0]);
+  V.runner = {
+    hint: 'Start the race, or go straight to the loneliest moment.', best: v => alone(v)[1], sets: PACE,
+    init: () => ({ v: 0, t: 90, play: false }),
+    ctl: () => [P('v', 'Speeds', PACE.map((q, i) => [i, q[0]])), R('t', 'Time', 0, 1000, 1, x => (x / 1000).toFixed(2)), Play('Run', 'Pause'), B('Loneliest moment', s => { s.play = false; s.t = alone(PACE[s.v][1])[0] * 1000; })],
+    tick: (s, dt) => { s.t = (s.t + dt * 45) % 1000; },
+    draw: s => { const v = PACE[s.v][1], t = s.t / 1000, g = s.g = gapAt(v, t), at = (f, r = 78) => [180 + r * Math.sin(f * 6.2832), 100 - r * Math.cos(f * 6.2832)], [a, b] = [at(-g), at(g)];
+      return ci(180, 100, 78, 'none', `stroke="${G}" stroke-width="14"`) + (g > .001 ? `<path d="M${f1(a[0])} ${f1(a[1])}A78 78 0 ${g > .25 ? 1 : 0} 1 ${f1(b[0])} ${f1(b[1])}" fill="none" stroke="${H}" stroke-width="14" opacity=".45"/>` : '') + v.map(q => { const [x, y] = at(q * t); return glow(x, y, 6, C) + tx(...at(q * t, 54), q, 'middle', M, 13); }).join('') + glow(...at(0), 7, '#fff'); },
+    say: s => `The nearest runner is ${s.g.toFixed(3)} of a lap from the one standing still. The best these speeds ever allow is ${PACE[s.v][2]}. The four sets give 1/5, 2/9, 3/13 and 4/17, a ladder that climbs towards 1/4.`
+  };
+
+  // ---------- equi: six lines in space, every two at the same angle ----------
+  const PHI = (1 + Math.sqrt(5)) / 2, SIX = [[0, 1, PHI], [0, -1, PHI], [1, PHI, 0], [-1, PHI, 0], [PHI, 0, 1], [PHI, 0, -1]].map(q => q.map(x => x / Math.hypot(1, PHI)));
+  V.equi = {
+    hint: 'Add lines one at a time and turn them round.', lines: SIX,
+    init: () => ({ n: 6, r: 24, play: false }),
+    ctl: () => [R('n', 'Lines', 2, 6), R('r', 'Turn', 0, 360, 1, x => Math.round(x) + '°'), Play('Spin', 'Pause')],
+    tick: (s, dt) => { s.r = (s.r + dt * 40) % 360; },
+    draw: s => { const a = s.r * Math.PI / 180, c = Math.cos(a), n = Math.sin(a), q = SIX.slice(0, s.n).map(([x, y, z]) => { const X = x * c + z * n, Z = z * c - x * n; return [X, y * .94 - Z * .34, Z * .94 + y * .34]; });
+      return ci(180, 100, 88, 'none', `stroke="${G}"`) + q.flatMap(([x, y, z]) => [[x, y, z], [-x, -y, -z]]).sort((a, b) => a[2] - b[2]).map(([x, y, z]) => li(180, 100, 180 + 88 * x, 100 - 88 * y, z > 0 ? C : M, z > 0 ? 3 : 1.6, `opacity="${f1(.65 + z * .35)}"`) + (z > 0 ? glow(180 + 88 * x, 100 - 88 * y, 4, '#fff') : ci(180 + 88 * x, 100 - 88 * y, 3, M))).join(''); },
+    say: s => (s.n > 2 ? `Every two of these ${s.n} lines cross at the same angle, 63.4°.` : 'These two lines cross at 63.4°.') + (s.n === 6 ? ' Six is the most that ordinary space allows.' : ' There is room for more.')
+  };
+
+  // ---------- fano: multiplying octonions, where brackets matter ----------
+  const UNIT = [[70, 178], [290, 178], [180, 18], [180, 178], [235, 96], [180, 124], [125, 96]], TRIO = [[1, 2, 4], [2, 3, 5], [3, 4, 6], [4, 5, 7], [5, 6, 1], [6, 7, 2], [7, 1, 3]];
+  const times = (a, b) => { const g = a[0] * b[0]; if (!a[1]) return [g, b[1]]; if (!b[1]) return [g, a[1]]; if (a[1] === b[1]) return [-g, 0]; const t = TRIO.find(q => q.includes(a[1]) && q.includes(b[1])), i = t.indexOf(a[1]); return t[(i + 1) % 3] === b[1] ? [g, t[(i + 2) % 3]] : [-g, t[(i + 1) % 3]]; };
+  const name = q => (q[0] < 0 ? '−' : '') + (q[1] ? 'e' + '₁₂₃₄₅₆₇'[q[1] - 1] : '1');
+  V.fano = {
+    hint: 'Tap three points to choose what is multiplied.', times,
+    init: () => ({ q: [1, 2, 3] }), ctl: () => [B('Swap the first two', s => { s.q = [s.q[1], s.q[0], s.q[2]]; })],
+    draw: s => TRIO.map(t => { const on = t.filter(i => s.q.includes(i)).length > 1, w = `stroke="${on ? C : '#3a4663'}" stroke-width="${on ? 3 : 1.6}"`, p = t.map(i => UNIT[i - 1]); if (t.join() === '4,5,7') return `<ellipse cx="180" cy="124" rx="63" ry="55" fill="none" ${w}/>`; const [a, b] = [[0, 1], [0, 2], [1, 2]].map(([i, j]) => [p[i], p[j]]).sort((x, y) => Math.hypot(y[0][0] - y[1][0], y[0][1] - y[1][1]) - Math.hypot(x[0][0] - x[1][0], x[0][1] - x[1][1]))[0]; return li(...a, ...b, on ? C : '#3a4663', on ? 3 : 1.6); }).join('')
+      + UNIT.map(([x, y], i) => { const k = s.q.indexOf(i + 1); return `<g ${key(i + 1)} data-n="${name([1, i + 1])}">${ci(x, y, 14, Z, `stroke="${k < 0 ? M : H}" stroke-width="${k < 0 ? 1.2 : 2.6}"`)}${tx(x, y + 5, name([1, i + 1]), 'middle', I, 13)}</g>`; }).join(''),
+    tap: (s, k) => { s.q = [...s.q.slice(1), +k]; },
+    say: s => { const [a, b, c] = s.q.map(i => [1, i]), l = times(times(a, b), c), r = times(a, times(b, c)), n = [a, b, c].map(name); return `(${n[0]}${n[1]})${n[2]} = ${name(l)}, and ${n[0]}(${n[1]}${n[2]}) = ${name(r)}. ` + (name(l) === name(r) ? 'Here the brackets make no difference.' : 'Moving the brackets flips the sign.'); }
+  };
+
+  // ---------- order: sums that forget the order of their terms ----------
+  const LISTS = [['5, 6, 7, 18', [[18, 5], [6, 5, 7, 5]], 1], ['1, 3', [[1, 1, 1, 3, 3], [1, 1, 3, 1, 3]], 1], ['3, 5', [[3, 5], [5, 3]], 0]];
+  const plus = (x, a) => { const y = x + a; return y <= 0 || y % 2 === 0 ? y : (y - 1) % 4 === 0 ? y - 1 : y + 1; }; // even steps above the line, ties to the multiple of four
+  V.order = {
+    hint: 'Move the starting point and compare where the two lists end.', plus, lists: LISTS,
+    init: () => ({ i: 0, x: -9 }), ctl: () => [P('i', 'Numbers', LISTS.map((q, i) => [i, q[0]])), R('x', 'Start', -26, 4, 1, x => String(x).replace('-', '−'))],
+    draw: s => { const X = v => 24 + (v + 28) * 5.2, L = LISTS[s.i][1]; s.e = []; return range(65).map(i => i - 28).filter(v => v <= 0 || v % 2 === 0).map(v => li(X(v), 96, X(v), 104, v ? '#3a4663' : I, v ? 1 : 2)).join('') + li(X(0), 24, X(0), 180, G, 1, 'stroke-dasharray="3 3"') + tx(X(0) - 6, 194, 'every whole number', 'end', M, 12) + tx(X(0) + 6, 194, 'even numbers only', 'start', M, 12)
+      + L.map((q, j) => { let v = s.x + (s.x > 0 && s.x % 2 ? 1 : 0), o = ''; const y = j ? 150 : 50; q.forEach(a => { const w = plus(v, a); o += `<path d="M${f1(X(v))} ${y}Q${f1((X(v) + X(w)) / 2)} ${y + (j ? 30 : -30)} ${f1(X(w))} ${y}" fill="none" stroke="${j ? H : C}" stroke-width="2.4"/>` + ci(X(w), y, 3.4, j ? H : C); v = w; }); s.e.push(v); return o + glow(X(s.x), y, 4, '#fff') + tx(24, j ? 128 : 16, q.join(' + '), 'start', j ? H : C, 13); }).join(''); },
+    say: s => { const q = LISTS[s.i]; return `Starting at ${s.x < 0 ? '−' + -s.x : s.x}, one list ends at ${s.e[0]} and the other at ${s.e[1]}. `.replace(/ -/g, ' −') + (q[2] ? 'They agree from every start, so nobody can tell afterwards which list was added.' : 'For these two numbers, no two lists agree from every start.'); }
+  };
+
+  // ---------- views: how many different sets of friends ----------
+  const TIES = [[0, 1], [0, 2], [1, 3], [2, 3, 4], [4], [0, 5], [3, 5], [1, 2, 5], [0, 1], [2, 4], [], [4], [1, 3, 5], [2, 3, 4], [0, 2]];
+  V.views = {
+    hint: 'Choose more dots in the upper row and count the kinds below.', kinds: n => new Set(TIES.map(t => t.filter(i => i < n).join())).size,
+    init: () => ({ n: 4 }), ctl: () => [R('n', 'Chosen dots', 1, 6)],
+    draw: s => { const A = i => 60 + i * 48, X = i => 26 + i * 22, sees = TIES.map(t => t.filter(i => i < s.n)), kinds = [...new Set(sees.map(t => t.join()))]; s.k = kinds.length;
+      return sees.map((t, j) => t.map(i => li(A(i), 44, X(j), 138, '#4a5878', 1.3)).join('')).join('') + range(6).map(i => i < s.n ? glow(A(i), 44, 7, C) : ci(A(i), 44, 5, G)).join('') + sees.map((t, j) => ci(X(j), 138, 7, t.length ? I : '#3a4663') + tx(X(j), 168, String.fromCharCode(65 + kinds.indexOf(t.join())), 'middle', H, 13)).join(''); },
+    say: s => `Seen from ${s.n} chosen dot${s.n > 1 ? 's' : ''}, the 15 dots below fall into ${s.k} kinds, marked by letter. With no rule on the friendships there could be ${2 ** s.n}.`
   };
 }
