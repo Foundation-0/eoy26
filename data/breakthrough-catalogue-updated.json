@@ -6245,9 +6245,9 @@
       "id": "Moissanite-Labs/kernels#111",
       "category": "prototype",
       "title": "Tree decoding from the text’s own repetitions",
-      "result": "A 4B model at 4 bits on a laptop RTX 3080, 24 prompts: 41.66 against 35.30 tokens per second for plain decoding (1.18×), and 1.03× the strongest simple lookup. On code 75.45 against 35.39 tokens per second (2.13×; 1.21× the strongest lookup) at 0.958 against 2.186 board joules per token. All 70,590 compared tokens were identical. Retrieval prompts ran slower (33.73 against 35.10), and fresh prose took 3.5% longer.",
-      "evidence": "Read the pinned report. File digests match, and the headline ratios were recomputed from the shipped table. The supplied GPU checker could not run as shipped, because it expects a tokenizer package and release files that are not in the bundle; the GPU runs were not repeated.",
-      "limits": "One model, one laptop GPU, 24 prompts. Decoding time only, without reading the prompt. Fresh prose misses the study’s own 1% limit, so the method stays off by default. Not a general inference record.",
+      "result": "A 4B model at 4 bits on a laptop RTX 3080, 24 prompts. In the only pass where every method used the same runtime, drafting from an index of the text gave 36.42 tokens per second overall, against 35.38 for plain decoding, 40.33 for a four-token lookup and 37.92 for an eight-token lookup. On code it gave 58.54, against 35.41 plain and 62.50 for the eight-token lookup. A follow-up pass tuned the runtime of the index method alone and reached 41.66 overall and 75.45 on code; the other methods were not tuned, so no speedup over them is established. The study reports identical tokens for every method.",
+      "evidence": "Read the pinned report and the per-task table, and recomputed the rates of both passes from it. The shipped script confirms that only the tree runtime was tuned in the follow-up. The GPU evidence cannot be audited from the shipped files: the raw runs and the checksum manifest that the supplied checker needs are missing. Token identity, energy and sampling therefore rest on the authors’ stored summaries. The GPU runs were not repeated.",
+      "limits": "One model, one laptop GPU, 24 prompts. Decoding time only, without reading the prompt. In the same-runtime pass the index method is slower than both lookups overall, and slower than plain decoding on retrieval (31.43 against 35.32), structured mathematics (32.95 against 35.25) and fresh prose (33.66 against 35.70). The four-token lookup always ran last and was not in the original plan. The lookups search only the prompt, while the index also covers the generated text. It misses the study’s own 1% limit on fresh prose in both passes and stays off by default.",
       "pr_url": "https://github.com/Moissanite-Labs/kernels/pull/111",
       "repository": "Moissanite-Labs/kernels",
       "pr_number": 111,
@@ -6260,14 +6260,14 @@
       "merge_commit_sha": null,
       "author": "ahrazzle",
       "source_url": "https://github.com/Moissanite-Labs/kernels/blob/b2d8b618f73b7f1fbe94f105cc84edb251910574/studies/dawg-tree-lut4-decode/README.md",
-      "publication_note": "Scoped experiment; always give the slower cases with the gain.",
+      "publication_note": "Author-side correction, 31 December: a source review posted at 09:08:54 UTC, 21 seconds after the cutoff, asked for changes because the headline pass compares a tuned tree runtime with untuned baselines, and because the GPU evidence is not shipped. Do not quote 1.18×, 2.13×, 1.21×, 1.10× or 1.03× as established gains; lead with the same-runtime pass. Entry counts, dates and cutoff are unchanged.",
       "first_posted_last_24h": true,
       "merged_last_24h": false,
       "updated_last_24h": true,
       "time_bucket": "new_last_24h",
       "record_status": "not_a_record_claim",
       "record_comparison_count": 0,
-      "plain_limits": "These speeds are for one model on one laptop, with 24 prompts, and leave out the time needed to read the prompt. Retrieval and fresh prose became slightly slower, so the authors leave the method switched off by default. We recomputed the ratios from the published table and did not repeat the runs.",
+      "plain_limits": "One model on one laptop, with 24 prompts, leaving out the time needed to read the prompt. The higher speed came after tuning only the new method, so it is not a fair comparison with the others. Identical output is the authors’ report; the raw runs are not public. We recomputed the speeds from the published table and did not repeat the runs.",
       "evidence_grade": "measured"
     },
     {
@@ -6939,10 +6939,10 @@
           "link": "Study"
         },
         {
-          "title": "Faster code from a 4B model",
-          "line": "75 tokens a second on code, up from 35, with identical output; slightly slower on retrieval and fresh prose",
+          "title": "Guessing code ahead, 4B model",
+          "line": "58.5 tokens a second on code against 35.4 plain, but a simpler lookup reached 62.5. Tuning the new method alone gave 75.4; no fair rematch yet",
           "tier": "measured",
-          "status": "Measured on one laptop, off by default",
+          "status": "Measured on one laptop, off by default; no gain over simple lookup established",
           "entry_ids": [
             "Moissanite-Labs/kernels#111"
           ],
