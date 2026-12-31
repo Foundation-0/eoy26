@@ -174,12 +174,13 @@
   // ---------- order: sums that forget the order of their terms ----------
   const LISTS = [['5, 6, 7, 18', [[18, 5], [6, 5, 7, 5]], 1], ['1, 3', [[1, 1, 1, 3, 3], [1, 1, 3, 1, 3]], 1], ['3, 5', [[3, 5], [5, 3]], 0]];
   const plus = (x, a) => { const y = x + a; return y <= 0 || y % 2 === 0 ? y : (y - 1) % 4 === 0 ? y - 1 : y + 1; }; // even steps above the line, ties to the multiple of four
+  const from = n => n > 0 ? 2 * n : n; // slider position to a start that can be stored: …, −1, 0, 2, 4
   V.order = {
-    hint: 'Move the starting point and compare where the two lists end.', plus, lists: LISTS,
-    init: () => ({ i: 0, x: -9 }), ctl: () => [P('i', 'Numbers', LISTS.map((q, i) => [i, q[0]])), R('x', 'Start', -26, 4, 1, x => String(x).replace('-', '−'))],
-    draw: s => { const X = v => 24 + (v + 28) * 5.2, L = LISTS[s.i][1]; s.e = []; return range(65).map(i => i - 28).filter(v => v <= 0 || v % 2 === 0).map(v => li(X(v), 96, X(v), 104, v ? '#3a4663' : I, v ? 1 : 2)).join('') + li(X(0), 24, X(0), 180, G, 1, 'stroke-dasharray="3 3"') + tx(X(0) - 6, 194, 'every whole number', 'end', M, 12) + tx(X(0) + 6, 194, 'even numbers only', 'start', M, 12)
-      + L.map((q, j) => { let v = s.x + (s.x > 0 && s.x % 2 ? 1 : 0), o = ''; const y = j ? 150 : 50; q.forEach(a => { const w = plus(v, a); o += `<path d="M${f1(X(v))} ${y}Q${f1((X(v) + X(w)) / 2)} ${y + (j ? 30 : -30)} ${f1(X(w))} ${y}" fill="none" stroke="${j ? H : C}" stroke-width="2.4"/>` + ci(X(w), y, 3.4, j ? H : C); v = w; }); s.e.push(v); return o + glow(X(s.x), y, 4, '#fff') + tx(24, j ? 128 : 16, q.join(' + '), 'start', j ? H : C, 13); }).join(''); },
-    say: s => { const q = LISTS[s.i]; return `Starting at ${s.x < 0 ? '−' + -s.x : s.x}, one list ends at ${s.e[0]} and the other at ${s.e[1]}. `.replace(/ -/g, ' −') + (q[2] ? 'They agree from every start, so nobody can tell afterwards which list was added.' : 'For these two numbers, no two lists agree from every start.'); }
+    hint: 'Move the starting point and compare where the two lists end.', plus, from, lists: LISTS,
+    init: () => ({ i: 0, n: -9 }), ctl: () => [P('i', 'Numbers', LISTS.map((q, i) => [i, q[0]])), R('n', 'Start', -26, 2, 1, n => String(from(n)).replace('-', '−'))],
+    draw: s => { const X = v => 24 + (v + 28) * 5.2, L = LISTS[s.i][1], x = from(s.n); s.e = []; return range(65).map(i => i - 28).filter(v => v <= 0 || v % 2 === 0).map(v => li(X(v), 96, X(v), 104, v ? '#3a4663' : I, v ? 1 : 2)).join('') + li(X(0), 24, X(0), 180, G, 1, 'stroke-dasharray="3 3"') + tx(X(0) - 6, 194, 'every whole number', 'end', M, 12) + tx(X(0) + 6, 194, 'even numbers only', 'start', M, 12)
+      + L.map((q, j) => { let v = x, o = ''; const y = j ? 150 : 50; q.forEach(a => { const w = plus(v, a); o += `<path d="M${f1(X(v))} ${y}Q${f1((X(v) + X(w)) / 2)} ${y + (j ? 30 : -30)} ${f1(X(w))} ${y}" fill="none" stroke="${j ? H : C}" stroke-width="2.4"/>` + ci(X(w), y, 3.4, j ? H : C); v = w; }); s.e.push(v); return o + glow(X(x), y, 4, '#fff') + tx(24, j ? 128 : 16, q.join(' + '), 'start', j ? H : C, 13); }).join(''); },
+    say: s => { const q = LISTS[s.i], x = from(s.n); return `Starting at ${x < 0 ? '−' + -x : x}, one list ends at ${s.e[0]} and the other at ${s.e[1]}. `.replace(/ -/g, ' −') + (q[2] ? 'They agree from every start, so nobody can tell afterwards which list was added.' : 'For these two numbers, no two lists agree from every start.'); }
   };
 
   // ---------- views: how many different sets of friends ----------

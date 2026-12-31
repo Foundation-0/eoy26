@@ -6273,8 +6273,8 @@
     {
       "id": "Moissanite-Labs/kernels#112",
       "category": "negative",
-      "title": "Choosing between rival claims without letter or order bias",
-      "result": "Comparing two rival claims in both orders and under both labels cancels position bias exactly: 72 of 72 isolated conflicts are resolved with no change when the order is reversed, and 50 of 72 questions end to end, where the other 22 fail earlier in the chain. A cyclic version applied to every claim scores 193 of 648 on short tasks (more than 500 required), 1 of 216 after edits and 56 of 72 at 512K tokens. Memory stays at 3,030.9 MiB from 16K to 512K tokens.",
+      "title": "Choosing between rival claims with fixed letter and order biases cancelled",
+      "result": "Comparing two rival claims in both orders and under both labels cancels fixed additive letter and position biases exactly; it does not guarantee against other kinds of order bias. Measured on one synthetic suite, 72 of 72 isolated conflicts were resolved with no change when the order was reversed, and 50 of 72 questions end to end, where the other 22 fail earlier in the chain. A cyclic version applied to every claim scores 193 of 648 on short tasks (more than 500 required), 1 of 216 after edits and 56 of 72 at 512K tokens. Memory stays at 3,030.9 MiB from 16K to 512K tokens.",
       "evidence": "Read the pinned report. Replayed the supplied verifier and mutation controls, and recomputed the headline counts from the shipped rows separately. The GPU run was not repeated.",
       "limits": "Accuracy gate failed; not adopted. The 72 conflicts come from one synthetic suite of drafts and decisions. The printed “6.18×” margin ratio does not follow from its own numbers (1.393/0.633 = 2.20) and is left out here.",
       "pr_url": "https://github.com/Moissanite-Labs/kernels/pull/112",
