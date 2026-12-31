@@ -52,7 +52,7 @@
     ctl: () => [R('c', 'Box', 1, 13), R('x', 'Number to try', 1, 179)],
     draw: s => { const A = cls[s.c - 1], bad = A.includes(s.x) ? [] : clash(A, s.x) || []; return range(179).map(i => { const n = i + 1, x = 8 + (i % 18) * 30.4, y = 8 + Math.floor(i / 18) * 31.6, on = A.includes(n), t = n === s.x; return `<g ${key(n)}>${re(x, y, 27, 28, t && !on ? bad.length ? H : '#fff' : on ? C : Z, `rx="3" ${bad.includes(n) && !t ? `stroke="${H}" stroke-width="3"` : ''}`)}${tx(x + 13.5, y + 19, n, 'middle', on || t ? D : M, 12.5)}</g>`; }).join(''); },
     tap: (s, k) => { s.x = +k; },
-    say: s => { const A = cls[s.c - 1]; if (A.includes(s.x)) return `Box ${s.c} holds ${A.length} numbers and all ${A.length * (A.length + 1) / 2} of their pair sums differ. Checked just now, in your browser.`; const b = clash(A, s.x); return b ? `${s.x} does not fit: ${b[0]} + ${b[1]} = ${b[2]} + ${b[3]}.` : `${s.x} fits in box ${s.c}. Of the 2,148 single moves possible, the authors’ checker found this is the only one that works.`; }
+    say: s => { const A = cls[s.c - 1]; if (A.includes(s.x)) return `Box ${s.c} holds ${A.length} numbers and all ${A.length * (A.length + 1) / 2} of their pair sums differ. Checked just now, in your browser.`; const b = clash(A, s.x); return b ? `${s.x} does not fit: ${b[0]} + ${b[1]} = ${b[2]} + ${b[3]}.` : `${s.x} fits in box ${s.c}. Of the 2,148 single moves possible, this is the only one that works.`; }
   };
 
   // ---------- rado: two colours cannot escape an equation ----------
