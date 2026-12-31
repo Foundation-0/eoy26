@@ -166,7 +166,7 @@ def md_records(rows):
 def markdown(d, by):
     S, L, P, R = d['scope'], d['last_24h'], d['since_previous'], d['record_register']
     clock = '%b %d %H:%M CT'
-    head = (f'# Breakthrough catalogue | Dec 25–30, 2026\n\n'
+    head = (f'# Breakthrough catalogue | Dec 25–{local(S["through"], "%d")}, 2026\n\n'
             f'Friday 00:00 CT through {local(S["through"], clock)}. {S["curated_count"]} curated entries ({S["merged_curated_count"]} merged, {S["open_curated_count"]} open); {S["pr_count"]} cumulatively observed PRs across six orgs.\n\n'
             f'Latest 24h: {local(S["last_24h_from"], clock)} to {local(S["through"], clock)}. New = first posted as PR, not first discovered. '
             f'Since previous snapshot: {len(P["new_entry_ids"])} newly posted research entries, {plural(len(P["older_newly_curated_entry_ids"]), "older entry", "older entries")} newly curated, {plural(len(P["updated_entry_ids"]), "older entry", "older entries")} updated. '
@@ -284,8 +284,10 @@ def stamps(d, site):
     week = [ts(e['at']).astimezone(CT) for e in site if not e['old']]
     days = [sum(t.date() == start.astimezone(CT).date() + timedelta(days=k) for t in week) for k in range((end.date() - start.astimezone(CT).date()).days + 1)]
     hours = (end - start).total_seconds() / 3600
-    return {'results': n, 'fresh': fresh, 'before': len(week) - fresh, 'older': n - len(week), 'gap': round(hours * 60 / len(week)), 'gapnow': round(24 * 60 / fresh),
-            'first2': sum(days[:2]), 'last2': sum(days[-2:]), 'yearly': f'{round(len(week) / hours * 24 * 365 / 1000)},000',
+    before = len(week) - fresh  # the two rates never overlap: everything up to the final 24 hours, then the final 24 hours
+    full = days if f'{end:%H:%M}' == '23:59' else days[:-1]  # the last day is usually cut short by the cutoff
+    return {'results': n, 'fresh': fresh, 'before': before, 'older': n - len(week), 'gap': round((hours - 24) * 60 / before), 'gapnow': round(24 * 60 / fresh),
+            'first2': sum(full[:2]), 'last2': sum(full[-2:]), 'until': f'{end:%H:%M}', 'day': end.day, 'yearly': f'{round(len(week) / hours * 24 * 365 / 1000)},000',
             'clock': f'{end.day} {end:%B} {end.year}, {end:%H:%M} Central Time'}
 
 
@@ -300,6 +302,8 @@ def page(text, d, by, site):
     text = between(text, 'board', board(d, by))
     text, k = re.subn(r'\b\d+(?= results in the last week of 2026)', str(v['results']), text)
     need(k >= 4, 'title, link preview and headline counts not found')
+    text, k = re.subn(r'(?<=25 to )\d+(?= December 2026)', str(v['day']), text)
+    need(k == 1, 'dates in the page description not found')
     text = re.sub(r'data-through="[^"]*"', f'data-through="{d["scope"]["through"]}"', text)
     used = set()
 

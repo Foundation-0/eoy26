@@ -4,7 +4,7 @@ Last week of 2026 breakthrough tracker.
 
 ## Website
 
-https://foundation-0.github.io/eoy26/ explains all 202 entries for readers without a technical background, with an interactive picture for each one.
+https://foundation-0.github.io/eoy26/ explains all 215 entries for readers without a technical background, with an interactive picture for each one.
 
 The site is a showcase of the science and of how fast it is moving. It does not describe how the work is reviewed, merged or tracked. That information, with the evidence, full limits and attribution of every entry, stays in [data](data). On the site a claim carries at most one short scope line, such as “Proposed proof” or “Assumes the Riemann hypothesis”.
 
@@ -21,7 +21,7 @@ The site is in [docs](docs). It is plain HTML, CSS and JavaScript with no build 
 ## Research data snapshot
 
 <!-- snapshot:start (written by tools/sync.py) -->
-December 25, 00:00 CT through December 30, 18:53 CT (2026-12-31T00:53:04Z). 202 curated entries (49 merged, 153 open); 67 first posted in the latest 24 hours. Since the previous snapshot: 3 new research PRs, 0 older entries newly curated and 1 existing entries updated. 113 named record-comparison rows, not 113 independently confirmed world records.
+December 25, 00:00 CT through December 31, 03:08 CT (2026-12-31T09:08:33Z). 215 curated entries (72 merged, 143 open); 54 first posted in the latest 24 hours. Since the previous snapshot: 11 new research PRs, 2 older entries newly curated and 23 existing entries updated. 117 named record-comparison rows, not 117 independently confirmed world records.
 <!-- snapshot:end -->
 
 - [Changes since previous snapshot](data/breakthroughs-since-previous.md)
@@ -31,6 +31,6 @@ December 25, 00:00 CT through December 30, 18:53 CT (2026-12-31T00:53:04Z). 202 
 - [Catalogue CSV](data/breakthrough-catalogue-updated.csv)
 - [Record comparison CSV](data/breakthrough-record-register.csv)
 - [GF(4) portfolio detail](data/gf4-hermitian-comparison-cells.csv) (127 comparisons, including 2 excluded from the 125 provisional claim; overlaps with earlier packages)
-- [Previous snapshot](https://github.com/Foundation-0/eoy26/tree/d5bf2dcc66eda646baad2223f10de06862c42a29/data)
+- [Previous snapshot](https://github.com/Foundation-0/eoy26/tree/2657d72f328837752a432e350bba63db16e655aa/data)
 
 Preserve qualifiers, exact source links, attribution, and distinction between historical records, record candidates, and known-result certificates.
