@@ -8,7 +8,7 @@ Edited by hand:
   data/breakthrough-catalogue-updated.json   facts: entries, record_register, editorial_shortlist, since_previous, scope text
   docs/data/entries.json                     plain-language copy only: t s d m l topic viz p kind chk
 Derived here: windows and counts in the JSON, the Markdown and CSV exports, the facts in entries.json,
-and the marked parts of docs/index.html and README.md (the first-screen index, counts and times).
+and the marked parts of docs/index.html and README.md (the breakthroughs, counts and times).
 """
 import csv, html, io, json, re, sys
 from datetime import datetime, timedelta, timezone
@@ -241,7 +241,7 @@ def public(s):
     return s
 
 
-# ---------- the page: first-screen index, counts, times ----------
+# ---------- the page: breakthroughs, counts, times ----------
 def board(d, by):
     out = ''
     for sec in d['editorial_shortlist']:
@@ -257,11 +257,13 @@ def board(d, by):
             need(not re.search(r'\bmerged\b', st['status']) or merged, f'{where}: called merged while its lead entry is open')
             need(('andidate' in st['status']) == (st['tier'] == 'candidate'), f'{where}: tier and status disagree')
             t, line, status = (html.escape(st[k], quote=False) for k in ('title', 'line', 'status'))
-            rows[st['tier'] == 'candidate'] += (f'          <li><a href="#{slug(lead["id"])}">{t}</a><span>{line}</span>'
+            line = re.sub(r' ([≈≥≤=×+−]) ', '\u00a0\\1\u00a0', line)  # a formula never breaks at its sign
+            figure = f'<b>{html.escape(st["figure"], quote=False).replace("→", "<i>→</i>")}</b>' if st.get('figure') else ''  # the measured change, set large
+            rows[st['tier'] == 'candidate'] += (f'          <li><a href="#{slug(lead["id"])}">{t}</a>{figure}<span>{line}</span>'
                                                 f'<small><i class="tier {st["tier"]}"></i>{status}. <a href="{html.escape(st.get('source_url') or lead['source_url'])}" aria-label="Source: {html.escape(st["title"])}">Source</a></small></li>\n')
         first, rest = rows
-        lists = f'        <ul>\n{first}        </ul>\n' + (f'        <h3>{sec["pending"]}</h3>\n        <ul>\n{rest}        </ul>\n' if rest else '')
-        out += (f'      <section id="{sec["key"]}" aria-labelledby="h-{sec["key"]}">\n        <h2 id="h-{sec["key"]}">{sec["section"]}</h2>\n        <p>{sec["about"]}</p>\n'
+        lists = f'        <ul>\n{first}        </ul>\n' + (f'        <h4>{sec["pending"]}</h4>\n        <ul>\n{rest}        </ul>\n' if rest else '')
+        out += (f'      <section id="{sec["key"]}" aria-labelledby="h-{sec["key"]}">\n        <h3 id="h-{sec["key"]}">{sec["section"]}</h3>\n        <p>{sec["about"]}</p>\n'
                 f'{lists}      </section>\n')
     return out
 

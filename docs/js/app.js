@@ -4,7 +4,7 @@ const CHECK = { independent: 'Independently checked', authors: 'Checked by its a
 const T0 = Date.parse('2026-12-25T06:00:00Z'), PAGE = document.documentElement.dataset, T1 = Date.parse(PAGE.through), HOUR = 36e5;
 const ct = (at, o) => new Date(at).toLocaleString('en-GB', { timeZone: 'America/Chicago', ...o });
 const when = at => ct(at, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
-// Highlights first: the index at the top of the page, in its own order, then these.
+// Highlights first: the breakthroughs below the opening, in its own order, then these.
 const FIRST = [...$$('.board li > a').map(a => a.hash.slice(1)), 'kernels-102', 'kernels-100', 'kernels-95', 'math0-349', 'math0-478', 'math0-390', 'math0-450', 'math0-486', 'math0-440', 'physics0-34', 'weft-loom-95', 'kernels-101', 'math0-381', 'math0-352', 'math0-449', 'math0-472', 'quotient-lp-bounds-51', 'physics0-36', 'math0-461', 'silic0n-19', 'silic0n-21', 'works-49', 'continuum-102', 'math0-505', 'math0-506', 'm1-4', 'kernels-97', 'math0-498', 'physics0-39', 'math0-386', 'math0-376'];
 let E = [], ABOUT = {}, byId = {};
 
@@ -14,7 +14,7 @@ $$('[data-viz]').forEach(e => { e.style.minHeight = '320px'; live.observe(e); })
 
 // the warp field runs only while a window onto it is open
 let simSpeed = .5, heroSpeed = .06; const open = new Map();
-const steer = () => { if (Warp.still) return; let best = null, area = 0; open.forEach((r, e) => { if (r > area) { area = r; best = e; } }); Warp.live = !!best; if (best) Warp.target = best.classList.contains('flight') ? heroSpeed : best.dataset.speed === 'live' ? simSpeed : +best.dataset.speed; };
+const steer = () => { if (Warp.still) return; let best = null, area = 0; open.forEach((r, e) => { if (r > area) { area = r; best = e; } }); Warp.live = !!best; if (best) Warp.target = best.classList.contains('hero') ? heroSpeed : best.dataset.speed === 'live' ? simSpeed : +best.dataset.speed; };
 const watch = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? open.set(e.target, e.intersectionRect.height) : open.delete(e.target)); steer(); }, { threshold: [0, .15, .3, .5, .7, .9] });
 $$('[data-warp]').forEach(e => watch.observe(e));
 
@@ -42,17 +42,17 @@ function hero() {
   const go = () => { play = 1; t0 = performance.now(); $('#play').textContent = 'Stop'; requestAnimationFrame(run); };
   $('#play').onclick = () => play ? stop() : go();
   slider.oninput = () => { stop(); show(slider.value / 1000); };
-  if (Warp.still) { slider.value = 1000; show(1); } else { show(0); const seen = new IntersectionObserver(es => { if (es[0].isIntersecting) { seen.disconnect(); setTimeout(go, 400); } }, { threshold: .35 }); seen.observe($('.flight')); }
+  if (Warp.still) { slider.value = 1000; show(1); } else { show(0); setTimeout(go, 900); }
   if (!Warp.still) fly();
 }
 function fly() {
-  const box = $('#fly'), sky = $('.flight'), small = innerWidth < 860, N = small ? 6 : 13, pool = range(N).map(i => { const a = document.createElement('a'); a.tabIndex = -1; box.append(a); return { a, z: 1 - i / N }; });
+  const box = $('#fly'), small = innerWidth < 860, N = small ? 6 : 13, pool = range(N).map(i => { const a = document.createElement('a'); a.tabIndex = -1; box.append(a); return { a, z: 1 - i / N }; });
   // angles stay in the open sky, away from the headline at the lower left
   const next = o => { const x = E[Math.floor(Math.random() * E.length)]; o.a.textContent = x.t; o.a.href = '#' + x.id; o.t = -Math.PI * (small ? .15 + .7 * Math.random() : .02 + .84 * Math.random()); o.r = .1 + Math.random() * .12; o.w = o.a.offsetWidth; };
   pool.forEach(next); let last = 0;
   const step = t => {
-    requestAnimationFrame(step); const dt = Math.min(.05, (t - last) / 1000 || 0); last = t; const at = sky.getBoundingClientRect(); if (at.bottom < 0 || at.top > innerHeight || document.hidden) return;
-    const w = innerWidth, h = at.height, T = t / 1000, cx = (1 + (Warp.x * .35 + Math.sin(T * .21) * .16) / (w / h)) / 2 * w, cy = (1 - (Warp.y - .12) * .35 - Math.cos(T * .17) * .11) / 2 * h;
+    requestAnimationFrame(step); const dt = Math.min(.05, (t - last) / 1000 || 0); last = t; if (scrollY > innerHeight || document.hidden) return;
+    const w = innerWidth, h = innerHeight, T = t / 1000, cx = (1 + (Warp.x * .35 + Math.sin(T * .21) * .16) / (w / h)) / 2 * w, cy = (1 - (Warp.y - .12) * .35 - Math.cos(T * .17) * .11) / 2 * h;
     pool.forEach(o => { o.z -= dt * (.035 + Warp.speed * .3); if (o.z < .07) { o.z = 1; next(o); } const k = o.r / o.z, x = cx + Math.cos(o.t) * k * w * .62, y = cy + Math.sin(o.t) * k * h * .8, s = Math.min(1.5, .3 / o.z * .8 + .14); o.a.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%) scale(${s.toFixed(3)})`; o.a.style.opacity = Math.max(0, Math.min(1, (.82 - o.z) * 2.2) * Math.min(1, (o.z - .07) * 9) * Math.min(1, (y - (small ? 96 : 84)) / 50)).toFixed(2); });
   };
   requestAnimationFrame(step);
@@ -60,7 +60,7 @@ function fly() {
 
 // ---------- pace ----------
 function chains() {
-  const L = [['Graph memory for AI', 'thirteen studies', ['kernels-94', 'kernels-95', 'kernels-96', 'kernels-97', 'kernels-98', 'kernels-99', 'kernels-100', 'kernels-101', 'kernels-102', 'kernels-104', 'kernels-105', 'kernels-106', 'kernels-107']], ['Superconductor model', 'floor raised twice', ['physics0-31', 'physics0-33', 'physics0-36']], ['Chessboard magnet', 'floor raised once', ['physics0-30', 'physics0-35']], ['Kagome magnet', 'floor raised once', ['physics0-32', 'physics0-34']], ['One-way network', '360 to 432 computers', ['math0-471', 'math0-478']]], S = Math.ceil(Math.max(...L.map(l => byId[l[2].at(-1)].time - byId[l[2][0]].time)) / HOUR);
+  const L = [['Graph memory for AI', 'fourteen studies', ['kernels-94', 'kernels-95', 'kernels-96', 'kernels-97', 'kernels-98', 'kernels-99', 'kernels-100', 'kernels-101', 'kernels-102', 'kernels-104', 'kernels-105', 'kernels-106', 'kernels-107', 'kernels-108']], ['Superconductor model', 'floor raised twice', ['physics0-31', 'physics0-33', 'physics0-36']], ['Chessboard magnet', 'floor raised once', ['physics0-30', 'physics0-35']], ['Kagome magnet', 'floor raised once', ['physics0-32', 'physics0-34']], ['One-way network', '360 to 432 computers', ['math0-471', 'math0-478']]], S = Math.ceil(Math.max(...L.map(l => byId[l[2].at(-1)].time - byId[l[2][0]].time)) / HOUR);
   $('#chains').innerHTML = L.map(([n, s, ids]) => { const t = ids.map(i => (byId[i].time - byId[ids[0]].time) / HOUR); return `<div class="chain"><span>${n}<small>${s}</small></span><div class="line"><i style="left:0;width:${t.at(-1) / S * 100}%"></i>${ids.map((i, j) => `<button type="button" data-id="${i}" data-h="${t[j]}" style="left:${t[j] / S * 100}%" aria-pressed="false" aria-label="${esc(byId[i].t)}"></button>`).join('')}</div></div>`; }).join('') + `<div class="chain"><span></span><div class="hours">${range(S + 1).map(h => `<span style="left:${h / S * 100}%">${h ? h + ' h' : 'start'}</span>`).join('')}</div></div>`;
   const pick = b => { $$('#chains button').forEach(x => x.setAttribute('aria-pressed', x === b)); const x = byId[b.dataset.id], h = +b.dataset.h, m = Math.round(h * 60); $('#chain-say').innerHTML = `<b>${esc(x.t)}.</b> Posted ${when(x.at)}${m ? `, ${m >= 60 ? Math.floor(m / 60) + ' h ' : ''}${m % 60} min after the first study in this chain` : ''}. ${esc(x.s)} <a href="#${x.id}">Open the entry</a>`; };
   $('#chains').onclick = e => { const b = e.target.closest('button'); if (b) pick(b); }; pick($('#chains [data-id="kernels-102"]'));

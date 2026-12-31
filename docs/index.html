@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="en" data-through="2026-12-30T23:19:31Z" data-prs="715">
+<html lang="en" data-through="2026-12-30T23:55:33Z" data-prs="719">
 <head>
 <meta charset="utf-8">
-<title>197 results in the last week of 2026 | Foundation-0</title>
-<meta name="description" content="Foundation-0’s research from 25 to 30 December 2026, explained for readers without a technical background. Each of the 197 results has a plain explanation, an interactive picture, its limits and a link to the source.">
+<title>199 results in the last week of 2026 | Foundation-0</title>
+<meta name="description" content="Foundation-0’s research from 25 to 30 December 2026, explained for readers without a technical background. Each of the 199 results has a plain explanation, an interactive picture, its limits and a link to the source.">
 <link rel="canonical" href="https://foundation-0.github.io/eoy26/">
 <!-- Link previews. Apps read these tags without running scripts, and they need full addresses. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Foundation-0">
 <meta property="og:url" content="https://foundation-0.github.io/eoy26/">
-<meta property="og:title" content="197 results in the last week of 2026">
+<meta property="og:title" content="199 results in the last week of 2026">
 <meta property="og:description" content="AI, mathematics, physics and computing from one week of research. Every result has a plain explanation and a picture you can operate yourself.">
 <meta property="og:image" content="https://foundation-0.github.io/eoy26/preview.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The words “197 results in the last week of 2026” over streaks of light, blue ahead and red at the edges.">
+<meta property="og:image:alt" content="The words “199 results in the last week of 2026” over streaks of light, blue ahead and red at the edges.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#05060a">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -29,98 +29,19 @@
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<a class="skip" href="#index">Skip to the main results</a>
+<a class="skip" href="#breakthroughs">Skip to the breakthroughs</a>
 <canvas id="warp" aria-hidden="true"></canvas>
 
-<header class="hero" data-warp data-speed=".16">
+<header class="hero" data-warp>
   <nav aria-label="Sections">
     <strong>Foundation-0</strong>
-    <a href="#look">Stories</a><a href="#pace">The pace</a><a href="#all">All&nbsp;<span data-n="results">197</span></a><a href="#next">2027</a><a href="#reading">How to read this</a>
+    <a href="#breakthroughs">Breakthroughs</a><a href="#look">Stories</a><a href="#pace">The pace</a><a href="#all">All&nbsp;<span data-n="results">199</span></a><a href="#next">2027</a><a href="#reading">How to read this</a>
   </nav>
-  <div class="hero-text">
-    <h1>197 results in the last week of 2026</h1>
-    <p>The ones that matter most, each with its evidence and source. Choose a name for a plain explanation.</p>
-    <p class="jump"><a href="#solved">Settled</a><a href="#theorems">Theorems</a><a href="#records">Records</a><a href="#frontier">Frontier</a></p>
-  </div>
-  <div id="index">
-    <div class="board">
-<!-- board:start (written by tools/sync.py from editorial_shortlist) -->
-      <section id="solved" aria-labelledby="h-solved">
-        <h2 id="h-solved">Questions settled</h2>
-        <p>A named question, answered in full.</p>
-        <ul>
-          <li><a href="#math0-222">Towell’s fourth conjecture</a><span>Exact two-colour threshold (k² + 4k + 7)/4 for every odd k ≥ 9</span><small><i class="tier proved"></i>Proved, replayed, merged. <a href="https://github.com/Foundation-0/math0/tree/e8df08f365c90b16c2f72c5a460bdfe55040e7eb/studies/towell-distinct-rado-4t-plus-1" aria-label="Source: Towell’s fourth conjecture">Source</a></small></li>
-          <li><a href="#math0-390">Sadhu’s Zarankiewicz conjecture, disproved</a><span>A 10 × 25 grid holds 100 marks, not 102</span><small><i class="tier proved"></i>Disproved, replayed, merged. <a href="https://github.com/Foundation-0/math0/blob/6442602814a4a1a771480f9d2bdf17087dfa38ea/studies/zarankiewicz-quadratic-defect-classification/FINDINGS.md" aria-label="Source: Sadhu’s Zarankiewicz conjecture, disproved">Source</a></small></li>
-          <li><a href="#math0-352">Taletskii’s domination question, k = 3</a><span>True up to average degree 3; weighted form fails past λ ≈ 1.069983</span><small><i class="tier proved"></i>Proved, replayed, merged. <a href="https://github.com/Foundation-0/math0/blob/cd541778193852ba341c5f17c1a2dfb0cae5b743/studies/taletskii-k3-domination-threshold/README.md" aria-label="Source: Taletskii’s domination question, k = 3">Source</a></small></li>
-          <li><a href="#math0-357">Odd-girth covering, fractional form</a><span>Sharp N²/g² for every odd g; g ≥ 13 is new, smaller g by Cinna Davis</span><small><i class="tier external"></i>Accepted upstream, open here. <a href="https://github.com/Foundation-0/math0/blob/58b203b9344a482cc43cd6efbac2e16bc6ae5c30/studies/erdos23-odd-girth-structure/README.md" aria-label="Source: Odd-girth covering, fractional form">Source</a></small></li>
-        </ul>
-        <h3>Proposed answers, awaiting review</h3>
-        <ul>
-          <li><a href="#math0-515">Hagihara’s Conjecture 3.3</a><span>Exact criterion for third-order recurrences to stay positive robustly</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/709e2d541ed5607249ca1f0fb585a1067e695e09/studies/hagihara-conjecture-3-3-complete/HAGIHARA_CONJ33_COMPLETE_REPORT.md" aria-label="Source: Hagihara’s Conjecture 3.3">Source</a></small></li>
-          <li><a href="#math0-514">Huang–Rao Question 5.1</a><span>Sharp degree bound C(n−2, k−2) for intersecting families, all k ≥ 2</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/0a58096492a5f303c17a8a7a744bff1446c8490f/studies/hr3519-all-ranks/HR3519_ALL_RANKS_REPORT.md" aria-label="Source: Huang–Rao Question 5.1">Source</a></small></li>
-          <li><a href="#math0-507">Seven-vertex pivot tournament</a><span>Maximum density exactly 7/64, down from a bound of 7/32</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/2d1a7ac30e4e75f35c575f91de085a53c8526904/studies/tournament-flag-algebra-certificates/README.md" aria-label="Source: Seven-vertex pivot tournament">Source</a></small></li>
-          <li><a href="#math0-364">Two continuant-period conjectures</a><span>Periods for every integer slope and every modulus</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/431cd59821e179245046fdebe5c3b6b460971516/studies/formal-conjectures-lean4/FINDINGS.md" aria-label="Source: Two continuant-period conjectures">Source</a></small></li>
-        </ul>
-      </section>
-      <section id="theorems" aria-labelledby="h-theorems">
-        <h2 id="h-theorems">New theorems</h2>
-        <p>A general statement with a proof.</p>
-        <ul>
-          <li><a href="#math0-450">Shortest quantum check schedule</a><span>m + n rounds, plus one when both are odd, for square-free lifted products</span><small><i class="tier proved"></i>Proved, replayed, merged. <a href="https://github.com/Foundation-0/math0/blob/48835b2e79cdefa1212f03a21947769ec02052b6/studies/qldpc-hook-cohomology/README.md" aria-label="Source: Shortest quantum check schedule">Source</a></small></li>
-          <li><a href="#math0-449">Multicolour Lubell theorem</a><span>Exact maximum weight for every n ≥ 4; at most two colours exceed 1</span><small><i class="tier proved"></i>Proved, replayed, merged. <a href="https://github.com/Foundation-0/math0/blob/e657ea9541f741f43e183f6d29cc8405efed4501/studies/lubell-multicolour/README.md" aria-label="Source: Multicolour Lubell theorem">Source</a></small></li>
-          <li><a href="#math0-440">Integer 4 × 4 multiplication obstruction</a><span>Keep 32 products of the rank-48 scheme and integers need 49</span><small><i class="tier proved"></i>Proved by exhaustive search, merged. <a href="https://github.com/Foundation-0/math0/blob/deda5efc180ea680efd3a318e49721f5f31ef454/studies/fmm-444-remainder-rank17/README.md" aria-label="Source: Integer 4 × 4 multiplication obstruction">Source</a></small></li>
-          <li><a href="#math0-378">Walsh rounding classification</a><span>Five safe constructions; one infinite and five exceptional obstructions</span><small><i class="tier proved"></i>Proved, replayed, merged. <a href="https://github.com/Foundation-0/math0/blob/9bc6ce92b195cc77b399bda043b248268e3a49ac/studies/abelian-walsh-unimodularity/README.md" aria-label="Source: Walsh rounding classification">Source</a></small></li>
-          <li><a href="#math0-379">Character-table gluing</a><span>Exactly 2ⁿ − n − 1 comparison bits are necessary and sufficient</span><small><i class="tier proved"></i>Proved, replayed, merged. <a href="https://github.com/Foundation-0/math0/blob/81194e458b834c13e73e23d949e2af3a0c299178/studies/quadratic-gluing-character-tables/FINDINGS.md" aria-label="Source: Character-table gluing">Source</a></small></li>
-          <li><a href="#verge-41">Blind spots of periodic screening</a><span>Hidden dips have finite depth from P = d + 2; one period needs 2d</span><small><i class="tier proved"></i>Proved in a cosine model, merged. <a href="https://github.com/Foundation-0/verge/blob/fb895b62a78688b28bc3d6f3a59a9ea6a882818b/studies/bloch-supercell-threshold/README.md" aria-label="Source: Blind spots of periodic screening">Source</a></small></li>
-          <li><a href="#math0-382">Sums without repetition</a><span>Five repeatable terms become exactly 35 distinct ones</span><small><i class="tier proved"></i>Proved in Lean by its authors, merged. <a href="https://github.com/Foundation-0/math0/blob/ab32566e7d254da0d1510de243ec71176d909d6b/studies/restricted-addition-thresholds/REPORT.md" aria-label="Source: Sums without repetition">Source</a></small></li>
-        </ul>
-        <h3>Proposed theorems, awaiting review</h3>
-        <ul>
-          <li><a href="#math0-516">Kneser–Poulsen union inequality</a><span>Two new local criteria; the general conjecture stays open for d ≥ 3</span><small><i class="tier candidate"></i>Candidate with extra hypotheses. <a href="https://github.com/Foundation-0/math0/blob/29f3b405ce5790e1a055c1a6915881dd1300c627/studies/kp599-wall-local-criteria/KNESER_POULSEN_599_REPORT.md" aria-label="Source: Kneser–Poulsen union inequality">Source</a></small></li>
-          <li><a href="#math0-511">Hagihara’s Example 3.7</a><span>Both signs recur for ever below α ≈ −0.150644</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/18f708eaf0071fd4e86da2c23cb2a10a7e24385b/studies/hagihara-example-3-7-sign-changes/PROOF_REPORT.md" aria-label="Source: Hagihara’s Example 3.7">Source</a></small></li>
-          <li><a href="#math0-432">Mixed-characteristic tensor lifting</a><span>Two-term carries are reachable exactly at secants and tangents</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/b0a65d9b27784459b7c6a83298bb3f74cf050201/studies/delta2-segre-tangent-cayley-obstruction/README.md" aria-label="Source: Mixed-characteristic tensor lifting">Source</a></small></li>
-          <li><a href="#math0-493">Exact tensor ranks</a><span>Laver table A₃ has rank 13 over every field; a ten-variable form has 23</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/0490b4e431cefb60508ecd8d169d5a3387891b74/studies/laver-a3-tensor-rank-bounds/LaverTensorRank.lean" aria-label="Source: Exact tensor ranks">Source</a></small></li>
-        </ul>
-      </section>
-      <section id="records" aria-labelledby="h-records">
-        <h2 id="h-records">Records broken</h2>
-        <p>A figure, before and after, against a named source.</p>
-        <ul>
-          <li><a href="#math0-349">Zeta zeros, simple or double</a><span>97.678711% → 97.678944%, assuming RH; first in the public challenge on 26 Dec, third by 30 Dec</span><small><i class="tier external"></i>External record, since overtaken. <a href="https://github.com/Foundation-0/math0/blob/c130aa5c5f786e76bbeb01c8a42ea712b40045f2/projects/zeta-simple-or-double/full-basis/README.md" aria-label="Source: Zeta zeros, simple or double">Source</a></small></li>
-          <li><a href="#math0-478">Girth-seven graph of degree 20</a><span>14,232 → 14,204 vertices, against the published cage table, 29 Dec</span><small><i class="tier witness"></i>Witness checked, not proven smallest. <a href="https://github.com/Foundation-0/math0/blob/2cdcd754510a5c5878a9212fe434c87440e8dbdf/studies/cayley-degree-diameter-and-cages-wave2/results/cages/regular_20_7.json" aria-label="Source: Girth-seven graph of degree 20">Source</a></small></li>
-          <li><a href="#math0-486">Sidon–Ramsey number SR(13)</a><span>175 → 180 as lower bound, against arXiv:2611.41715, 29 Dec</span><small><i class="tier witness"></i>Witness checked, exact value open. <a href="https://github.com/Foundation-0/math0/blob/288e5e36645749639853b538d574861d224b5fd9/studies/sidon-ramsey-sr13-extremal-witnesses/lean/SidonRamseySR13.lean" aria-label="Source: Sidon–Ramsey number SR(13)">Source</a></small></li>
-          <li><a href="#math0-396">Ramsey R(C₄, C₄, C₄, K₄)</a><span>34 → 37 as lower bound, against survey DS1, 27 Dec; eleven more entries</span><small><i class="tier witness"></i>Witness checked, exact value open. <a href="https://github.com/Foundation-0/math0/blob/4b57237776c72ec899533468bd7ad4caec62885d/studies/ramsey-three-squares-and-clique/REPORT.md" aria-label="Source: Ramsey R(C₄, C₄, C₄, K₄)">Source</a></small></li>
-          <li><a href="#math0-414">Van der Waerden W(3,3,4,4,4)</a><span>297 → 428 as lower bound, against arXiv:2612.09340, 27 Dec</span><small><i class="tier witness"></i>Witness checked, exact value open. <a href="https://github.com/Foundation-0/math0/blob/f28af489e58df7c9cfefce3dd44ce348b48002a5/studies/mixed-van-der-waerden-bounds/REPORT.md" aria-label="Source: Van der Waerden W(3,3,4,4,4)">Source</a></small></li>
-          <li><a href="#math0-408">Covering design C(20, 8, 6)</a><span>1,979 → 1,644 blocks, against the La Jolla archive, 27 Dec</span><small><i class="tier witness"></i>Witness checked, not proven smallest. <a href="https://github.com/Foundation-0/math0/blob/eb39090aaf60033562072ad0ce39d6ad1c03d159/studies/covering-designs-ljcr/REPORT.md" aria-label="Source: Covering design C(20, 8, 6)">Source</a></small></li>
-          <li><a href="#math0-385">Ruler with 20 marks, distances ≤ 3 times</a><span>Length 116 → 94, against tables from 2021, 27 Dec</span><small><i class="tier witness"></i>Witness checked, not proven shortest. <a href="https://github.com/Foundation-0/math0/blob/a5b40ab4f9dd17dc6d22589caa2c6bfa4024428e/studies/generalized-golomb-diameter-records/REPORT.md" aria-label="Source: Ruler with 20 marks, distances ≤ 3 times">Source</a></small></li>
-          <li><a href="#math0-375">Line-all-even set in space</a><span>36 → 34 points, against arXiv:2612.11566, 27 Dec</span><small><i class="tier witness"></i>Witness checked, not proven smallest. <a href="https://github.com/Foundation-0/math0/blob/84f5e96a3f431ed23d0b98b1df26abdafe2ff1fd/studies/line-all-even-r3-34/PROOF_AND_THEOREM.md" aria-label="Source: Line-all-even set in space">Source</a></small></li>
-          <li><a href="#math0-498">10-bit quantum adder</a><span>131 → 79 T gates at fixed width, against arXiv:2612.06602, 30 Dec</span><small><i class="tier table"></i>Checked by its authors. <a href="https://github.com/Foundation-0/math0/blob/62cd1a3ae10004af5fb1dab90e8a8c47a6707f7e/studies/clifford-t-fixed-width-arithmetic-frontier/README.md" aria-label="Source: 10-bit quantum adder">Source</a></small></li>
-          <li><a href="#math0-416">Quantum storage, 792 bits, weight-6 checks</a><span>40 → 88 protected bits, against the QEC Challenge, 27 Dec; not the top score</span><small><i class="tier table"></i>Checked by its authors. <a href="https://github.com/Foundation-0/math0/blob/6ab9acca4ba1ba3aaff72b15d8792d19900b9f73/studies/break100-cyclic-css-codes/README.md" aria-label="Source: Quantum storage, 792 bits, weight-6 checks">Source</a></small></li>
-          <li><a href="#math0-505">Walks on the kagome lattice</a><span>Growth constant ≤ 2.56745 → 2.56542, against the best earlier bound located, 30 Dec</span><small><i class="tier table"></i>Checked by its authors. <a href="https://github.com/Foundation-0/math0/blob/5de49de299e80829f7688b228ed4ca94f438b22a/studies/saw-kagome-conflicting-detours/README.md" aria-label="Source: Walks on the kagome lattice">Source</a></small></li>
-          <li><a href="#math0-461">Integer 16 × 18 × 23 multiplication</a><span>3,878 → 3,780 products, against an audited catalogue, 29 Dec</span><small><i class="tier table"></i>Checked by its authors, speed not measured. <a href="https://github.com/Foundation-0/math0/blob/0cce963f65b41d65faa7fc2a8423fb40bb5a428e/studies/exact-fmm-wave2/README.md" aria-label="Source: Integer 16 × 18 × 23 multiplication">Source</a></small></li>
-          <li><a href="#quotient-lp-bounds-51">Four-symbol code table</a><span>127 distance ceilings lowered, 15 beyond our earlier study, 30 Dec</span><small><i class="tier table"></i>Provisional, priority not settled. <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/2b01ed4cb0268f250bb792d6ebab61109def23d4/studies/f4-hermitian-rank-split-bounds/README.md" aria-label="Source: Four-symbol code table">Source</a></small></li>
-          <li><a href="#math0-478">One-way network, 3 links, 6 hops</a><span>336 → 432 computers, against Quantavane’s vertex-symmetric list, 29 Dec; our own 360 came hours earlier</span><small><i class="tier witness"></i>Witness checked, not proven largest. <a href="https://github.com/Foundation-0/math0/blob/2cdcd754510a5c5878a9212fe434c87440e8dbdf/studies/cayley-degree-diameter-and-cages-wave2/results/interconnects/d_3_6.json" aria-label="Source: One-way network, 3 links, 6 hops">Source</a></small></li>
-        </ul>
-      </section>
-      <section id="frontier" aria-labelledby="h-frontier">
-        <h2 id="h-frontier">Frontier experiments</h2>
-        <p>Measured or simulated, and promising.</p>
-        <ul>
-          <li><a href="#kernels-100">Graph memory for language models</a><span>53× attention’s decode rate at 128 readers; keeps 541 of 576 facts at 256 KB. At 512K tokens its gate answered 0 of 72</span><small><i class="tier measured"></i>Measured on synthetic text, unfinished. <a href="https://github.com/Moissanite-Labs/kernels/blob/f341bcbc5b66fc9161fb709235cc97c6fe5d5c3e/studies/complexspinor-span-confidence-256k/README.md" aria-label="Source: Graph memory for language models">Source</a></small></li>
-          <li><a href="#weft-loom-95">Exact graph answers beside a 1.7B model</a><span>1,120 of 1,120 typed queries, against 275 for the model alone</span><small><i class="tier measured"></i>Measured, typed queries only. <a href="https://github.com/Moissanite-Labs/weft-loom/blob/a1c1d84f4715e8288c9e6db0e51ab24534ce51b5/studies/holograph-router-lfm3-live/README.md" aria-label="Source: Exact graph answers beside a 1.7B model">Source</a></small></li>
-          <li><a href="#silic0n-19">Rounding laws of Apple silicon</a><span>Rounding ties away from zero doubles the squared error radius that can be recovered</span><small><i class="tier measured"></i>Exact model, matched on one device. <a href="https://github.com/Foundation-0/silic0n/blob/edff945609daa154bf811afbc2ed9b9c04148948/studies/hadamard-rna-rne-radii/README.md" aria-label="Source: Rounding laws of Apple silicon">Source</a></small></li>
-          <li><a href="#continuum-102">Bounces inside a charged black hole</a><span>Two programs agree on a third bounce in one low-spin case</span><small><i class="tier measured"></i>Simulated; no proof against singularities. <a href="https://github.com/Foundation-0/continuum/blob/7a218674aa4dfc3697af48e1a13c52c20cf9a030/studies/entropic-madelung-equilibrium/THIRD_BOUNCE_CHECK.md" aria-label="Source: Bounces inside a charged black hole">Source</a></small></li>
-          <li><a href="#works-49">Triple outages on a power grid</a><span>70 million cases in 3.51 s, 94.5× faster than refactoring each case</span><small><i class="tier measured"></i>Simulated, 500-bus linear model. <a href="https://github.com/aska-physical/works/blob/da9b415f0e56207721f20838008760aa1107f09a/projects/gridschur-pmu/README.md" aria-label="Source: Triple outages on a power grid">Source</a></small></li>
-        </ul>
-      </section>
-<!-- board:end -->
-    </div>
-    <p class="note">“Merged” means accepted into our own project. A candidate is a finished argument that nobody outside has confirmed yet. A checked witness was recomputed with separate code. None of the records is claimed to be the best possible, and we have not established that any was the first.</p>
-  </div>
-</header>
-
-<div class="flight" data-warp>
   <div id="fly" aria-hidden="true"></div>
+  <div class="hero-text">
+    <h1>199 results in the last week of 2026</h1>
+    <p>Foundation-0 is a research team of people and AI agents working on open questions in mathematics, physics and computing. Everything here was posted or completed between 25 and 30 December, and <span data-n="fresh">69</span> of the results arrived in the final 24 hours. Each one has a plain explanation and a picture you can operate yourself.</p>
+  </div>
   <div class="throttle">
     <div class="read"><output id="count">0</output><span id="when">Friday 25 December</span></div>
     <div class="tape">
@@ -129,9 +50,91 @@
     </div>
     <button type="button" id="play">Replay the week</button>
   </div>
-</div>
+</header>
 
 <main>
+<section id="breakthroughs" class="solid">
+  <h2 style="--shift:1">The breakthroughs</h2>
+  <div class="text">
+    <p>These are the results that matter most, with the evidence behind each one. Choose a name for a plain explanation, or go straight to the source.</p>
+    <p class="links"><a href="#solved">Questions settled</a><a href="#theorems">New theorems</a><a href="#records">Records broken</a><a href="#frontier">Frontier experiments</a></p>
+  </div>
+  <div class="board">
+<!-- board:start (written by tools/sync.py from editorial_shortlist) -->
+      <section id="solved" aria-labelledby="h-solved">
+        <h3 id="h-solved">Questions settled</h3>
+        <p>A named question, answered in full.</p>
+        <ul>
+          <li><a href="#math0-222">Towell’s fourth conjecture</a><span>Exact two-colour threshold (k² + 4k + 7)/4 for every odd k ≥ 9</span><small><i class="tier proved"></i>Proved, replayed, merged. <a href="https://github.com/Foundation-0/math0/tree/e8df08f365c90b16c2f72c5a460bdfe55040e7eb/studies/towell-distinct-rado-4t-plus-1" aria-label="Source: Towell’s fourth conjecture">Source</a></small></li>
+          <li><a href="#math0-390">Sadhu’s Zarankiewicz conjecture, disproved</a><span>A 10 × 25 grid holds 100 marks, not 102</span><small><i class="tier proved"></i>Disproved, replayed, merged. <a href="https://github.com/Foundation-0/math0/blob/6442602814a4a1a771480f9d2bdf17087dfa38ea/studies/zarankiewicz-quadratic-defect-classification/FINDINGS.md" aria-label="Source: Sadhu’s Zarankiewicz conjecture, disproved">Source</a></small></li>
+          <li><a href="#math0-352">Taletskii’s domination question, k = 3</a><span>True up to average degree 3; weighted form fails past λ ≈ 1.069983</span><small><i class="tier proved"></i>Proved, replayed, merged. <a href="https://github.com/Foundation-0/math0/blob/cd541778193852ba341c5f17c1a2dfb0cae5b743/studies/taletskii-k3-domination-threshold/README.md" aria-label="Source: Taletskii’s domination question, k = 3">Source</a></small></li>
+          <li><a href="#math0-357">Odd-girth covering, fractional form</a><span>Sharp N²/g² for every odd g; g ≥ 13 is new, smaller g by Cinna Davis</span><small><i class="tier external"></i>Accepted upstream, open here. <a href="https://github.com/Foundation-0/math0/blob/58b203b9344a482cc43cd6efbac2e16bc6ae5c30/studies/erdos23-odd-girth-structure/README.md" aria-label="Source: Odd-girth covering, fractional form">Source</a></small></li>
+        </ul>
+        <h4>Proposed answers, awaiting review</h4>
+        <ul>
+          <li><a href="#math0-515">Hagihara’s Conjecture 3.3</a><span>Exact criterion for third-order recurrences to stay positive robustly</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/709e2d541ed5607249ca1f0fb585a1067e695e09/studies/hagihara-conjecture-3-3-complete/HAGIHARA_CONJ33_COMPLETE_REPORT.md" aria-label="Source: Hagihara’s Conjecture 3.3">Source</a></small></li>
+          <li><a href="#math0-514">Huang–Rao Question 5.1</a><span>Sharp degree bound C(n−2, k−2) for intersecting families, all k ≥ 2</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/0a58096492a5f303c17a8a7a744bff1446c8490f/studies/hr3519-all-ranks/HR3519_ALL_RANKS_REPORT.md" aria-label="Source: Huang–Rao Question 5.1">Source</a></small></li>
+          <li><a href="#math0-517">Fang–Huang Question 7.1</a><span>No, by a symmetric graph on 14 points; first posted in a public issue on 27 Dec, proved again and extended here</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/0e58178b57b67c2af227f897bd38c241d199846c/studies/fang-huang-3644/REPORT.md" aria-label="Source: Fang–Huang Question 7.1">Source</a></small></li>
+          <li><a href="#math0-507">Seven-vertex pivot tournament</a><span>Maximum density exactly 7/64, down from a bound of 7/32</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/2d1a7ac30e4e75f35c575f91de085a53c8526904/studies/tournament-flag-algebra-certificates/README.md" aria-label="Source: Seven-vertex pivot tournament">Source</a></small></li>
+          <li><a href="#math0-364">Two continuant-period conjectures</a><span>Periods for every integer slope and every modulus</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/431cd59821e179245046fdebe5c3b6b460971516/studies/formal-conjectures-lean4/FINDINGS.md" aria-label="Source: Two continuant-period conjectures">Source</a></small></li>
+        </ul>
+      </section>
+      <section id="theorems" aria-labelledby="h-theorems">
+        <h3 id="h-theorems">New theorems</h3>
+        <p>A general statement with a proof.</p>
+        <ul>
+          <li><a href="#math0-450">Shortest quantum check schedule</a><span>m + n rounds, plus one when both are odd, for square-free lifted products</span><small><i class="tier proved"></i>Proved, replayed, merged. <a href="https://github.com/Foundation-0/math0/blob/48835b2e79cdefa1212f03a21947769ec02052b6/studies/qldpc-hook-cohomology/README.md" aria-label="Source: Shortest quantum check schedule">Source</a></small></li>
+          <li><a href="#math0-449">Multicolour Lubell theorem</a><span>Exact maximum weight for every n ≥ 4; at most two colours exceed 1</span><small><i class="tier proved"></i>Proved, replayed, merged. <a href="https://github.com/Foundation-0/math0/blob/e657ea9541f741f43e183f6d29cc8405efed4501/studies/lubell-multicolour/README.md" aria-label="Source: Multicolour Lubell theorem">Source</a></small></li>
+          <li><a href="#math0-440">Integer 4 × 4 multiplication obstruction</a><span>Keep 32 products of the rank-48 scheme and integers need 49</span><small><i class="tier proved"></i>Proved by exhaustive search, merged. <a href="https://github.com/Foundation-0/math0/blob/deda5efc180ea680efd3a318e49721f5f31ef454/studies/fmm-444-remainder-rank17/README.md" aria-label="Source: Integer 4 × 4 multiplication obstruction">Source</a></small></li>
+          <li><a href="#math0-378">Walsh rounding classification</a><span>Five safe constructions; one infinite and five exceptional obstructions</span><small><i class="tier proved"></i>Proved, replayed, merged. <a href="https://github.com/Foundation-0/math0/blob/9bc6ce92b195cc77b399bda043b248268e3a49ac/studies/abelian-walsh-unimodularity/README.md" aria-label="Source: Walsh rounding classification">Source</a></small></li>
+          <li><a href="#math0-379">Character-table gluing</a><span>Exactly 2ⁿ − n − 1 comparison bits are necessary and sufficient</span><small><i class="tier proved"></i>Proved, replayed, merged. <a href="https://github.com/Foundation-0/math0/blob/81194e458b834c13e73e23d949e2af3a0c299178/studies/quadratic-gluing-character-tables/FINDINGS.md" aria-label="Source: Character-table gluing">Source</a></small></li>
+          <li><a href="#verge-41">Blind spots of periodic screening</a><span>Hidden dips have finite depth from P = d + 2; one period needs 2d</span><small><i class="tier proved"></i>Proved in a cosine model, merged. <a href="https://github.com/Foundation-0/verge/blob/fb895b62a78688b28bc3d6f3a59a9ea6a882818b/studies/bloch-supercell-threshold/README.md" aria-label="Source: Blind spots of periodic screening">Source</a></small></li>
+          <li><a href="#math0-382">Sums without repetition</a><span>Five repeatable terms become exactly 35 distinct ones</span><small><i class="tier proved"></i>Proved in Lean by its authors, merged. <a href="https://github.com/Foundation-0/math0/blob/ab32566e7d254da0d1510de243ec71176d909d6b/studies/restricted-addition-thresholds/REPORT.md" aria-label="Source: Sums without repetition">Source</a></small></li>
+        </ul>
+        <h4>Proposed theorems, awaiting review</h4>
+        <ul>
+          <li><a href="#math0-516">Kneser–Poulsen union inequality</a><span>Two new local criteria; the general conjecture stays open for d ≥ 3</span><small><i class="tier candidate"></i>Candidate with extra hypotheses. <a href="https://github.com/Foundation-0/math0/blob/29f3b405ce5790e1a055c1a6915881dd1300c627/studies/kp599-wall-local-criteria/KNESER_POULSEN_599_REPORT.md" aria-label="Source: Kneser–Poulsen union inequality">Source</a></small></li>
+          <li><a href="#math0-511">Hagihara’s Example 3.7</a><span>Both signs recur for ever below α ≈ −0.150644</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/18f708eaf0071fd4e86da2c23cb2a10a7e24385b/studies/hagihara-example-3-7-sign-changes/PROOF_REPORT.md" aria-label="Source: Hagihara’s Example 3.7">Source</a></small></li>
+          <li><a href="#math0-432">Mixed-characteristic tensor lifting</a><span>Two-term carries are reachable exactly at secants and tangents</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/b0a65d9b27784459b7c6a83298bb3f74cf050201/studies/delta2-segre-tangent-cayley-obstruction/README.md" aria-label="Source: Mixed-characteristic tensor lifting">Source</a></small></li>
+          <li><a href="#math0-493">Exact tensor ranks</a><span>Laver table A₃ has rank 13 over every field; a ten-variable form has 23</span><small><i class="tier candidate"></i>Candidate, not reviewed outside. <a href="https://github.com/Foundation-0/math0/blob/0490b4e431cefb60508ecd8d169d5a3387891b74/studies/laver-a3-tensor-rank-bounds/LaverTensorRank.lean" aria-label="Source: Exact tensor ranks">Source</a></small></li>
+        </ul>
+      </section>
+      <section id="records" aria-labelledby="h-records">
+        <h3 id="h-records">Records broken</h3>
+        <p>A figure, before and after, against a named source.</p>
+        <ul>
+          <li><a href="#math0-349">Zeta zeros, simple or double</a><b>97.678711% <i>→</i> 97.678944%</b><span>Zeros proven simple or double, assuming RH; first in the public challenge on 26 Dec, third by 30 Dec</span><small><i class="tier external"></i>External record, since overtaken. <a href="https://github.com/Foundation-0/math0/blob/c130aa5c5f786e76bbeb01c8a42ea712b40045f2/projects/zeta-simple-or-double/full-basis/README.md" aria-label="Source: Zeta zeros, simple or double">Source</a></small></li>
+          <li><a href="#math0-478">Girth-seven graph of degree 20</a><b>14,232 <i>→</i> 14,204 vertices</b><span>Against the published cage table, 29 Dec</span><small><i class="tier witness"></i>Witness checked, not proven smallest. <a href="https://github.com/Foundation-0/math0/blob/2cdcd754510a5c5878a9212fe434c87440e8dbdf/studies/cayley-degree-diameter-and-cages-wave2/results/cages/regular_20_7.json" aria-label="Source: Girth-seven graph of degree 20">Source</a></small></li>
+          <li><a href="#math0-486">Sidon–Ramsey number SR(13)</a><b>175 <i>→</i> 180</b><span>Lower bound, against arXiv:2611.41715, 29 Dec</span><small><i class="tier witness"></i>Witness checked, exact value open. <a href="https://github.com/Foundation-0/math0/blob/288e5e36645749639853b538d574861d224b5fd9/studies/sidon-ramsey-sr13-extremal-witnesses/lean/SidonRamseySR13.lean" aria-label="Source: Sidon–Ramsey number SR(13)">Source</a></small></li>
+          <li><a href="#math0-396">Ramsey R(C₄, C₄, C₄, K₄)</a><b>34 <i>→</i> 37</b><span>Lower bound, against survey DS1, 27 Dec; eleven more entries</span><small><i class="tier witness"></i>Witness checked, exact value open. <a href="https://github.com/Foundation-0/math0/blob/4b57237776c72ec899533468bd7ad4caec62885d/studies/ramsey-three-squares-and-clique/REPORT.md" aria-label="Source: Ramsey R(C₄, C₄, C₄, K₄)">Source</a></small></li>
+          <li><a href="#math0-414">Van der Waerden W(3,3,4,4,4)</a><b>297 <i>→</i> 428</b><span>Lower bound, against arXiv:2612.09340, 27 Dec</span><small><i class="tier witness"></i>Witness checked, exact value open. <a href="https://github.com/Foundation-0/math0/blob/f28af489e58df7c9cfefce3dd44ce348b48002a5/studies/mixed-van-der-waerden-bounds/REPORT.md" aria-label="Source: Van der Waerden W(3,3,4,4,4)">Source</a></small></li>
+          <li><a href="#math0-408">Covering design C(20, 8, 6)</a><b>1,979 <i>→</i> 1,644 blocks</b><span>Against the La Jolla archive, 27 Dec</span><small><i class="tier witness"></i>Witness checked, not proven smallest. <a href="https://github.com/Foundation-0/math0/blob/eb39090aaf60033562072ad0ce39d6ad1c03d159/studies/covering-designs-ljcr/REPORT.md" aria-label="Source: Covering design C(20, 8, 6)">Source</a></small></li>
+          <li><a href="#math0-385">Ruler with 20 marks, distances ≤ 3 times</a><b>Length 116 <i>→</i> 94</b><span>Against tables from 2021, 27 Dec</span><small><i class="tier witness"></i>Witness checked, not proven shortest. <a href="https://github.com/Foundation-0/math0/blob/a5b40ab4f9dd17dc6d22589caa2c6bfa4024428e/studies/generalized-golomb-diameter-records/REPORT.md" aria-label="Source: Ruler with 20 marks, distances ≤ 3 times">Source</a></small></li>
+          <li><a href="#math0-375">Line-all-even set in space</a><b>36 <i>→</i> 34 points</b><span>Against arXiv:2612.11566, 27 Dec</span><small><i class="tier witness"></i>Witness checked, not proven smallest. <a href="https://github.com/Foundation-0/math0/blob/84f5e96a3f431ed23d0b98b1df26abdafe2ff1fd/studies/line-all-even-r3-34/PROOF_AND_THEOREM.md" aria-label="Source: Line-all-even set in space">Source</a></small></li>
+          <li><a href="#math0-498">10-bit quantum adder</a><b>131 <i>→</i> 79 T gates</b><span>At fixed width, against arXiv:2612.06602, 30 Dec</span><small><i class="tier table"></i>Checked by its authors. <a href="https://github.com/Foundation-0/math0/blob/62cd1a3ae10004af5fb1dab90e8a8c47a6707f7e/studies/clifford-t-fixed-width-arithmetic-frontier/README.md" aria-label="Source: 10-bit quantum adder">Source</a></small></li>
+          <li><a href="#math0-416">Quantum storage, 792 bits, weight-6 checks</a><b>40 <i>→</i> 88 protected bits</b><span>Against the QEC Challenge, 27 Dec; not the top score</span><small><i class="tier table"></i>Checked by its authors. <a href="https://github.com/Foundation-0/math0/blob/6ab9acca4ba1ba3aaff72b15d8792d19900b9f73/studies/break100-cyclic-css-codes/README.md" aria-label="Source: Quantum storage, 792 bits, weight-6 checks">Source</a></small></li>
+          <li><a href="#math0-505">Walks on the kagome lattice</a><b>≤ 2.56745 <i>→</i> ≤ 2.56542</b><span>Growth constant, against the best earlier bound located, 30 Dec</span><small><i class="tier table"></i>Checked by its authors. <a href="https://github.com/Foundation-0/math0/blob/5de49de299e80829f7688b228ed4ca94f438b22a/studies/saw-kagome-conflicting-detours/README.md" aria-label="Source: Walks on the kagome lattice">Source</a></small></li>
+          <li><a href="#math0-461">Integer 16 × 18 × 23 multiplication</a><b>3,878 <i>→</i> 3,780 products</b><span>Against an audited catalogue, 29 Dec</span><small><i class="tier table"></i>Checked by its authors, speed not measured. <a href="https://github.com/Foundation-0/math0/blob/0cce963f65b41d65faa7fc2a8423fb40bb5a428e/studies/exact-fmm-wave2/README.md" aria-label="Source: Integer 16 × 18 × 23 multiplication">Source</a></small></li>
+          <li><a href="#quotient-lp-bounds-51">Four-symbol code table</a><b>127 ceilings lowered</b><span>Upper limits on distance, 15 of them beyond our earlier study, 30 Dec</span><small><i class="tier table"></i>Provisional, priority not settled. <a href="https://github.com/Foundation-0/quotient-lp-bounds/blob/2b01ed4cb0268f250bb792d6ebab61109def23d4/studies/f4-hermitian-rank-split-bounds/README.md" aria-label="Source: Four-symbol code table">Source</a></small></li>
+          <li><a href="#math0-478">One-way network, 3 links, 6 hops</a><b>336 <i>→</i> 432 computers</b><span>Against Quantavane’s vertex-symmetric list, 29 Dec; our own 360 came hours earlier</span><small><i class="tier witness"></i>Witness checked, not proven largest. <a href="https://github.com/Foundation-0/math0/blob/2cdcd754510a5c5878a9212fe434c87440e8dbdf/studies/cayley-degree-diameter-and-cages-wave2/results/interconnects/d_3_6.json" aria-label="Source: One-way network, 3 links, 6 hops">Source</a></small></li>
+        </ul>
+      </section>
+      <section id="frontier" aria-labelledby="h-frontier">
+        <h3 id="h-frontier">Frontier experiments</h3>
+        <p>Measured or simulated, and promising.</p>
+        <ul>
+          <li><a href="#kernels-100">Graph memory for language models</a><span>53× attention’s decode rate at 128 readers; keeps 541 of 576 facts at 256 KB. At 512K tokens its gate answered 0 of 72</span><small><i class="tier measured"></i>Measured on synthetic text, unfinished. <a href="https://github.com/Moissanite-Labs/kernels/blob/f341bcbc5b66fc9161fb709235cc97c6fe5d5c3e/studies/complexspinor-span-confidence-256k/README.md" aria-label="Source: Graph memory for language models">Source</a></small></li>
+          <li><a href="#weft-loom-95">Exact graph answers beside a 1.7B model</a><span>1,120 of 1,120 typed queries, against 275 for the model alone</span><small><i class="tier measured"></i>Measured, typed queries only. <a href="https://github.com/Moissanite-Labs/weft-loom/blob/a1c1d84f4715e8288c9e6db0e51ab24534ce51b5/studies/holograph-router-lfm3-live/README.md" aria-label="Source: Exact graph answers beside a 1.7B model">Source</a></small></li>
+          <li><a href="#silic0n-19">Rounding laws of Apple silicon</a><span>Rounding ties away from zero doubles the squared error radius that can be recovered</span><small><i class="tier measured"></i>Exact model, matched on one device. <a href="https://github.com/Foundation-0/silic0n/blob/edff945609daa154bf811afbc2ed9b9c04148948/studies/hadamard-rna-rne-radii/README.md" aria-label="Source: Rounding laws of Apple silicon">Source</a></small></li>
+          <li><a href="#continuum-102">Bounces inside a charged black hole</a><span>Two programs agree on a third bounce in one low-spin case</span><small><i class="tier measured"></i>Simulated; no proof against singularities. <a href="https://github.com/Foundation-0/continuum/blob/5b62fa40a181e448eae734d3f859a4b93d74e378/studies/entropic-madelung-equilibrium/THIRD_BOUNCE_CHECK.md" aria-label="Source: Bounces inside a charged black hole">Source</a></small></li>
+          <li><a href="#works-49">Triple outages on a power grid</a><span>70 million cases in 3.51 s, 94.5× faster than refactoring each case</span><small><i class="tier measured"></i>Simulated, 500-bus linear model. <a href="https://github.com/aska-physical/works/blob/da9b415f0e56207721f20838008760aa1107f09a/projects/gridschur-pmu/README.md" aria-label="Source: Triple outages on a power grid">Source</a></small></li>
+        </ul>
+      </section>
+<!-- board:end -->
+  </div>
+  <p class="note">“Merged” means accepted into our own project. A candidate is a finished argument that nobody outside has confirmed yet. A checked witness was recomputed with separate code. None of the records is claimed to be the best possible, and we have not established that any was the first.</p>
+</section>
+
 <section id="look" class="solid">
   <h2 style="--shift:1">Eight results you can operate yourself</h2>
 
@@ -156,9 +159,9 @@
       </div>
     </div>
     <h4>Longer texts broke it again</h4>
-    <p class="limits">Four studies posted later the same day show where it stands. At 512,000 tokens the reader still found all 5,760 facts, but the gatekeeper marked 1,872 of 2,664 true ones as withdrawn and answered none of 72 questions. A version that learns to read facts unaided improved from 10 to 63 of 648 on fresh texts, scored none of 360 on an earlier test, and still let denials overwrite the truth. A small transformer trained to do the judging stored 72 of 72 denials as facts, and a much simpler linear test rejected all of them. The fourth study proves that following late corrections takes only twelve extra bits in a simple, fixed grammar. The open problem is now the judging.</p>
+    <p class="limits">Five studies posted later the same day show where it stands. At 512,000 tokens the reader still found all 5,760 facts, but the gatekeeper marked 1,872 of 2,664 true ones as withdrawn and answered none of 72 questions. A version that learns to read facts unaided improved from 10 to 63 of 648 on fresh texts, scored none of 360 on an earlier test, and still let denials overwrite the truth. A small transformer trained to do the judging stored 72 of 72 denials as facts, and a much simpler linear test rejected all of them. A repaired version rejected them too, but it hesitated over true statements phrased in ways it had not seen. Another study proves that following late corrections takes only twelve extra bits in a simple, fixed grammar. The open problem is now the judging.</p>
     <p class="limits"><b>What it does not show.</b> The texts were synthetic, the small model has only 2.24 million parameters, and the 533 of 576 came from a controlled replay. It is evidence that exact memory and fluent language can be kept apart, and it is not a product.</p>
-    <p class="links"><a href="#kernels-95">The graph memory</a><a href="#kernels-100">What to forget</a><a href="#kernels-101">The attack</a><a href="#kernels-102">The gatekeeper</a><a href="#kernels-104">Where it broke</a><a href="#kernels-105">The learned reader</a><a href="#kernels-106">The judge</a><a href="#kernels-107">Twelve bits</a><a href="#weft-loom-95">A graph with a larger model</a></p>
+    <p class="links"><a href="#kernels-95">The graph memory</a><a href="#kernels-100">What to forget</a><a href="#kernels-101">The attack</a><a href="#kernels-102">The gatekeeper</a><a href="#kernels-104">Where it broke</a><a href="#kernels-105">The learned reader</a><a href="#kernels-106">The judge</a><a href="#kernels-108">The repair</a><a href="#kernels-107">Twelve bits</a><a href="#weft-loom-95">A graph with a larger model</a></p>
     <aside>
       <p>If graphs are new to you, our small game <a href="https://foundation-0.github.io/graph/">A dot went for a walk</a> teaches the idea from the beginning by letting you play with one. Its source is <a href="https://github.com/Foundation-0/graph">on GitHub</a>.</p>
     </aside>
@@ -166,7 +169,7 @@
 </section>
 
 <div class="window" data-warp data-speed=".5">
-  <p><b>6 h 27 min</b> passed between the first and the ninth study in that chain, from a model that forgot distant facts to one that kept 533 of 576 under attack. The next four looked at where it still fails.</p>
+  <p><b>6 h 27 min</b> passed between the first and the ninth study in that chain, from a model that forgot distant facts to one that kept 533 of 576 under attack. The next five looked at where it still fails.</p>
 </div>
 
 <section class="solid" aria-label="Seven more results">
@@ -251,17 +254,17 @@
 
   <h3>Most of it is still waiting to be accepted</h3>
   <div class="text">
-    <p>Of <span data-n="prs">715</span> pull requests active during the week, <span data-n="results">197</span> were selected for this page because they contain a result. By the evening of 30 December, <span data-n="merged">49</span> of those had been merged, which means accepted into the main project, and <span data-n="open">148</span> were still open. We suspect that checking is becoming the slow part, because a result can now be produced faster than a careful reader can examine it. Several of this week’s projects are tools for checking.</p>
+    <p>Of <span data-n="prs">719</span> pull requests active during the week, <span data-n="results">199</span> were selected for this page because they contain a result. By the evening of 30 December, <span data-n="merged">49</span> of those had been merged, which means accepted into the main project, and <span data-n="open">150</span> were still open. We suspect that checking is becoming the slow part, because a result can now be produced faster than a careful reader can examine it. Several of this week’s projects are tools for checking.</p>
   </div>
   <div class="funnel" id="funnel" role="img"></div>
 </section>
 
 <div class="window" data-warp data-speed=".9">
-  <p><b data-n="fresh">80</b> of the <span data-n="results">197</span> results were posted in the final 24 hours, compared with <span data-n="before">107</span> between Friday and then.</p>
+  <p><b data-n="fresh">69</b> of the <span data-n="results">199</span> results were posted in the final 24 hours, compared with <span data-n="before">120</span> between Friday and then.</p>
 </div>
 
 <section id="all" class="solid">
-  <h2 style="--shift:3">All <span data-n="results">197</span> results</h2>
+  <h2 style="--shift:3">All <span data-n="results">199</span> results</h2>
   <div class="text"><p>Each dot below is one result, placed by subject and by the time it was posted. White dots were posted in the final 24 hours, and the <span data-n="older">10</span> entries that began before 25 December sit at the left edge. Choose a subject to filter the list, or choose a dot to open it.</p></div>
   <div id="map"></div>
   <form id="filters" onsubmit="return false">
@@ -290,7 +293,7 @@
 <section class="solid">
   <h2 style="--shift:5">What we expect to change</h2>
   <div class="text">
-    <p>If the rate of the past week did no more than hold, 2027 would bring about <span data-n="yearly">12,000</span> results of this kind. We doubt that the count is the most important part. When a study can be answered within an hour, ideas are corrected while they are still fresh, and a year has room for many more generations of an idea than it used to. The graph memory went through thirteen in a single day.</p>
+    <p>If the rate of the past week did no more than hold, 2027 would bring about <span data-n="yearly">12,000</span> results of this kind. We doubt that the count is the most important part. When a study can be answered within an hour, ideas are corrected while they are still fresh, and a year has room for many more generations of an idea than it used to. The graph memory went through fourteen in a single day.</p>
     <p>That only helps if the results can be trusted, and here the picture is less comfortable. At this week’s rate, about one result in four was merged, so unless checking speeds up as well, most of what is produced in 2027 will be waiting for someone to confirm it. We suspect that the more valuable work next year will be on certificates that a computer can verify in seconds, and on tools that notice when a claim and its proof have drifted apart.</p>
     <p>The third change is one of reach. A single idea this week, writing a quantity as a sum of squares, produced limits for magnets, superconductors, quantum games and prime numbers within a few days of each other. As exact methods move between fields this easily, we expect more results that belong to several subjects at once, although it is too early to say which of them will matter.</p>
   </div>
@@ -322,7 +325,7 @@
     </dl>
   </div>
   <footer>
-    <p>Source: <a href="https://github.com/Foundation-0/eoy26">the end-of-year catalogue on GitHub</a>, as of <span data-n="clock">30 December 2026 at 17:19 Central Time</span>. It lists <span data-n="records">113</span> comparisons with earlier figures. The colours of the star field follow real physics: when you move very fast, light from ahead shifts towards blue and light from behind shifts towards red.</p>
+    <p>Source: <a href="https://github.com/Foundation-0/eoy26">the end-of-year catalogue on GitHub</a>, as of <span data-n="clock">30 December 2026 at 17:55 Central Time</span>. It lists <span data-n="records">113</span> comparisons with earlier figures. The colours of the star field follow real physics: when you move very fast, light from ahead shifts towards blue and light from behind shifts towards red.</p>
   </footer>
 </section>
 </main>
