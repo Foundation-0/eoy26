@@ -4,7 +4,7 @@ const T0 = Date.parse('2026-12-25T06:00:00Z'), T1 = Date.parse(document.document
 const ct = (at, o) => new Date(at).toLocaleString('en-GB', { timeZone: 'America/Chicago', ...o });
 const when = at => ct(at, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
 // Highlights first: the breakthroughs below the opening, in its own order, then these.
-const FIRST = [...$$('.board li > a').map(a => a.hash.slice(1)), 'kernels-102', 'kernels-100', 'kernels-95', 'math0-349', 'math0-478', 'math0-390', 'math0-450', 'math0-486', 'math0-440', 'physics0-34', 'weft-loom-95', 'kernels-101', 'math0-381', 'math0-352', 'math0-449', 'math0-472', 'quotient-lp-bounds-51', 'physics0-36', 'math0-461', 'silic0n-19', 'silic0n-21', 'works-49', 'continuum-102', 'math0-505', 'math0-506', 'kernels-111', 'math0-529', 'math0-531', 'm1-4', 'kernels-97', 'math0-498', 'physics0-39', 'math0-386', 'math0-376'];
+const FIRST = ['math0-625', ...$$('.board li > a').map(a => a.hash.slice(1)), 'kernels-102', 'kernels-100', 'kernels-95', 'math0-349', 'math0-478', 'math0-390', 'math0-450', 'math0-486', 'math0-440', 'physics0-34', 'weft-loom-95', 'kernels-101', 'math0-381', 'math0-352', 'math0-449', 'math0-472', 'quotient-lp-bounds-51', 'physics0-36', 'math0-461', 'silic0n-19', 'silic0n-21', 'works-49', 'continuum-102', 'math0-505', 'math0-506', 'kernels-111', 'math0-529', 'math0-531', 'm1-4', 'kernels-97', 'math0-498', 'physics0-39', 'math0-386', 'math0-376'];
 let E = [], ABOUT = {}, byId = {};
 
 // explorable pictures already on the page
@@ -121,6 +121,7 @@ function list() {
 // ---------- one entry ----------
 const dlg = $('#entry');
 function route() {
+  if (location.hash === '#math0-518') { location.replace('#math0-625'); return; } // the first step of the same result
   const x = byId[location.hash.slice(1)]; if (!x) { if (dlg.open) dlg.close(); return; }
   const at = shown.indexOf(x), side = d => shown.length && at >= 0 ? shown[(at + d + shown.length) % shown.length].id : null;
   $('#e-body').innerHTML = `<div class="bar"><span>${TOPIC[x.topic]}</span>${side(1) ? `<button type="button" data-go="${side(-1)}">Previous</button><button type="button" data-go="${side(1)}">Next</button>` : ''}<button type="button" data-close>Close</button></div>

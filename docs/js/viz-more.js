@@ -84,20 +84,22 @@
     say: s => `The links form ${s.m.rings || 'no'} ring${s.m.rings === 1 ? '' : 's'} and ${s.m.paths || 'no'} path${s.m.paths === 1 ? '' : 's'}, and every one of them lies on an edge of the prism. This works for any two sets, and there are 2,390,480 sets to choose from.`
   };
 
-  // ---------- rigid: joints in three groups, a bar between every two joints from different groups ----------
-  const two = n => n * (n - 1) / 2;
-  const webCheck = (t, d) => { // exact for groups of two or more and 2 to 8 dimensions (math0 #518, Theorem B)
-    const n = t.reduce((a, b) => a + b), bars = two(n) - t.reduce((a, b) => a + two(b), 0), need = n > d ? d * n - two(d + 1) : two(n);
-    const pair = [[0, 1], [0, 2], [1, 2]].every(([i, j]) => { const e = d + t[i] + t[j] - n; return e < 1 || t[i] + t[j] >= two(e + 2); });
-    return { bars, need, count: n > d + 1 && bars >= need, pair, odd: d === 8 && [...t].sort((a, b) => b - a).join() === '10,6,4' };
+  // ---------- rigid: joints in up to four groups, a bar between every two joints from different groups ----------
+  const two = n => n * (n - 1) / 2, tri = x => x > 0 ? x * (x + 1) / 2 : 0;
+  const webCheck = (t, d) => { // generic rank for every dimension (math0 #625, Theorem A and Corollary B)
+    const p = t.filter(x => x).sort((a, b) => b - a), n = p.reduce((a, b) => a + b, 0), bars = two(n) - p.reduce((a, b) => a + two(b), 0), m = n - d - 1;
+    if (m < 1) return { bars, need: two(n), rank: bars };
+    const need = d * n - two(d + 1); if (p[0] > m) return { bars, need, rank: bars };
+    const [a, b = 0, c = 0] = p, star = p.slice(1).reduce((u, x) => u + Math.max(0, tri(a + x - m) - x), -a), three = tri(a + b - m) + tri(a + c - m) + tri(b + c - m) - tri(a + b + c - 2 * m) - a - b - c;
+    return { bars, need, rank: need - Math.max(0, need - bars, star, three) };
   };
   V.rigid = {
-    hint: 'Change the groups or the dimension. The start shows the one exception.', check: webCheck,
-    init: () => ({ a: 10, b: 6, c: 4, d: 8 }),
-    ctl: () => [R('a', 'First group', 2, 12), R('b', 'Second group', 2, 12), R('c', 'Third group', 2, 12), R('d', 'Dimensions', 2, 8)],
-    draw: s => { const t = [s.a, s.b, s.c], w = s.w = webCheck(t, s.d), stiff = w.count && w.pair && !w.odd, at = t.map((n, g) => range(n).map(i => { const q = [0, 2.0944, 4.18879][g] + (i - (n - 1) / 2) * Math.min(.17, 1.5 / n); return [180 + 150 * Math.sin(q), 100 - 86 * Math.cos(q)]; }));
-      return [[0, 1], [0, 2], [1, 2]].flatMap(([g, h]) => at[g].flatMap(p => at[h].map(q => li(...p, ...q, stiff ? C : H, .7, 'opacity=".5"')))).join('') + at.flatMap((g, i) => g.map(p => ci(...p, 4.5, [C, I, H][i]))).join(''); },
-    say: s => { const w = s.w, x = `${w.bars} bars, and ${w.need} are needed in ${s.d} dimensions. `; return x + (w.odd ? 'The count is exact and every pair of groups passes, yet the web bends. It is the only basic exception up to eight dimensions.' : !w.count ? 'There are too few, so the web bends.' : !w.pair ? 'There are enough, but two of the groups have too few joints between them, so the web bends.' : 'Every pair of groups passes too, so the web is stiff.'); }
+    hint: 'Change the groups or the dimension, or swap between two webs with the same number of bars.', check: webCheck,
+    init: p => ({ a: 10, b: 6, c: 4, e: 0, d: 8, ...p }),
+    ctl: () => [R('a', 'First group', 1, 14), R('b', 'Second group', 1, 14), R('c', 'Third group', 0, 14), R('e', 'Fourth group', 0, 14), R('d', 'Dimensions', 2, 20), B('Groups of 12, 12, 9 and 3', s => Object.assign(s, { a: 12, b: 12, c: 9, e: 3, d: 17 })), B('Groups of 13, 12, 7 and 4', s => Object.assign(s, { a: 13, b: 12, c: 7, e: 4, d: 17 }))],
+    draw: s => { const t = [s.a, s.b, s.c, s.e].filter(x => x), k = t.length, w = s.w = webCheck(t, s.d), stiff = w.rank === w.need, at = t.map((n, g) => range(n).map(i => { const q = (g + (k > 3 ? .5 : 0)) / k * 6.28319 + (i - (n - 1) / 2) * Math.min(.17, 4.4 / k / n); return [180 + 150 * Math.sin(q), 100 - 86 * Math.cos(q)]; })), fade = w.bars > 200 ? .28 : .5;
+      return at.flatMap((A, g) => at.slice(g + 1).flatMap(O => A.flatMap(p => O.map(q => li(...p, ...q, stiff ? C : H, .7, `opacity="${fade}"`))))).join('') + at.flatMap((g, i) => g.map(p => ci(...p, 4.5, [C, I, H, M][i]))).join(''); },
+    say: s => { const { bars, need, rank } = s.w, lost = bars - rank, x = `${bars} bars, and ${need} are needed in ${s.d} dimensions. `; return x + (rank === need ? 'Every test passes, so the web is stiff.' : !lost ? 'There are too few, so the web bends.' : `${lost === 1 ? 'One bar only repeats' : lost + ' bars only repeat'} what the others already fix, so the web bends.`); }
   };
 
   // ---------- evenlines: the 34-point set ----------
