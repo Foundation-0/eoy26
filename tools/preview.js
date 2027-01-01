@@ -1,6 +1,7 @@
-// Redraw docs/preview.jpg, the picture shown when the page is shared: the live star field with the current count over it.
+// Draw docs/preview-<count>.jpg, the picture shown when the page is shared: the live star field with the current count over it.
+// The count is in the name so that apps that cached an older picture fetch the new one. preview.jpg is the same picture, for links shared earlier.
 // Needs Playwright with Chromium. Run: node tools/preview.js
-const { chromium } = require('playwright'), path = require('path');
+const { chromium } = require('playwright'), path = require('path'), fs = require('fs');
 (async () => {
   const docs = path.join(__dirname, '..', 'docs'), n = require(path.join(docs, 'data/entries.json')).length;
   const browser = await chromium.launch(), page = await browser.newPage({ viewport: { width: 1200, height: 630 }, reducedMotion: 'reduce' }); // a still frame at full speed
@@ -12,6 +13,7 @@ const { chromium } = require('playwright'), path = require('path');
       <div style="font-size:42px;line-height:1.35">results in the last<br>week of 2026</div></div>`);
   }, n);
   await page.evaluate(() => document.fonts.ready); await page.waitForTimeout(1500);
-  await page.screenshot({ path: path.join(docs, 'preview.jpg'), type: 'jpeg', quality: 88 });
-  await browser.close(); console.log(`docs/preview.jpg now says ${n}`);
+  await page.screenshot({ path: path.join(docs, `preview-${n}.jpg`), type: 'jpeg', quality: 88 });
+  fs.copyFileSync(path.join(docs, `preview-${n}.jpg`), path.join(docs, 'preview.jpg'));
+  await browser.close(); console.log(`docs/preview-${n}.jpg and docs/preview.jpg now say ${n}`);
 })();

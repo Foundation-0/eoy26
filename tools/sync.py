@@ -302,6 +302,8 @@ def page(text, d, by, site):
     text = between(text, 'board', board(d, by))
     text, k = re.subn(r'\b\d+(?= results in the last week of 2026)', str(v['results']), text)
     need(k >= 4, 'title, link preview and headline counts not found')
+    text, k = re.subn(r'(?<=eoy26/preview-)\d+(?=\.jpg")', str(v['results']), text)  # a new address per count, because apps cache the old picture
+    need(k == 2, 'og:image and twitter:image with a versioned address not found')
     text, k = re.subn(r'(?<=25 to )\d+(?= December 2026)', str(v['day']), text)
     need(k == 1, 'dates in the page description not found')
     text = re.sub(r'data-through="[^"]*"', f'data-through="{d["scope"]["through"]}"', text)
@@ -347,10 +349,13 @@ def main():
     if problems:
         sys.exit('Not written:\n  ' + '\n  '.join(problems))
     stale = [p for p, text in out.items() if was.get(p) != text]
+    picture = DOCS / f'preview-{json.loads(out[CANON])["scope"]["curated_count"]}.jpg'
+    if not picture.exists():
+        print(f'missing: {picture.relative_to(ROOT)}, run node tools/preview.js')
     if check:
         for p in stale:
             print('stale:', p.relative_to(ROOT))
-        sys.exit(1 if stale else print(f'{len(out)} derived files are in step with the catalogue'))
+        sys.exit(1 if stale or not picture.exists() else print(f'{len(out)} derived files are in step with the catalogue'))
     for p in stale:
         p.write_text(out[p], encoding='utf-8')
         print('wrote', p.relative_to(ROOT))
