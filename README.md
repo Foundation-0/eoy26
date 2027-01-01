@@ -16,7 +16,7 @@ The site is in [docs](docs). It is plain HTML, CSS and JavaScript with no build 
 2. A new entry also needs its plain-language copy in [docs/data/entries.json](docs/data/entries.json), one record per line. Only `t s d m c topic viz p kind` are written by hand there; `c` is the one-line scope. Full limits and the evidence grade are `limits`, `plain_limits` and `evidence_grade` in the catalogue.
 3. Run `python3 tools/sync.py`. It recomputes the 24-hour window and every count, and rewrites the Markdown and CSV exports, the facts in `entries.json`, the list of breakthroughs, the counts on the page and the snapshot below. It refuses to write if an entry has no copy, if a count is ambiguous, if a proposal is presented as a theorem or as proved, or if process language (reviews, pull requests, merges and the like) reaches the site.
 4. Run `python3 tools/sync.py --check` before committing. It changes nothing and fails if a file is out of step.
-5. If the number of results changed, run `node tools/preview.js` to redraw `docs/preview.jpg`, the picture shown in link previews.
+5. If the number of results changed, run `node tools/preview.js` to draw `docs/preview-<count>.jpg`, the picture shown in link previews. The name changes with the count, because apps keep an older picture for an address they already know. `--check` fails while it is missing.
 6. Run `node tools/test_order.js` and `node tools/test_rigid.js`. They compare the rounding picture and the web of bars with separately computed values.
 
 ## Research data snapshot

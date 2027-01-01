@@ -67,8 +67,9 @@ function chains() {
 function volume() {
   const day = x => Math.floor((x.time - T0) / HOUR / 24), n = day({ time: T1 }) + 1, wk = E.filter(x => !x.old), D = range(n).map(i => ct(T0 + (i * 24 + 12) * HOUR, { weekday: 'short', day: 'numeric' })), per = range(n).map(i => wk.filter(x => day(x) === i).length);
   const topics = Object.keys(TOPIC).map(k => [k, range(n).map(i => wk.filter(x => x.topic === k && day(x) === i).length)]);
+  const tick = q => { const p = 10 ** Math.floor(Math.log10(Math.max(q, 1))); return [1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10].find(k => k * p >= q) * p; }; // the next round number, so the top line is never below the data
   const chart = v => {
-    let c = 0; const y = v === 'sum' ? per.map(q => c += q) : per, step = v === 'sum' ? 100 : 40, wide = innerWidth < 640 ? 420 : 960, W = (wide - 60) / n, X = i => 50 + i * W, Y = q => 250 - q / (step * 2) * 210;
+    let c = 0; const y = v === 'sum' ? per.map(q => c += q) : per, step = tick(Math.max(...y) / 2), wide = innerWidth < 640 ? 420 : 960, W = (wide - 60) / n, X = i => 50 + i * W, Y = q => 250 - q / (step * 2) * 210;
     let o = [0, step, step * 2].map(q => li(44, Y(q), wide - 10, Y(q), q ? '#1b2234' : G) + tx(36, Y(q) + 5, q, 'end', M, 14)).join('');
     if (v === 'sum') o += `<path d="M${X(0) + W / 2} 250L${y.map((q, i) => f1(X(i) + W / 2) + ' ' + f1(Y(q))).join('L')}L${X(n - 1) + W / 2} 250Z" fill="var(--cool)" opacity=".2"/>` + pl(y.map((q, i) => [X(i) + W / 2, Y(q)]), C, 3) + y.map((q, i) => glow(X(i) + W / 2, Y(q), 4, '#fff') + tx(X(i) + W / 2 - (wide < 960 ? 0 : 14), Y(q) - (wide < 960 ? 14 : 8), q, wide < 960 ? 'middle' : 'end', I, 17)).join('');
     else y.forEach((q, i) => { o += re(X(i) + W * .2, Y(q), W * .6, 250 - Y(q), C, 'rx="3"') + tx(X(i) + W / 2, Y(q) - 9, q, 'middle', I, 17); });
